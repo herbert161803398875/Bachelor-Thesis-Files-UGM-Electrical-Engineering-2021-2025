@@ -1,0 +1,646 @@
+\chapter{Tinjauan Pustaka dan Dasar Teori}
+
+Pada penelitian ini digunakan beberapa terminologi untuk memudahkan pemahaman. Beberapa terminologi penting yang digunakan adalah PLTH, PLTB, dan \textit{wind turbine}. PLTH, sesuai namanya, merujuk pada sebuah sistem pembangkit listrik gabungan yang terdiri dari beberapa sumber energi. Pada penelitian ini, PLTH Pantai Baru memiliki dua pembangkit utama, yaitu PLTS dan PLTB. PLTS dan PLTB masing-masing merujuk pada sebuah sistem yang mengubah sumber energi menjadi energi listrik hingga sampai pada sistem penyimpanan distribusi listrik dan atau sinkronisasi dengan \textit{on grid}. \textit{WInd turbine} merujuk pada sistem konversi energi pada sisi mekani (kincir) dan sisi elektrik (generator).
+
+\section{Tinjauan Pustaka}
+
+PLTB merupakan jenis pembangkit listrik berbasis energi baru terbarukan yang mampu memberikan efisiensi dan kinerja terus menerus tanpa rentang waktu tertentu. Berbeda dengan PLTB, PLTS hanya bisa beroperasi dalam rentang waktu tertentu, yaitu ketika matahari bersinar. Akibatnya, ketika malam hari PLTS tidak mampu menghasilkan energi. Karena kelemahan itu, PLTB menjadi pilihan dalam pembangunan infrastruktur pembangkit energi listrik. Dalam merancang sebuah PLTB, terdapat banyak \textit{engineering design} yang perlu dilakukan dan diperhitungkan untuk membangun sebuah sistem yang efektif dan efisian. Salah satu bagian terpenting adalah dalam perancangan \textit{wind turbine}. Bagian terpenting dari \textit{wind turbine} adalah pemilihan \textit{airfoil} disertai dengan desain dan bentuk \textit{blade}-nya. Desain \textit{blade} \textit{wind turbine} sangat berpengaruh terhadap efisiensi kinerja \textit{wind turbine} karena \textit{blade} adalah komponen utama yang akan mengubah energi kinetik dari angin dan menjadi energi mekanik. \textit{blade} yang dirancang dengan baik dapat meningkatkan efisiensi konversi energi angin secara signifikan. 
+
+Performa aerodinamika \textit{blade} turbin, meliputi bentuk dan sudut serang (\textit{angle of attack}) dapat mempengaruhi koefisien daya ($C_p$) \textit{wind turbine}. Bentuk \textit{blade} yang lebih tipis dan memiliki \textit{angle of attack} yang optimal dapat mengurangi hambatan aerodinamika dan meningkatkan daya angkat sehingga memungkinkan \textit{wind turbine} untuk beroperasi dengan lebih efisien dalam berbagai kondisi angin. Selain itu, bahan dan panjang \textit{blade} juga memiliki peran penting dalam menentukan kinerja \textit{wind turbine}. \textit{Blade} yang lebih panjang dapat menangkap lebih banyak energi dari angin. Namun, pembuatan \textit{blade} yang panjang mengharuskan pemilihan material yang lebih kuat dan ringan untuk menjaga struktur dan mengurangi beban pada \textit{blade} turbin. Area PLTH Pantai Baru tergolong sebagai area yang memilki potensi kecepatan angin yang rendah sehingga diperlukan pemilihan \textit{airfoil} yang efektif untuk area dengan kecepatan angin rendah. Beberapa jurnal membahas mengenai pemilihan \textit{airfoil} yang terbaik untuk aplikasi di kecepatan rendah, di antaranya adalah jurnal \cite{tentang_BEM}\cite{blade_7062}\cite{blade_s1210}\cite{naca_0012}.
+
+Desain \textit{blade} sangat krusial dalam perancangan sebuah \textit{wind turbine} sehingga perlu dilakukan analisis terhadap jenis \textit{airfoil} yang akan digunakan dalam desain \textit{blade}. Beberapa jurnal telah membahas mengenai pemilihan \textit{airfoil} untuk daerah dengan kecepatan angin rendah serta untuk aplikasi \textit{wind trubine} skala kecil (\textit{small-scale wind turbine}). Pada jurnal \cite{tentang_BEM} dibahas mengenai beberapa \textit{airfoil} yang bisa diterapkan pada \textit{small-scale wind turbine} di antaranya adalah S4062-095-87, S4110, SG6043, A18, davissm, E214, GM15 dan MA409. Pemilihan ini berdasarkan pada karakterisitik nilai $C_L/C_D$ (\textit{lift to drag ratio}) untuk kondisi bilangan Reynold yang bervariasi dari nilai yang sangat kecil hingga nilai yang cukup besar \cite{tentang_BEM}. Hasil kajian menunjukkan bahwa \textit{airfoil} davissm, SG6043, dan GM15 memberikan nilai $C_L/C_D$ yang sangat tinggi untuk rentang bilangan Reynold yang tinggi. GM15 memiliki nilai \textit{peak} $C_L/C_D$ yang konstan pada berbagai variasi \textit{angle of attack}, tetapi \textit{airfoil} ini tipis sehingga sulit dalam manufaktur dan rentan terhadap kerusakan struktur. Davissm dan SG6043 memiliki nilai \textit{peak} $C_L/C_D$ yang tajam, tetapi davissm juga memiliki bentuk \textit{airfoil} yang tipis. Sehingga pada jurnal ini, SG6043 menjadi pilihan terbaik untuk aplikasi \textit{small-scale wind turbine}.
+
+Jurnal \cite{naca_0012} membahas mengenai aplikasi \textit{airfoil}, NACA0012, NACA0015, S825, dan S833 untuk \textit{small-scale wind turbine}. Jurnal tersebut memnganalisis performa dari masing-masing \textit{airfoil} menggunakan model gaya aerodinamika yang bekerja pada sebuah \textit{blade}. Dari hasil kajian pada jurnal tersebut menunjukkan bahwa \textit{airfoil} S833 dan NACA0012 memiliki peforma yang terbaik. Hal tersebut ditunjukkan oleh kurva koefisien daya dan kurva daya yang dihasilkan untuk masing-masing \textit{blade}. Jurnal \cite{blade_7062} juga membahas mengenai pemilihan \textit{airfoil} untuk aplikasi small-scale wind turbine. Jurnal tersebut menganalisis dua bentuk \textit{airfoil}, yaitu SD7062 and S8066. Analisis dilakukan untuk mengetahui nilai karakteristik $C_L/C_D$ pada variasi nilai \textit{angle of attack} $\alpha$. Seiring dengan meningkatnya nilai 
+$\alpha$, nlai $C_L/C_D$ juga meningkat. Berdasarkan jurnal tersebut, didapatkan bahwa \textit{airfoil} SD7062 memiliki nilai $C_L/C_D$ sebesar 85 pada nilai $\alpha$ 6,5 dan \textit{airfoil} S8066 memiliki nilai $C_L/C_D$ sebesar 72 pada nilai $\alpha$ sebesar 4. Jurnal ini memberikan kesimpulan bahwa \textit{airfoil} SD7062 lebih cocok untuk aplikasi \textit{small-scale wind turbine}. 
+
+Jurnal \cite{blade_s1210} memberikan pendekatan yang cukup berbeda dengan tiga jurnal sebelumnya. Jurnal ini tidak secara langsung membandingkan nilai $C_L/C_D$, tetapi dengan koefisien lain yang juga penting, yaitu \textit{glide ratio} (GR). GR memberikan nilai yang mengorelasikan antara nilai $C_L$ dan $C_D$. Semakin besar nlai GR, maka semakin besar juga nilai $C_L/C_D$ yang dimiliki oleh suatu \textit{airfoil}. Penelitian ini melakukan analisis 184 \textit{airfoil} dari University of Illinois in Urbana Champaign (UIUC), 5 \textit{airfoil} dari National Renewable Energy Laboratory USA (NREL), Analisis dilakukan dengan \textit{software} XFOIL. Analisis dilakukan dalam beberaoa tahap dan memberikan kesimpulan bahwa \textit{airfoil} dengan nilai GR tertinggi diberikan oleh \textit{airfoil} S1210, S2091, dan SD7034.
+
+Pemilihan \textit{airfoil} akan memengaruhi bentuk dari \textit{blade} yang akan digunakan pada \textit{wind turbine}. Bentuk \textit{blade} memiliki efek berupa karakteristik yang biasa disebut dengan koefisien daya ($Cp$). Koefisien daya ($Cp$) adalah parameter kunci yang menentukan efisiensi \textit{wind turbine} dalam mengkonversi energi kinetik angin menjadi energi mekanik, yang biasanya dipengaruhi oleh berbagai faktor seperti jumlah \textit{blade}, sudut ujung \textit{blade}, sudut \textit{twist} \textit{blade}, dan kecepatan angin \cite{pengaruh_cp}\cite{referensi_cp_best}. Parameter-parameter ini secara signifikan mempengaruhi nilai koefisien daya. Peningkatan jumlah \textit{blade} dan sudut ujung \textit{blade} umumnya meningkatkan koefisien daya maksimal. Namun terdapat \textit{trade-off} dalam hal kecepatan angin, cut-in speed, dan \textit{tip speed ratio}. Optimisasi parameter-parameter ini sangat penting untuk memaksimalkan efisiensi turbin. Dengan desain dan kontrol yang tepat, koefisien daya dapat mendekati atau bahkan sama dengan teori \textit{Betz limit} sebesar 0.593 yang menunjukkan bahwa efisiensi konversi yang sangat tinggi yang dapat dicapai oleh suatu \textit{wind turbine}. Dibawah ini adalah pengaruh variasi sudut terhadap nilai $Cp$ \cite{referensi_cp_best}.
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=10cm]{assets/chapter-2/model_cp.png}}
+\end{frame}
+\caption{Perubahan nilai koefisien daya terhadap variasi sudut \textit{pitch} ($\beta$) dan TSR ($\lambda$).}
+\label{Fig: Model Cp}
+\end{figure}
+
+Setelah bentuk \textit{airfoil} didapatkan, analisis dari performa \textit{blade} dapat dilakukan dengan beberapa metode. Di antara metode yang sering digunakan adalah metode \textit{Blade Element Momentum} dan \textit{Computational Fluid Dynamics}. Jurnal \cite{isinya_cfd_lagi} memberikan gamabaran mengenai analisis \textit{blade} menggunakan metode \textit{CFD} sedangkan pada jurnal \cite{tentang_BEM} memberikan langkah-langkah analisis \textit{blade} menggunakan metode \textit{BEM}. Kedua metode ini memiliki kelebihan dan kelemahan masing-masing. Analisis dengan dua metode ini digunakan untuk mendapatkan karakteristik dari \textit{wind turbine}, khususnya dari koefisien dayanya. Selanjutnya, pada pemodelan generator listrik dilakukan dengan tujuan untuk mendapatkan estimasi energi listrik yang mampu dihasilkan dari \textit{wind turbine}. Jurnal \cite{model_pmsg} dan buku \cite{motor_model_book} memberikan penjelasan yang cukup komprehensif mengenai berbagai tipe motor generator disertai dengan analisisnya. Pembahasan yang diberikan tidak hanya diberikan secara konsep, tetapi juga model geometri generator, pemodelaan ecara matematika meliputi bagian mekanik dan elektrik, serta penjabaran runtutan langkah untuk menyelesaikan model dengan cukup runtut dan kompleks. Berdasarkan kondisi PLTH Pantai Baru yang memiliki generator bertipe generator PMSG, maka pada penelitisn yang akan peneliti lakukan digunakan model jenis motor generator berupa motor PMSG. Persamaan diferensial diambil dari kedua sumber tersebut dengan penyelesaian yang dilakukan dengan Matlab dan merujuk langkah-langkah pada jurnal \cite{model_pmsg}. 
+
+
+\section{Dasar Teori}
+
+Penelitian ini dilakukan berdasarkan teori yang telah tertulis pada jurnal, buku referensi, ataupun sumber lain yang dapat dipertanggungjawabkan. Dalam penelitian ini, dasar teori memainkan peran penting sebagai landasan ilmiah yang mendasari penelitian yang dilakukan. Dasar teori mencakup konsep, prinsip, dan kerangka teori yang relevan dengan topik penelitian. Dengan merujuk pada teori-teori yang telah ada, penulis dapat memperkuat argumen dan memastikan bahwa penelitian yang dilakukan memiliki dasar yang kuat dan dapat dipertanggungjawabkan. Dasar teori juga berperan terhadap penulis sebagai panduan dalam merancang metodologi penelitian dan membantu dalam interpretasi hasil penelitian sehingga memberikan pemahaman yang lebih mendalam tentang fenomena yang sedang diteliti. Pada penelitian ini pemahaman tentang distribusi Weibull dan teori aerodinamika \textit{wind turbine} menjadi elemen penting yang harus dijelaskan untuk memberikan konteks dan validasi ilmiah terhadap data dan temuan yang diperoleh selama penelitian. 
+
+\subsection{Energi Baru Terbarukan}
+Beberapa dekade terakhir, saintis, insinyur, dan pemangku kebijakan dihadapkan dengan tantangan besar untuk menyediakan energi bersih bagi kota-kota di Dunia. Solui inovasi energi dibutuhkan untuk memenuhi kebutuhan energy yang meningkat dengan tetap memperhatikan kelestarian alam dan lingkungan\cite{renewable_energy}. Implementasi sistem energi skala kecil yang terintegrasi di daerah perkotaan melalui energi angin dan surya merupakan pendekatan teknologi yang cukup menjanjikan \cite{renewable_energy}. 
+
+\subsection{Pembangkit Listrik Tenaga Bayu}
+
+Pembangkit Listrik Tenaga Bayu (PLTB) merupakan pembangkit listrik yang menggunakan energi kinetik dari angin untuk menggerakkan turbin dan menghasilkan listrik \cite{buku3_spera2009wind}. PLTB menjadi salah satu bentuk pembangkit listrik dengan sumber energi terbarukan yang ramah lingkungan. PLTB beroperasi ketika terdapat angin yang dapat menggerakkan \textit{blade} turbin yang terhubung ke rotor yang kemudian mengubah energi kinetik menjadi energi mekanik. Energi mekanik ini kemudian diubah menjadi energi listrik oleh generator listrik. Performa dari \textit{wind turbine} sangat ditentukan oleh kecepatan angin. Kecepatan angin memiliki dampak pada konversi energi di \textit{wind turbine} yang sangat signifikan karena kecepatan angin secara langsung mempengaruhi daya yang dihasilkan oleh turbin. Daya angin berbanding lurus dengan kerapatan udara dan kubik kecepatan angin \cite{referensi_cp_best}. Persamaan yang diberikan pada penelitian \cite{referensi_cp_best} menunjukkan bahwa peningkatan kecepatan angin akan menghasilkan peningkatan daya yang sangat signifikan. Desain yang tepat dan optimasi parameter \textit{wind turbine} dilakukan dalam menerima energi yang dibawa oleh kecepatan angin sebagai kunci dalam menentukan output daya \textit{wind turbine} serta memaksimalkan konversi energi angin menjadi energi listrik. Pada PLTB dengan skala yang besar biasanya terdapat sistem kendali yang mengatur orientasi \textit{blade} dan arah rotor untuk memastikan efisiensi optimal terhadap arah dan kecepatan angin. Listrik yang dihasilkan dialirkan melalui transformator untuk distribusi ke jaringan listrik.
+
+Komponen utama PLTB meliputi rotor yang terdiri dari \textit{blade} turbin dan \textit{hub} pendukung, \textit{drive train} yang berisi komponen mekanik dan elektrik (biasanya terdiri dari poros, gearbox, kopling, rem mekanis, dan generator), \textit{nacelle} dan rangka utama termasuk \textit{wind turbine housing}, pelat dasar, dan \textit{yaw system}, menara yang menopang \textit{gearbox} dan rotor, fondasi yang memastikan stabilitas struktur, pengontrol mesin, dan pengatur sistem kelistrikan, termasuk kabel, \textit{switchgear}, \textit{transformator}, dan konverter \textit{power electronic}. Ilustrasi dari \textit{horizontal axis wind turbine} diilustrasikan oleh gambar \ref{Fig: Komponen utama HAWT}
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=6cm]{assets/chapter-2/wt.png}}
+\end{frame}
+\caption{Komponen utama dalam HAWT.}
+\label{Fig: Komponen utama HAWT}
+\end{figure}
+
+PLTB memiliki beberapa keuntungan, di antaranya adalah dapat mengurangi emisi karbon dan ketergantungan pada bahan bakar fosil, serta memanfaatkan sumber energi terbarukan yang melimpah. Selain itu, PLTB juga memiliki potensi yang sangat besar untuk dijadikan salah satu sumber energi listrik. Namun, dibalik kelebihan yang dimilki oleh PLTB, terdapat tantangan dalam operasi PLTB, beberapa di antaranya adalah variabilitas angin atau perubahan kecepatan angin yang sangat bervariasi dalam waktu yang sangat singkat sehingga sangat mempengaruhi produksi listrik. Selain itu, PLTB juga memiliki dampak pada lingkungan, satwa liar, dan mengganggu ekosistem yang disebabkan oleh kebisingan dari PLTB, serta PLTB juga memiliki biaya awal yang tinggi untuk pembangunan dan instalasi.
+
+\subsection{Karakteristik dan Ketersediaan Sumber Daya Angin}
+
+Sumber daya angin merupakan energi utama yang digunakan oleh \textit{wind turbine} untuk dapat beroperasi. Pengetahuan mengenai analisis sumber daya angin sangat bermanfaat bagi para insinyur sebelum dan saat akan mendesain sebuah pembangkit listrik tenaga bayu. Analisis yang akurat dapat memberikan hasil produksi dan efisiensi energi listrik yang tinggi. Pemahaman mengenai karakteristik angin akan membantu dalam beberapa aspek, di antaranya desain sistem, evaluasi kinerja, penentuan lokasi, dan operasi \cite{buku2_manwell2010wind}. Dalam melakukan desain sistem diperlukan informasi kondisi angin rata-rata yang merepresentasikan karakteristik angin pada lokasi tertentu. Sifat turbulensi angin juga menjadi informasi penting dalam melakukan analisis karakteristik angin untuk melakukan desain dan pemilihan \textit{wind turbine} yang ditujukan untuk lokasi tertentu. Dalam hal evaluasi kinerja, produksi energi dan efektivitas biaya sistem juga dilakukan dengan memperhatikan sumber daya angin. Dengan alasan-alasan tersebut, karakteristik angin menjadi pertimbangan penting dalam menentukan lokasi sebuah pembangkit listrik tenaga bayu. Dengan begitu, karakteristik angin menjadi komponen penting dalam operasi pembangkit yang mencakup kebutuhan akan informasi sumber daya angin yang dapat digunakan untuk manajemen beban, prosedur operasional (seperti \textit{start-up} dan textit{shutdown}), dan prediksi pemeliharaan atau umur sistem.
+
+\subsubsection{Karakteristik Umum Sumber Daya Angin}
+
+Sumber dari energi baru terbarukan yang terkandung dalam sumber daya angin berasal dari energi surya. Angin terbentuk karena perbedaan tekanan udara di permukaan bumi yang tidak merata oleh radiasi matahari. Contohnya, jumlah radiasi matahari yang diserap permukaan bumi yang terletak di garis khatulistiwa lebih besar jika dibandingkan dengan di daerah kutub. Udara akan naik dan mengalir dari area garis khatulistiwa ke arah kutub. Sirkulasi udara yang tidak merata di permukaan bumi juga disebabkan oleh efek rotasi bumi. Perbedaan perpindahan panas dari matahari ke bumi menimbulkan perbedaan tekanan atmosfer, akibatnya, udara berpindah dari tekanan tinggi ke tekanan rendah. Perbedaan tekanan secara vertikal sebenarnya menyebabkan pergerakan udara secara secara vertikal juga, tetapi hal tersebut tidak terjadi karena efek dari gaya gravitasi yang menarik udara ke bawah. Dengan demikian, angin bertiup terutama pada bidang horizontal. Selain itu, terdapat gaya-gaya yang membuat variasi suhu dan tekanan, contohnya inersia udara, rotasi bumi, dan gesekan dengan permukaan bumi (mengakibatkan turbulensi). Gaya-gaya ini mempengaruhi udara di atmosfer. Pengaruh masing-masing gaya tersebut berbeda-beda terhadap bergantung pada skala yang dipertimbangkan.
+
+\subsubsection{Karakteristik dari \textit{Atmospheric Boundary Layer}}
+
+\textit{Atmospheric Boundary Layer} atau biasa juga disebut dengan \textit{planetary boundary layer} adalah bagian terbawah dari atmosfer dan karakteristiknya secara langsung diakibatkan oleh kontak dengan permukaan bumi. Beberapa besaran fisika yang berpengaruh di antaranya adalah kecepatan angin, temperatur udara, dan kelembaban relatif yang selalu berubah-ubah sangat cepat terhadap tempat dan waktu. Parameter penting dalam mengetahui karakteristik sumber daya angin adalah variasi kecepatan angin horizontal terhadap ketinggian di atas permukaan tanah. Kecepatan angin horizontal diperkirakan nol di permukaan bumi dan meningkat seiring ketinggian di lapisan batas atmosfer. Variasi kecepatan angin terhadap ketinggian ini disebut \textit{vertical profile} dari kecepatan angin atau \textit{vertical wind shear}. Dalam rekayasa energi angin, penentuan \textit{vertical wind shear} merupakan parameter desain yang penting karena secara langsung menentukan produktivitas suatu \textit{wind turbine} pada menara dengan ketinggian tertentu. Selain itu, \textit{vertical wind shear} dapat sangat mempengaruhi umur \textit{turbine rotor blade}. Umur \textit{Rotor blade fatigue} dipengaruhi oleh beban siklik yang dihasilkan dari putaran melalui angin yang bervariasi dalam arah vertikal. Terdapat dua masalah dasar yang menjadi penentuan \textit{vertical profile} kecepatan angin untuk aplikasi energi angin, di antaranya adalah variasi sesaat dalam kecepatan angin sebagai fungsi ketinggian (biasanya terjadi dalam skala waktu dalam hitungan detik) dan Variasi musiman dalam kecepatan angin rata-rata sebagai fungsi ketinggian (misalnya rata-rata bulanan atau tahunan).
+
+Ketinggian memiliki pengaruh yang cukup signifikan terhadap perubahan dari suhu udara yang secara tidak langsung berpengaruh terhadap performa dari \textit{wind turbine}. Pada ketinggian yang lebih tinggi, tekanan atmosfer akan turun akibat dari molekul udara yang berkurang. Hal ini menyebabkan udara mengembang dan mengalami pendinginan adiabatik. Proses ini lah yang ikut serta menurunkan suhu udara sejalan dengan naiknya ketinggian. Fenomena ini disebut dengan \textit{lapse rate}. \textit{Lapse rate} memiliki nilai standar sebesar $6.5^o$C per kilometer. Penurunan nilai suhu akan berpengaruh terhadap kerapatan udara yang merupakan faktor penting dalam perhitungan efisiensi kinerja konversi energi angin menjadi energi listrik oleh \textit{wind turbine}. Udara yang lebih rendah dapat memberikan efisiensi kinerja \textit{wind turbine} yang lebih baik. Persamaan matematis yang menunjukkan hubungan antara perubahan ketinggian dengan suhu udara dapat dilihat pada persamaan di bawah ini.
+
+\begin{equation}
+T_{hub}=T_{air}-0.0065\cdot\left(h_{hub}-h_{T_{air}}\right)
+\label{eq: suhue equation}
+\end{equation}
+
+Selain perubahan temperatur, perubahan suhu udara memliki pengaruh terhadap perubahan dari kerapatan udara yang dapat disimpulkan pula dapat memberikan pengaruh terhadap performa dan efisiensi dari \textit{wind turbine}. Pada ketinggian yang lebih tinggi nilai kerapatan udara akan menaikkan nilai daya yang dapat dikonversi dari energi angin. Berdasarkan teori gas ideal diketahui bahwa kerapatan udara berbanding terbalik dengan suhu sehingga dapat diketahui bahwa kerapatan udara sangat dipengaruhi oleh suhu dari udara. Apabila suhu di udara semakin tinggi, maka kerapatan udara semakin rendah dan juga sebaliknya, apabila suhu turun, maka kerapatan udara akan semakin meningkat. Hal ini menunjukkan bahwa terdapat hubungan antara perubahan suhu udara dan perubahan kerapatan udara. Pada penjelasan sebelumnya diuraikan bahwa ketinggian berpengaruh terhadap suhu udara. Semakin tinggi posisi, maka semakin rendah suhu udara. Dengan begitu, semakin tinggi juga suatu posisi maka semakin tinggi juga kerapatan udara yang didapatkan.
+
+Terdapat dua metode yang bisa digunakan untuk mengoreksi nilai kerapatan udara. Berdasarkan buku \cite{windkraftanlagen} didapat dua metode yang bisa digunakan, yaitu dengan 
+model \textit{barometric} dan dengan model gas ideal. Koreksi kerapatan udara dengan model barometrik dijabarkan melalui persamaan berikut ini.
+
+\begin{equation}
+\rho_{hub}=\left(\frac{p}{100}-\left(h_{hub}-h_{\rho_{hub}}\right)\cdot\frac{1}{8}\right)\cdot\frac{\rho_{0}\cdot T_{0}\cdot100}{p_{0}T_{hub}}
+\label{eq: barometric density equation}
+\end{equation}
+
+\noindent{Keterangan:}\\
+$\rho_{hub}$ : Kerapatan udara pada ketinggian hub ($kg/m^3$),\\
+$\rho_{0}$ : Kerapatan udara pada suhu ruang (1.225 $kg/m^3$),\\
+$p$ : Tekanan udara ($Pa$),\\
+$p_{0}$ : Tekanan udara pada 1 atm (101325 $Pa$),\\
+$h_{hub}$ : Ketinggian hub ($m$),\\
+$h_{\rho_{hub}}$ : Ketinggian dari nilai tekanan udara ($m$),\\
+$T_{0}$ : Suhu udara ruang (288.15 $K$),\\
+$T_{hub}$ : Suhu udara pada ketinggian hub ($K$).
+
+Selain dengan model \textit{barometric}, koreksi kerapatan udara juga dapat dilakukan dengan model gas ideal. Model ini diturunkan berdasarkan dengan konsep dan persamaan dari gas ideal. Model ini memberikan hasil yang tidak seakurat model \textit{barometric}, tetapi model gas ideal dapat memberikan penyederhanaan perhitungan yang harus dilakukan. Persamaan \ref{Eq: Gas ideal 1} merupakan nilai koreksi kerapatan udara yang bisa digunakan.
+
+\begin{equation}
+\rho_{hub}=\frac{p_{hub}}{R_{s}T_{hub}}
+\label{Eq: Gas ideal 1}
+\end{equation}
+
+\noindent{Keterangan:}\\
+$\rho_{hub}$ : Kerapatan udara pada ketinggian hub ($kg/m^3$),\\
+$p_hub$ : Tekanan udara pada ketinggian hub ($Pa$),\\
+$R_s$ : Konstanta gas spesifik pada udara kering (287,058 $J/kgK$),\\
+$T_{hub}$ : Suhu udara pada ketinggian hub ($K$).
+
+Kalkulasi persamaan di atas, perlu diketahui nilai dari nilai koreksi tekanan udara pada ketinggian tersebut. Nilai koreksi tekanan udara dapat dilakukan dengan persamaan \ref{Eq: Gas ideal 2}.
+
+\begin{equation}
+p_{hub}=\left(\frac{p}{100}-\left(h_{hub}-h_{p_{hub}}\right)\cdot\frac{1}{8}\right)\cdot100
+\label{Eq: Gas ideal 2}
+\end{equation}
+
+\noindent{Keterangan:}\\
+$p$ : Nilai tekanan udara ($Pa$),\\
+$p_{hub}$ : Tekanan udara pada ketinggian hub ($Pa$),\\
+$h_{hub}$ : Ketinggian dari nilai tekanan udara ($m$),\\
+$h_{p_{hub}}$ : Ketinggian dari nilai tekanan udara ($m$).
+
+Perubahan nilai temperatur udara dan kerapatan udara berpengaruh terhadap kecepatan udara. Terdapat dua metode untuk melakukan koreksi nilai kecepatan angin karena perubahan ketinggian suatu objek, yaitu metode logaritmik dan metode Hellman. Masing-masing metode memiliki kelebihan dan kekurangan. Persamaan \ref{Eq: ws logaritmik} menunjukkan koreksi kecepatan angin dengan metode logaritmik, sedangkan persamaan \ref{Eq: ws hellman} menunjukkan koreksi kecepatan angin dengan metode Hellman \cite{windkraftanlagen}.
+
+\begin{equation} \label{Eq: ws logaritmik}
+    v_{\text{wind,hub}} = v_{\text{wind,data}} \cdot \frac{\ln \left( \frac{h_{\text{hub}} - d}{z_0} \right)}{\ln \left( \frac{h_{\text{data}} - d}{z_0} \right)}
+\end{equation}
+
+$v$ adalah kecepatan angin, $h$ adalah ketinggian, $z_{0}$ adalah \textit{roughness length}, dan $d$ adalah \textit{boundary layer offset} (dapat diestimasi dengan $d=0.7 \cdot obstacle height$). Apabila diberikan $d=0$, maka didapatkan persamaan \ref{Eq: ws logaritmik d0} \cite{windkraftanlagen}.
+
+\begin{equation} \label{Eq: ws logaritmik d0}
+    v_{\text{wind,hub}} = v_{\text{wind,data}} \cdot \frac{\ln \left( \frac{h_{\text{hub}}}{z_0} \right)}{\ln \left( \frac{h_{\text{data}}}{z_0} \right)}
+\end{equation}
+
+$h_{data}$ adalah ketinggian dari data kecepatan angin $v_{wind,data}$ yang diberikan dihitung, dan $v_{wind,hub}$ adalah kecepatan angin pada ketinggian $hub$ dari \textit{wind turbine} \cite{windkraftanlagen}.
+
+\begin{equation} \label{Eq: ws hellman}
+    v_{\text{wind,hub}} = v_{\text{wind,data}} \cdot \left(\frac{h_{\text{hub}}}{h_{\text{data}}}\right)^{\alpha}
+\end{equation}
+
+Menurut studi, pada persamaan Hellman \textit{exponent} nilai $\alpha$ memiliki nilai $1/7$ untuk \textit{onshore} dan memiliki nilai $1/9$ untuk \textit{offshore}. Hellman \textit{exponent} juga dapat dihitung dengan persamaan \ref{Eq: eksponen hellman} dengan $zo$ merupakan \textit{roughness length} \cite{windkraftanlagen}.
+
+\begin{equation} \label{Eq: eksponen hellman}
+    \alpha = \frac{1}{ln\left(\frac{h_{hub}}{z0}\right)}
+\end{equation}
+
+\subsubsection{Analisis Data Angin dengan \textit{Weibull Distribution}}
+
+\textit{Weibull distribution} merupakan salah satu tipe distribusi probabilitas kontinyu yang banyak digunakan dalam analisis keteknikan, analisis data kejadian, dan analisis \textit{realibility} karena kemampuannya untuk beradaptasi pada berbagai situasi. Distribusi ini mampu menampung rentang data yang sangat besar dari berbagai bidang mulai dari ekonomi, biologi, dan keteknikan. Bidang-bidang ini memiliki nilai probabilitas yang ekstrim. Parameter yang dimiliki oleh distribusi ini dapat digunakan untuk memodelkan banyak jenis perilaku dari kejadian tertentu sehingga dalam analisis keteknikan distribusi Weibull seringkali digunakan dalam analisis statistik dari kecepatan angin dan energi angin pada tahap \textit{feasibility study} pembangunan PLTB \cite{weibull_theory}. Grafik distribusi Weibull akan menunjukkan hubungan antara besaran suatu nilai pada sumbu horizontal dan probabilitas kejadian pada sumbu vertikal. Persamaan. Persamaan \ref{eq: Persamaan weibull} menunjukkan persamaan distribusi Weibull beserta parameter-parameter didalamnya.
+
+\begin{equation}
+\label{eq: Persamaan weibull}
+f\left(\upsilon\right)=\left(\frac{k}{c}\right)\left(\frac{\upsilon}{c}\right)^{k-1}\exp\left[-\left(\frac{\upsilon}{c}\right)^{k}\right]\left(\upsilon>0;\ k,\ c>0\right)
+\end{equation}
+
+\noindent{Keterangan:}\\
+$k$ : Konstanta \textit{shape factor} \\
+$c$ : Konstanta \textit{scale factor}\\
+$\upsilon$ : Kecepatan angin ($m/s$)\\
+
+\noindent{\textit{Shape factor} atau faktor bentuk dengan $1\le k\le 10$ dapat dicari dengan dilakukan pendekatan. Dibawah ini merupakan persamaan untuk mencari konstanta} \textit{k} 
+
+\begin{equation}
+k=\left(\frac{\sigma_{\upsilon}}{V}\right)^{-1.086}\left(1\le k\le10\right)
+\end{equation}
+\noindent{Keterangan:}\\
+$\sigma_{\upsilon}$ : Simpangan baku kecepatan angin,\\
+$V$ : Rata-rata kecepatan angin ($m/s$).\\
+
+\noindent{dibawah ini merupakan persamaan untuk mencari konstanta} \textit{c} 
+\begin{equation}
+c=\frac{V}{\Gamma\left(1+\frac{1}{k}\right)}
+\end{equation}
+\noindent{Keterangan:}\\
+$V$ : Kecepatan rata-rata angin ($m/s$),\\
+$\Gamma$ : Fungsi Gamma,\\
+$k$ : Konstanta \textit{shape factor}.
+
+\subsubsection{Teori Momentum Satu Dimensi dan \textit{Betz Limit}}
+
+Teori ini dikembangkan pertama kali oleh insinyur dari Jerman bernama Albert Betz yang mempelajari mengenai prinsip kerja \textit{wind turbine}. Teori ini menjelaskan secara runut mengenai energi maksimal yang bisa didapatkan dari aliran fluida terbuka seperti air atau udara yang tidak dikelilingi oleh penutup. Teori ini menjadi landasan utama dalam memahami mesin yang dikendalikan oleh angin layaknya teori Carnot yang menjelaskan konsep mesin pembakaran.
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=10cm]{assets/chapter-2/actuator disk.png}}
+\end{frame}
+\caption{Aliran fluida yang melalui turbin ideal.}
+\label{Fig: Aliran Fluida Betz}
+\end{figure}
+
+Berdasarkan gambar \ref{Fig: Aliran Fluida Betz} aliran udara yang melintasi bagian imajiner turbin S1, ditempatkan
+melawan arah angin dari bidang rotasinya mempunyai kecepatan $U_1$. Aliran udara melintasi bagian imajiner S2 yang ditempatkan melawan arah angin dari bidang rotasinya memiliki kecepatan $U_2$. Fluida tersebut tidak dapat dimampatkan dan kecepatannya konstan di seluruh penampang S. Turbin merupakan \textit{actuator disk} dengan ketebalan yang sangat kecil dan tidak mempunyai kerugian gesekan, juga tidak mengubah arah aliran.
+
+\begin{equation}
+S_1.V_1 = S_2.V_2 = S.V
+\end{equation}
+\noindent{Keterangan:}\\
+$S_1$ : Luas penampang bagian 1\\
+$S_2$ : Luas penampang bagian 2\\
+$U_1$ : Kecepatan angin pada penampang 1\\
+$U_2$ : Kecepatan angin pada penampang 2\\
+\begin{equation}
+C_P = 4a(1-a)^2
+\label{eq: cp equation}
+\end{equation}
+\noindent{Keterangan:}\\
+$C_P$ : Koefisien Daya\\
+$a$ : Konstanta maksimal $C_P$\\
+
+Maksimal nilai $C_p$ didefinisikan sebagai titik maksimum persamaan \ref{eq: cp equation} atau turunan dari koefisien daya pada persamaan \ref{eq: cp equation} terhadap a sama dengan nol. Kalkulasi ini akan menghasilkan nilai $a = 1/3$. Apabila dimasukkan kembali pada persamaan \ref{eq: cp equation} akan didapatkan
+
+\begin{equation}
+	C_{p,max} = 16/27 = 0.592
+\label{eq: betz limit}
+\end{equation} 
+Nilai pada persamaan \ref{eq: betz limit} kemudian yang biasa disebut sebagai betz limit. Nilai ini memberikan kesimpulan bahwa energi maksimal yang dapat di ekstrak dari angin sebesar 0,592 dari total energi pada angin.
+
+\begin{equation}
+\label{eq: pout}
+P_{out}=\frac{1}{2}{\rho}AU^{3}\left(C_{p}\right)
+\end{equation}
+\noindent{Keterangan:}\\
+$P_{out}$ : Daya mekanik \textit{output}\\
+$\rho$ : Rapat massa ($kg/m^3$)\\
+$A$ : Luas sapuan rotor \textit{blade} ($m^2$)\\
+$U$ : Kecepatan angin ($m/s$)\\
+$C_P$ : Koefisien daya\\
+
+\subsubsection{Teori Dari \textit{Wing Section}}
+\textit{Blade} merupakan komponen utama pada mesin yang digerakkan oleh energi angin. \textit{Wind turbine} modern maupun kincir angin kuno digerakkan oleh komponen utama berupa \textit{blade} turbin \cite{rosato2018small}. Pada dasarnya, \textit{Blade} pada \textit{wind turbine} tidak lain merupakan sebuah sayap pesawat yang bergerak dengan cara berputar. Cara operasi \textit{blade} turbin berkaitan erat dengan teori \textit{wing section} atau biasa disebut \textit{airfoil}.
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=12cm]{assets/chapter-2/airfoil.png}}
+\end{frame}
+\caption{Bentuk \textit{airfoil} pada \textit{blade} turbin.}
+\label{Fig: Airfoil Desain}
+\end{figure}
+
+\noindent{Keterangan:}\\
+A : Titik terdepan,\\
+B : Titik belakang,\\
+Garis A ke B : \textit{Chord} profil,\\
+Garis putus-putus : Garis \textit{Garis camber},\\
+$\iota $ : Panjang \textit{chord},\\
+$\alpha $ : \textit{Angle of attack} atau sudut \textit{pitch}. Ini adalah sudut antara \textit{chord} dan arah angin,\\
+$\alpha_0 $ : \textit{Angle of attack} dimana gaya angkat profil nol.\\
+
+Garis \textit{camber} adalah geometrik titik tengah antara extrados dan intrados. Secara umum, \textit{airfoil} diklasifikasikan menjadi cekung-cembung, bikonveks, dan datar-cembung. Sisi bawah yang mengacu pada tepi depan disebut intrados dan sisi atas disebut ekstrados. \textit{Airfoil} juga diklasifikasikan berdasarkan ketebalan relatif atau koefisien kehalusannya, yang didefinisikan sebagai berikut:
+\begin{equation}
+	e=\frac{h}{l}
+\end{equation}
+\noindent{Keterangan:}\\
+$h$ : Ketebalan maksimum \textit{airfoil},\\
+$l$ : Tali pengikat \textit{airfoil}.
+
+\subsubsection{Konsep Aerodinamika dan \textit{Airfoil}}
+
+\textit{Airfoil} adalah struktur dengan bentuk geometris tertentu yang berfungsi untuk menghasilkan gaya mekanis akibat gerakan relatif \textit{airfoil} dan fluida di sekitarnya. \textit{blade} \textit{wind turbine} dan beberapa aplikasi lain seperti sayap pesawat menggunakan \textit{airfoil} untuk mendapatkan tenaga mekanis \cite{buku2_manwell2010wind}. Penampang \textit{blade} \textit{wind turbine} apabila dipotong melintang memeiliki bentuk \textit{airfoil}. Perancangan lebar dan panjang \textit{blade} berfungsi untuk mendapatkan kinerja aerodinamika yang diinginkan dan daya generator yang didapatkan.
+
+\subsubsection{Desain \textit{Blade}}
+
+Desain \textit{blade} dirancang sedemikian rupa sehingga memberikan mampu mengubah energi kinetik menjadi torsi secara efektif dan efisien. \textit{Blade} dirancang sehingga memiliki sifat struktural yang menjadmin kekuatan struktur dan tahan terhadap \textit{fatigue} untuk operasi pembangkit listrik yang berumur panjang. \textit{Blade} harus dirancang dengan menggunakan bahan berkualitas dengan biaya yang paling minimum sehingga dapat diterima oleh individu atau kelompok yang ingin membangun pembangkit listrik dari energi angin. Perancangan desain \textit{blade} \textit{wind turbine} diawali dengan mengasumsikan aliran \textit{uniform axial} di bagian \textit{ upstream}, aliran \textit{two-dimensional} yang mengalir di atas \textit{blade}, dan operasi pada keadaan \textit{steady state}. Semua parameter diatur dibawah desain kondisi aerodinamika yang spesifik yang didefinisikan sebagai hubungan kecepatan rotasi rotor dengan kecepatan angin yang datang menabrak \textit{blade}.
+
+\subsubsection{Teori Momentum dan Teori \textit{Blade Element}}
+
+Performa dan efektivitas aerodinamika dari \textit{blade} ditentukan oleh banyak parameter. Salah satu perhitungan untuk mengetahui efektivitas dan performa dari \textit{blade} adalah dengan menggunakan \textit{Blade Element Momentum} (BEM). Pada \textit{wind turbine} terdapat \textit{airfoil} yang akan menimbulkan gaya angkat berdasarkan perbedaan tekanan pada tiap bagian \textit{airfoil}. Aliran udara di sekitar rotor \textit{wind turbine} yang biasanya diwakili dengan "actuator disk" dapat diwakili dengan hukum kekekalan momentum linier dan sudut. Aliran tersebut didefinisikan oleh faktor induksi aksial dan sudut yang merupakan fungsi dari ekstraksi daya dan gaya dorong rotor. Hal ini digunakan untuk menentukan aliran udara pada \textit{airfoil} rotor. Geometri rotor dan karakteristik gaya angkat dan tarikan \textit{airfoil} rotor dapat digunakan untuk menentukan bentuk rotor. Jika kita memiliki spesifikasi atau melalui spesifikasi rotor.
+
+Pada perhitungan ini menggunakan teori momentum dan teori \textit{blade element} sebagai dasar analisis. Teori momentum mengacu pada analisis \textit{control volume} gaya-gaya pada \textit{blade} berdasarkan hukum kekekalan momentum linier dan sudut. Teori \textit{blade element} mengacu pada analisis gaya pada \textit{section} sebagai fungsi geometri \textit{blade}. Hasil dari pendekatan dua teori ini dapat digabungkan menjadi apa yang dikenal sebagai teori \textit{Blade Element Momentum} (BEM). Teori ini dapat digunakan untuk mengetahui hubungan antara bentuk \textit{blade} dan kemampuan motor dalam mengekstrak energi dari angin. 
+
+Gaya pada \textit{blade} \textit{wind turbine} dapat dinyatakan sebagai fungsi dari koefisien \textit{lift force}, \textit{drag force}, dan \textit{angle of attack}. Dalam analisis BEM, \textit{blade} diasumsikan sebagai jumlahan N \textit{blade section}. Selain itu, perhitungan ini juga mengasumsikan tidak ada interaksi aerodinamika antar elemen dan gaya pada \textit{blade} ditentukan hanya oleh karakteristik \textit{lift force} dan \textit{drag force} dari bentuk \textit{airfoil} \textit{blade}. Dalam menganalisis gaya-gaya pada bagian \textit{blade}, \textit{lift force} dan \textit{drag force} tegak lurus dan sejajar terhadap angin efektif atau relatif. Angin relatif merupakan penjumlahan vektor kecepatan angin pada rotor dan kecepatan angin akibat putaran \textit{blade}. Komponen rotasi ini adalah penjumlahan vektor kecepatan \textit{blade section} dan atau \textit{induced angular velocity} dari kekekalan momentum sudut.
+
+\subsection{Efek Udara Pada \textit{Blade}}
+
+Angin berdampak pada \textit{blade} secara keseluruhan akan menghasilkan resultan gaya \textit{F} yang pada umumnya mengikuti arah relatif dari kecepatan angin. Gaya yang disebut dengan gaya aerodinamika atau gaya dari udara dapat dihitung dengan persamaan berikut ini.
+
+\begin{equation}
+F=\frac{1}{2}\rho C_{t}V^{2}A
+\label{eq: Persamaan gaya aerodinamis}
+\end{equation}
+
+\noindent Keterangan :\\
+$\rho$ : Kerapatan udara ($kg/m^3$),\\
+$C_{t}$ : Koefisien total aerodinamika ,\\
+$V$ : Kecepatan angin ($m/s$),\\
+$A$ : Luas lingkaran ($m^2$)\\
+
+\subsubsection{Koefisien \textit{Lift Force}, \textit{Drag Force}, dan Momen}
+
+Koefisien koefisien \textit{lift force}, \textit{drag force}, dan momen merupakan parameter penting dalam aerodinamika yang merupakan gaya yang bekerja pada suatu benda dalam sebuah fluida seperti \textit{airfoil}. Koefisien gaya angkat ($C_l$) mewakili gaya angkat yang dihasilkan oleh suatu benda dan dipengaruhi oleh faktor-faktor seperti bentuk benda dan sudut serang. Koefisien hambatan ($C_d$) mengukur gaya hambat yang dialami benda akibat hambatan udara. Koefisien ini sangat penting dalam memahami aerodinamika kendaraan, \textit{airfoil}, dan struktur dalam aliran fluida. Selain itu, koefisien momen ($C_m$) menggambarkan kecenderungan suatu benda untuk berputar pada sumbu tertentu. Hal ini penting untuk melakukan analisis sistem aerodinamika. Koefisien momen dipengaruhi oleh faktor-faktor seperti bentuk benda, pusat gravitasinya, dan distribusi gaya aerodinamika. Pada dasarnya koefisien \textit{lift force}, \textit{drag force}, dan momen merupakan parameter mendasar dalam aerodinamika yang mempengaruhi kinerja dan kestabilan suatu benda dalam aliran fluida. Banyak teknik yang bisa digunakan yang bertujuan untuk memahami dan mengoptimalkan ketiga koefisien ini guna meningkatkan efisiensi aerodinamika.
+
+\subsubsection{Representasi Koefisien Aerodinamika}
+
+Hubungan antara \textit{Pitch Angle} $\alpha$, $C_d$, $C_m$, dan $C_l$ sangat bervariasi dab bergantung dari bentuk \textit{airfoil}. Hubungan keempatnya sangat kompleks dan sangat sulit untuk dimodelkan dengan rumus analitis \cite{rosato2018small}. Kurva yang dihasilkan secara umum disebut sebagai polar. Terdapat tiga cara untuk merepresentasikan hubungan $\alpha$, $C_d$, $C_m$, dan $C_l$, yaitu dengan kartesius, \textit{Eiffel's Polar}, \textit{Lilienthals Polar}, dan gabungan \cite{rosato2018small}.
+
+\begin{figure}[h]
+\begin{frame}{\includegraphics[width=14cm]{assets/chapter-2/plot_grafik_cl_cm_cd.png}}
+\end{frame}
+\caption{Representasi kartesius koefisien aerodinamika \textit{airfoil}.}
+\label{Fig: Plot cl cm cd}
+\end{figure}
+
+Eiffel's polar adalah antara \textit{lift coefficient} dan \textit{drag coefficient}. Di dalam literatur sering disebut dengan istilah lain, di antaranya sering disebut sebagai \textit{glide coefficient}/\textit{glide ratio}, atau \textit{aerodynamic efficiency coefficient}, atau rasio \textit{lift force} dengan \textit{drag force} (rasio $L/D$), atau fineness ratio, f. Koefisien f biasanya diplot sebagai fungsi dari sudut $\theta$. Pada Eiffel polar, f maksimum ketika ada garis lurus yang berpusat di titik \textit{origin} sumbu bersinggungan dengan polar tersebut.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=6cm]{assets/chapter-2/clcd.png}
+\caption{Representasi kartesius koefisien aerodinamika \textit{airfoil}.}
+\label{Fig: Plot clcd}
+\end{figure}
+
+\textit{Lilienthal’s polar} sebenarnya adalah grafik kartesian, akan tetapi koefisien yang diwakili bukanlah Cz dan Cx, melainkan proyeksinya masing-masing tegak lurus dan sejajar dengan \textit{chord} \textit{airfoil}, Cr dan Ct. Hubungan kedua sistem koefisien dengan sudut \textit{pitch} diberikan dengan persamaan \ref{Eq: Lilienthal1} dan \ref{Eq: Lilienthal2}.
+
+\begin{equation}
+C_t = C_z \cdot \sin{\alpha} - C_x \cdot \cos{\alpha}
+\label{Eq: Lilienthal1}
+\end{equation}
+\begin{equation}
+C_r = C_z \cdot \cos{\alpha} + C_x \cdot \sin{\alpha}
+\label{Eq: Lilienthal2}
+\end{equation}
+
+\subsubsection{Definisi dan Terminoogi}
+Di dalam memahami berbagai jenis \textit{wind turbine} terdapat beberapa koefisien tak berdimensi yang penting untuk diketahui. Koefisien-koefisien ini juga berguna untuk menghitung beban mekanis, kecepatan putaran, dan parameter lainnya yang sangat berguna dalam melakukan analisis \textit{wind turbine}.
+
+\noindent{\textbf{\textit{Solidity Coefficient} $\sigma$ }}
+
+\textit{Solidity Coefficient} merupakan rasio antara luas \textit{blade} dan hub dengan luas yang disapu oleh rotor. Secara umum, mesin yang digerakkan oleh angin dengan \textit{solidity} tinggi memiliki torsi tinggi dan kecepatan putaran rendah. Karakteristik ini cocok untuk menggerakkan textit{positive displacement water pumps}. Sebaliknya, turbin dengan \textit{solidity} rendah mempunyai karakteristik yang berlawanan dan lebih cocok untuk menggerakkan pompa sentrifugal atau generator listrik.
+
+\begin{equation}
+	\sigma  = \frac{a}{A}
+	\label{eq: solidity equation}
+\end{equation}
+
+\noindent Keterangan: \\
+$\sigma$ : Rotor \textit{solidity},\\
+$a$ : Luas \textit{blade} ($m^2$),\\
+$A$ : Luas area sapuan \textit{blade} ($m^2$).
+
+\noindent{\textbf{\textit{Specific Speed} $\lambda $ }}
+
+\textit{Specific speed} adalah perbandingan antara kecepatan tangensial ujung \textit{blade} dan kecepatan angin. \textit{Specific speed} biasa disebut juga sebagai \textit{Tip Speed Ratio} (TSR). TSR sangat berguna dalam melakukan analisis \textit{wind turbine} terutama dalam analisis koefisien daya ($C_p$).
+
+\begin{equation}
+	\lambda=\frac{\omega \cdot R}{V}=\frac{\pi\cdot D\cdot N}{60\cdot V}
+	\label{eq: Specific speed equation}
+\end{equation}
+
+\noindent Keterangan:\\
+$\lambda$ : Specific speed,
+$\omega $ : Angular speed ($rad/s$),\\
+$N$ : Angular speed (RPM or turns/min),\\
+$V$ : Speed of the wind ($m/s$),\\
+$R$ : $D/2$ : Radius ($m$).\\
+
+\noindent{\textbf{Koefisien Torsi Motor $C_M $ }}
+
+$C_M $ berbeda dengan koefisien momen $C_m $ yang telah didefinisikan sebelumnya. Koefisien torsi motor didefinisikan sebagai berikut:
+
+\begin{equation}
+C_{M}=\frac{2\cdot M}{\rho\cdot S\cdot R\cdot V^{2}}
+\label{eq: Koefisien torsi motor equation}
+\end{equation}
+
+\noindent Keterangan:\\
+$M$ : Torsi motor ($N_m$),\\
+$S$ : Area sapuan oleh \textit{blades} ($m^{2}$),\\
+$V$ : Kecepatan angin ($m/s$),\\
+$R$ : $D/2$ : Panjang jari-jari rotor ($m$),\\
+$\rho$ : Kerapatan udara ($kg/m^{3}$).\\
+
+
+\noindent{\textbf{Koefisien Gaya Aksial $C_F $ }}
+
+Koefisien gaya aksial $C_F $ didefinisikan sebagai berikut:
+
+\begin{equation}
+	C_{F}=\frac{2\cdot F}{\rho\cdot S\cdot R\cdot V^{2}}
+	\label{eq: Koefisien gaya aksial equation}
+\end{equation}
+
+\noindent{Keterangan:}\\
+$F$ : Gaya aksial ($N$),\\
+$S$ : Area sapuan oleh \textit{blades} ($m^{2}$),\\
+$V$ : Kecepatan angin ($m/s$),\\
+$R$ : $D/2$ : Panjang jari-jari rotor ($m$),\\
+$\rho$ : Kerapatan udara ($kg/m^{3}$).\\
+
+\noindent{\textbf{Koefisien Daya $C_p $ }}
+
+$C_P $ berbeda dengan pusat tekanan $CP $ yang telah didefinisikan sebelumnya. Koefisien daya didefinisikan sebagai berikut:
+
+\begin{equation}
+C_{P}=\frac{2\cdot P}{\rho\cdot S\cdot V^{3}}
+\label{eq: Koefisien daya equation}
+\end{equation}
+
+\noindent{Keterangan:}\\
+$P$ : Daya dari turbin ($W$),\\
+$S$ : Area sapuan oleh \textit{blades} ($m^{2}$),\\
+$V$ : Kecepatan angin ($m/s$),\\
+$\rho$ : Kerapatan udara ($kg/m^{3}$).\\
+
+\subsection{Klasifikasi \textit{Wind Turbine}}
+
+textit{wind turbine} memiliki banyak tipe dan jenis tetapi \textit{Vertical Axis Wind Turbine} dan \textit{Horizontal Axis Wind Turbine} adalah dua di antara jenis-jenis \textit{wind turbine} yang paling sering dijumpai. Masing-masing tipe \textit{wind turbine} memiliki karakteristik, kelebihan, dan kekurangan yang cocok untuk diaplikasikan pada keadaan dan kondisi tertentu. Jenis-jenis akan dijelaskan lebih lanjut pada pembahasan berikutnya.
+
+\subsubsection{\textit{Vertical Axis Wind Turbine}}
+
+\textit{Vertical Axis Wind Turbine} (VAWT) merupakan salah satu jenis \textit{wind turbine} yang memiliki poros rotasi berbentuk vertikal yang tegak lurus terhadap arah datangnya angin. Berbeda dengan HAWT, VAWT memiliki karakteristik unik yang membuatnya cocok untuk aplikasi tertentu. VAWT tidak memerlukan \textit{blade} yang panjang dan menara yang tinggi, sehingga dapat diaplikasikan di daerah perkotaan, lingkungan sekitar, dan perumahan \cite{karakteristik_vawt}. Keunggulan ini memungkinkan VAWT untuk memanfaatkan energi angin secara efisien di lokasi tertentu sekaligus memberikan efek estetika pada bangunan dan lingkungan sekitarnya. VAWT memiliki beberapa tipe utama, yaitu tipe Darrieus, Savonius, dan H-rotor. Meskipun VAWTs umumnya memiliki efisiensi yang lebih rendah dibandingkan HAWT dalam aplikasi skala besar, VAWT menunjukkan potensi peningkatan kinerja yang signifikan. Sebuah studi yang dipublikasikan di Nature Communications pada April 2024 mengungkapkan bahwa penggunaan \textit{machine learning} untuk mengoptimalkan sudut \textit{pitch} VAWT dapat meningkatkan efisiensi turbin hingga 200\% dan mengurangi getaran yang mengancam struktur sebesar 77\% \cite{ScienceDaily_2024}.
+
+Salah satu keunggulan utama VAWTs adalah kemampuannya untuk menangkap angin dari berbagai arah tanpa memerlukan mekanisme yaw seperti pada HAWTs. Hal ini membuat VAWTs lebih cocok untuk lingkungan dengan pola angin yang turbulen atau sering berubah arah, seperti di daerah perkotaan. Selain itu, VAWTs umumnya beroperasi pada kecepatan rotasi yang lebih rendah dibandingkan HAWTs, yang menghasilkan tingkat kebisingan yang lebih rendah. Karakteristik ini, ditambah dengan profil yang lebih rendah, membuat VAWTs lebih ramah lingkungan dan lebih mudah diterima oleh masyarakat di area pemukiman.
+
+\subsubsection{\textit{Horizontal Axis Wind Turbine}}
+
+\textit{Horizontal Axis Wind Turbine} (HAWT) adalah jenis \textit{wind turbine} yang paling umum digunakan untuk pembangkit listrik skala besar maupun skala kecil. Turbin ini terdiri dari menara dengan \textit{nacelle} di bagian atas yang terdapat generator, \textit{gearbox}, dan komponen penting lainnya. Rotor biasanya terdiri dari tiga \textit{blade} turbin aerodinamika yang dipasang pada poros horizontal dan menghadap ke arah hembusan angin. Saat angin mengalir melewati \textit{blade} maka akan menciptakan gaya angkat yang menyebabkan rotor berputar dan menggerakkan generator untuk menghasilkan listrik. HAWT biasanya dirancang untuk berputar secara otomatis untuk menghadap ke arah datangnya angin dan menyesuaikan sudut \textit{pitch}-nya untuk mengoptimalkan kinerja dalam berbagai kondisi angin.
+
+Keuntungan utama HAWT di antaranya adalah efisiensi tinggi dalam mengubah energi angin menjadi listrik mencapai lebih dari 40\% \cite{efisiensi_40_persen}. HAWT memungkinkan penggunaan tower yang tinggi sehingga memungkinkan mendapatkan angin yang lebih kuat dan lebih konsisten di ketinggian yang lebih tinggi, sehingga meningkatkan produksi energi. Namun, HAWT juga memiliki beberapa kelemahan di antaranya ukurannya yang besar sehingga lebih sulit dalam instalasi dan pemasangan, terutama untuk \textit{wind farm} lepas pantai. HAWT juga dapat menimbulkan kebisingan yang mungkin menimbulkan dampak sosial terutama bagi masyarakat sekitar. Terlepas dari tantangan-tantangan ini, HAWT tetap menjadi teknologi yang mendominasi pembangkit energi angin karena keandalan, skalabilitas, dan efektivitas biayanya yang telah terbukti untuk proyek pembangkit listrik tenaga angin skala besar.
+
+\subsubsection{Perbandingan Tipe \textit{wind turbine}}
+
+Gambar \ref{Fig: Perbandingan performa} menunjukkan perbandingan antara efisiensi aerodinamika berbagai jenis \textit{wind turbine}. Untuk membandingkan performa dari tiap jenis \textit{wind turbine} digunakan parameter berupa koefisien daya $C_p$ sebagai fungsi dari \textit{tip speed ratio}$\lambda$. Gambar \ref{Fig: Perbandingan performa} memberikan gambaran grafik efisiensi aerodinamika yang dimiliki oleh masing-masing jenis \textit{wind turbine}. 
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=10cm]{assets/chapter-2/perbandingan_wt.png}}
+\end{frame}
+\caption{Perbandingan performa dari tiap tipe \textit{wind turbine}.}
+\label{Fig: Perbandingan performa}
+\end{figure}
+
+Gambar \ref{Fig: Perbandingan sudu} menunjukkan pengaruh jumlah \textit{blade} terhadap efisiensi aerodinamika rotor. Gambar \ref{Fig: Perbandingan performa} dan Gambar \ref{Fig: Perbandingan sudu} tersebut memberikan gambaran mengenai pengaruh desain \textit{wind turbine} terhadap performa yang bisa didapatkan. Berdasarkan kedua gambar tersebut dapat diketahui informasi, di antaranya \textit{wind turbine} sumbu horizontal lebih efisien dibandingkan \textit{wind turbine} sumbu vertikal karena operasinya yang lebih baik sesuai dengan postulat Betz. VAWT kurang memiliki kesesuaian dengan konsep "\textit{actuator disk}." Sebaliknya, HAWT lebih sesuai dengan konsep "\textit{actuator disk of infinitesimal thickness”}" yang dipostulatkan dalam model matematika Betz sehingga cara kerja HAWT mirip dengan bentuk ideal.
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=10cm]{assets/chapter-2/perbandingan_sudu.png}}
+\end{frame}
+\caption{Perbandingan performa dari jumlah \textit{blade} \textit{wind turbine}.}
+\label{Fig: Perbandingan sudu}
+\end{figure}
+
+\subsection{\textit{Dimensionless Number} (Bilangan Reynold)}
+Bilangan Reynold atau \textit{Reynolds number} (Re) adalah satuan tak berdimensi yang sangat berguna pada cabang ilmu dinamika fluida yang mengkarateristisasi stabilitas dari fluida. Bilangan Reynolds dapat dihitung dengan mencari rasio dari gaya inersia terhadap gaya gesek yang bekerja pada suatu fluida yang berjumlah banyak \cite{Baker_2019_Reynolds}. Di dalam dinamika fluida, bilangan Reynold membantu untuk memprediksi pola aliran di dalam situasi aliran fluida yang berbeda. Bilangan Reynold dapat dihitung dengan persamaan berikut ini.
+
+\begin{equation}
+Re = \frac{\rho\upsilon L}{\mu} = \frac{\upsilon L}{v}
+\end{equation}
+
+\noindent{Keterangan : \\}
+$\mathit{\rho}$ : Kerapatan fluida (kg/m³),\\
+$\mathit{\upsilon}$ : Kecepatan fluida (m/s),\\
+\textit{L} : Karakteristik dimensi linier (m),\\
+$\mathit{\mu}$ : Viskositas dinamis dari fluida (Pa·s),\\
+\textit{v} : Viskositas kinematik dari fluida ($\mathit{v = \mu/\rho}$)(m²/s).
+
+\subsection{Analisis \textit{Computational Fluid Dynamics}}
+
+Analisis CFD merupakan salah cabang di mekanika fluida yang memungkinkan penggunaan persamaan matematis yang berhubungan dengan fluida untuk digunakan dalam menyelesaikan masalah pada situasi yang kompleks pada aliran fluida \cite{cfd_what_1} \cite{cfd_what_2}. Pada analisis CFD persamaan fluida digantikan oleh pendekatan diskret pada suatu titik yang cukup dekat sehingga penyelesaiannya tidak bergantung pada posisi titik. Analisis CFD biasanya digunakan untuk melakukan simulasi guna memprediksi aliran fluida, perpindahan panas, perpindahan massa, reaksi kimia, dan fenomena sejenis dengan penyelesaian persamaan matematis.
+
+\subsection{Analisis \textit{Blade Element Momentum}}
+
+\textit{Blade Element Momentum} (BEM) atau Teori BEM merupakan kombinasi dari teori \textit{blade element} dan teori momentum untuk mengalkulasi dan mengevaluasi performa dari \textit{wind turbine} \cite{tentang_BEM}. Teori BEM membagi \textit{blade} menjadi beberapa elemen tersendiri dengan panjang tertentu. Masing-masing bagian elemen kemudian diberikan bentuk \textit{airfoil} dengan panjang \textit{chord} tertentu dan sudut \textit{twist} yang berbeda-beda \cite{tentang_BEM}. Pada analisis ini, karakteristik aerodinamika terutama gaya \textit{lift} dan \textit{drag} dari \textit{airfoil} yang digunakan, serta panjang \textit{chord} dan sudut \textit{twist} yang diperhtungkan dalam analisis ini. Setiap elemen \textit{blade} mengalami kecepatan rotasi yang sedikit berbeda, sudut \textit{twist} yang berbeda, dan panjang \textit{chord} yang berbeda. Oleh karena itu, gaya-gaya yang beraksi pada elemen \textit{blade} hanya ditentukan oleh gaya \textit{lift} dan gaya \textit{drag}. Teori BEM sering digunakan karena tergolong sederhana, tetapi memberikan hasil yang cukup akurat \cite{tentang_BEM}. Gambar \ref{Fig: BEM Model} menunjukkan model dari \textit{blade} dengan menggunakan teori \textit{Blade Element Momentum}.
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=5cm]{assets/chapter-2/BEM_model.png}}
+\end{frame}
+\caption{Model untuk \textit{blade Element Momentum}.}
+\label{Fig: BEM Model}
+\end{figure}
+
+\noindent\textit{Axial} dan \textit{tangential induction factors} didefinisikan oleh persamaan \ref{Eq: axial factor} dan \ref{Eq: induction factor}.
+
+\begin{equation}
+a = \frac{U_{\infty} - u}{U_{\infty}}
+\label{Eq: axial factor}
+\end{equation}
+
+\begin{equation}
+a' = \frac{\omega}{2\Omega}
+\label{Eq: induction factor}
+\end{equation}
+
+\noindent$u$ adalah \textit{axial velocity} pada rotor dan $U_{\infty}$ adalah \textit{incoming flow velocity}. $\Omega$ adalah kecepatan sudut rotor dan $\omega$ adalah \textit{wake angular velocity}. 
+Parameter performa dari \textit{horizontal axis wind turbine} adalah koefisien daya ($C_P$), \textit{thrust coefficient} ($C_T$) dan \textit{tip speed ratio} $\lambda$. $\lambda_r$ adalah \textit{local speed ratio} dan $\lambda$ adalah \textit{tip speed ratio} didefinisikan dengan persamaan \ref{Eq: local speed ratio} dan \ref{Eq: tsr bem}.
+
+\begin{equation}
+\lambda_r = \frac{\Omega r}{U_{\infty}}
+\label{Eq: local speed ratio}
+\end{equation}
+
+\begin{equation}
+\lambda = \frac{\Omega R}{U_{\infty}}
+\label{Eq: tsr bem}
+\end{equation}
+
+\noindent Dengan mengikuti penurunan persamaan dari teori BEM, \textit{axial} dan \textit{tangential induction factors} secara berurutan diberikan oleh persamaan \ref{Eq: axial bem} dan \ref{Eq: tangential bem}. 
+
+\begin{equation}
+a = \frac{1}{1 + \frac{4 \sin^2 \phi}{\sigma C_n}}
+\label{Eq: axial bem}
+\end{equation}
+
+\begin{equation}
+a' = \frac{1}{\frac{4 \sin \phi \cos \phi}{\sigma C_t} - 1}
+\label{Eq: tangential bem}
+\end{equation}
+
+\noindent $\phi$ adalah \textit{flow angle} atau sudut dari \textit{relative wind} atau sudut \textit{airfoil} yang mengarah ke aliran seperti ditunjukkan pada gambar [].
+
+\begin{equation}
+\phi = \tan^{-1} \left( \frac{a' \lambda_r}{a} \right)
+\end{equation}
+
+\noindent$\sigma$ adalah \textit{solidity} untuk tiap elemen, $C_n$ dan $C_t$ adalah koefisien gaya normal dan gaya tangensial. $C_D$ dan $C_L$ adalah koefisien \textit{drag} dan \textit{lift} dari \textit{airfoil} untuk elemen tertentu.
+
+\begin{equation}
+\sigma = \frac{Bc}{2\pi r}
+\end{equation}
+
+\begin{equation}
+C_n = C_L \cos \phi + C_D \sin \phi
+\end{equation}
+
+\begin{equation}
+C_t = C_L \sin \phi - C_D \cos \phi
+\end{equation}
+
+\noindent Koefisien daya $C_P$ dapat dihitung dengan persamaan \ref{Eq: persamaan cp}
+
+\begin{equation}
+C_P = \frac{8}{\lambda^2} \int_{\lambda_h}^{\lambda} \lambda_r^3 a' (1 - a) \left[1 - \frac{C_D}{C_L} \cot \phi \right] d\lambda_r
+\label{Eq: persamaan cp}
+\end{equation}
+
+\begin{equation}
+C_T = 
+\begin{cases} 
+4a(1 - a)F & \text{untuk } a \leq a_c \\
+4(a_c^2 + (1 - 2a_c)a)F & \text{untuk } a > a_c 
+\end{cases}
+\end{equation}
+
+\begin{equation}
+a = \frac{1}{2} \left[ 2 + K(1 - 2a_c) - \sqrt{(K(1 - 2a_c) + 2)^2 + 4(K a_c^2 - 1)} \right]
+\end{equation}
+
+\begin{equation}
+K = \frac{4F \sin^2 \phi}{\sigma C_n}
+\end{equation}
+
+\begin{equation}
+\phi = \frac{2}{3} \tan^{-1} \frac{1}{\lambda_r}
+\end{equation}
+
+\noindent Panjang \textit{chord} diberikan oleh persamaan sebagai berikut. \ref{Eq: chord equation}
+
+\begin{equation}
+c = \frac{16 \pi r}{B C_L} \sin^2 \left( \frac{1}{3} \tan^{-1} \frac{1}{\lambda_r} \right)
+\label{Eq: chord equation}
+\end{equation}
+
+\noindent Sudut \textit{twist} $\theta$ diberikan oleh persamaan \ref{Eq: twist equation}
+
+\begin{equation}
+\theta = \phi - \alpha
+\label{Eq: twist equation}
+\end{equation}
+
+\subsection{Aspek Kelistrikan Pada Wind Turbine}
+
+Pada bab ini dibahas mengenai aspek kelistrikal pada \textit{wind turbine} yang merupakan komponen vital dalam konversi energi mekanik dari angin menjadi energi listrik. Aspek kelistrikal mencakup berbagai komponen penting seperti generator, sistem kontrol, dan konverter daya. Masing-masing komponen saling bekerja bersama untuk memastikan keandalan. Pemahaman tentang karakteristik kelistrikal sangat penting untuk mengoptimalkan performa \textit{wind turbine}, meningkatkan efisiensi konversi energi, serta meminimalkan kerugian. Dalam bab ini, diuraikan prinsip kerja setiap komponen dan fungsinya serta tantangan teknis yang dihadapi dalam desain dan implementasi sistem kelistrikal pada \textit{wind turbine}.
+
+\subsubsection{\textit{Power Transformer}}
+
+\textit{Power transformer} atau trafo daya merupakan komponen penting dalam sistem listrik \textit{Alternating Current} (AC). Pada instalasi \textit{wind turbine} setidaknya terdapat satu trafo untuk mengubah level tegangan yang dihasilkan oleh \textit{wind turbine} menjadi level tegangan yang lain. Selain itu, trafo juga dapat digunakan untuk mengubah level tegangan agar sesuai dengan berbagai peralatan tambahan. Trafo dinilai berdasarkan daya semunya (\textit{apparent power}) (kVA). Trafo distribusi biasanya berada pada kisaran 5–50 kVA, dan mungkin lebih besar, tergantung pada aplikasinya. Trafo sendiri merupakan perangkat yang memiliki dua kumparan atau lebih, di-\textit{couple} dengan \textit{mutual magnetic flux}. Trafo biasanya terdiri dari beberapa lilitan kawat yang dililitkan pada inti logam yang dilaminasi. Trafo biasanya memiliki dua belitan yang dinamakan belitar primer dan belitan sekunder. Kawat biasanya terbuat dari tembaga dan memiliki ukuran tertentu sehingga resistansinya minimal. Inti terdiri dari lembaran logam yang dilaminasi dipisahkan dengan isolasi sehingga arus eddy yang berada di inti menjadi minimum.
+
+\subsubsection{Mesin Listrik (Generator dan Motor)}
+
+Generator berperan dalam mengubah energi mekanik menjadi energi listrik sedangkan motor berperan dalam mengubah energi listrik menjadi energi mekanik. Baik generator maupun motor sering disebut sebagai mesin listrik karena biasanya dapat berjalan menjadi salah satu. Mesin listrik yang paling sering ditemui dalam \textit{wind turbine} adalah generator. Dua jenis yang paling umum adalah generator induksi dan generator sinkron. Selain itu, beberapa turbin yang lebih kecil menggunakan generator DC. Jenis mesin listrik yang sering digunakan dalam aplikasi \textit{wind turbine} adalah generator magnet permanen. Generator ini menjadi generator pilihan di sebagian besar generator untuk \textit{small-scale wind turbine} kurang lebih sampai di kapasitas 10kW, meskipun dapat digunakan pada \textit{wind turbine} yang lebih besar. Generator tipe ini medan magnet disediakan oleh magnet permanen sehingga tidak diperlukan belitan medan atau suplai arus untuk menghasilkan medan magnet. Dalam satu contoh, magnet diintegrasikan langsung ke dalam rotor aluminium berbentuk silinder. Daya diambil dari \textit{stationary armature} sehingga tidak memerlukan \textit{commutator}, \textit{slip ring}, atau \textit{brushes}. Konstruksi motor magnet permanen sangat sederhana sehingga generator magnet permanen cukup kokoh. Prinsip pengoperasian generator magnet permanen mirip dengan mesin sinkron dan sering disebut sebagai generator sinkron magnet permanen (\textit{permanent magnet synchrnus generator}) atau sering di singkat PMSG. Perbedaan utama dengan \textit{synchronus motor} pada umumnya adalah bahwa medan magnet PMSG disediakan oleh magnet permanen, bukan elektromagnet. Pada umumnya PMSG tidak terhubung langsung ke jaringan AC. Daya yang dihasilkan oleh generator awalnya adalah tegangan dan frekuensi AC. Listrik AC ini kemudian disearahkan menjadi listrik DC. Daya DC kemudian diarahkan ke beban DC atau penyimpanan seperti baterai dan selanjutnya diubah kembali menjadi listrik AC dengan frekuensi dan tegangan tertentu.
+
+\subsubsection{Konverter Daya}
+
+Konverter daya adalah perangkat yang digunakan untuk mengubah daya listrik dari satu bentuk ke bentuk lainnya, seperti dari AC ke DC, DC ke AC, atau satu tegangan ke tegangan lainnya, serta juga bisa dari satu frekuensi ke frekuensi lainnya. Konverter daya memiliki banyak aplikasi dalam sistem energi angin dan sering digunakan karena teknologi yang semakin berkembang dan \textit{cost} pengembangan yang makin turun. Konverter daya juga sering digunakan pada \textit{generator starter}, \textit{variable-speed wind turbines}, dan jaringan terisolasi. Konverter modern adalah perangkat elektronika daya. Pada dasarnya, terdiri dari sistem kontrol elektronik yang menghidupkan dan mematikan sakelar elektronik, sering disebut '\textit{valve}'. Beberapa elemen rangkaian utama yang digunakan dalam inverter termasuk dioda, \textit{silicon-controlled rectifiers} (SCR), \textit{gate turn off thyristor} (GTO), dan transistor daya. Dioda berperilaku seperti \textit{valve} satu arah. SCR pada dasarnya adalah dioda yang dapat dihidupkan oleh \textit{external pulse}. GTO adalah SCR yang dapat dimatikan dan juga dihidupkan. Transistor memerlukan sinyal pada \textit{gate} agar menyala. Fungsi keseluruhan transistor daya mirip dengan GTO, namun sirkuit \textit{firing}-nya lebih sederhana. Istilah 'transistor daya' mencakup Darlington, MOSFET daya, dan \textit{insulated gate bipolar transistors} (IGBT). Tren saat ini adalah peningkatan penggunaan IGBT sebagai konverter daya.
+
+\subsubsection{Komponen Kelistrikan Lainnya}
+Instalasi \textit{wind turbine} memerlukan beberapa komponen kelistrikan tambahan yang sangat bervariasi. Hal tersebut mencakup dua sisi, baik dari sisi tengangan tinggi (keluaran dari generator) atau tegangan rendah. Gambar \ref{Fig: Aspek elektrikal} menunjukkan contoh pemasangan instalasi \textit{wind turbine} biasa. Garis putus-putus menunjukkan komponen yang tidak harus dipasang. Penjelasan masing-masing komponen dijelaskan pada uraian dibawah ini.
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=6cm]{assets/chapter-2/aspek-tambahan.png}}
+\end{frame}
+\caption{Komponen elektrikal tambahan pada \textit{wind turbine}.}
+\label{Fig: Aspek elektrikal}
+\end{figure}
+
+Komponen pertama adalah kabel listrik. Energi listrik ditransmisikan dari suatu lokasi ke lokasi yang lain, begitu juga listrik yang dihasilkan generator akan ditransmisikan dari generator hingga sampai ke penyimpanan seperti baterai menggunakan kabel. Kabel ini merupakan konduktor dan biasanya terbuat dari tembaga dan dibuat dengan ukuran dan panjang sedemikian rupa untuk mengurangi \textit{voltage drop} dan \textit{power losses}. 
+
+Selain kabel listrik, komponen lainnya yang sama pentingnya adalah \textit{slip rings}. Pada beberapa turbin terutama turbin yang berukuran kecil digunakan kabel yang terpisah. Satu set kabel dihubungkan ke generator dan set lainnya diletakkan menuruni tower. Slip ring dan \textit{brushes} digunakan untuk mentransfer daya dari satu set ke set lainnya. Biasanya slip ring dipasang pada silinder yang dipasang di bagian bawah rangka utama turbin. Sumbu silinder terletak pada sumbu yaw, sehingga silinder berputar seiring dengan menguapnya turbin. \textit{brushes} dipasang pada menara sedemikian rupa sehingga bersentuhan dengan cincin slip terlepas dari orientasi turbin.
+
+Pada generator dengan tipe \textit{Induction generator}, arus yang tinggi melebihi batas normal akan dihasilkan ketika awal operasi jika dibandingkan dengan saat kondisi beroperasi biasa. Pada keadaan awal ini, \textit{Induction generator} memiliki banyak kelemahan. Arus yang tinggi dapat mengakibatkan kerusakan pada belitan generator, dan dapat mengakibatkan \textit{voltage drop} pada beban-beban di sekitar jaringan listrik. Akselerasi yang cepat pada keseluruhan \textit{wind turbine} dapat mengakibatkan kerusakan akibat \textit{fatigue}. Dalam jaringan terisolasi dengan pasokan daya reaktif terbatas, mesin induksi besar mungkin tidak dapat dihidupkan sama sekali. Karena \textit{induction generator} menghasilkan arus yang sangat tinggi pada permulaan, sebagian besar \textit{wind turbine} menggunakan beberapa komponen \textit{soft start}. Secara umum, komponen ini adalah jenis konverter elektronika daya yang memberikan pengurangan arus ke generator.
+
+Komponen selanjutnya merupakan kontaktor. Kontaktor utama merupakan saklar yang menghubungkan kabel generator dengan seluruh jaringan listrik. Apabila \textit{soft start} digunakan, kontaktor utama diintegrasikan dengan \textit{soft start} atau dapat menjadi komponen terpisah. Pada kasus ini, daya hanya dapat dialirkan melalui kontaktor utama setelah generator mencapai kecepatan operasi dan \textit{soft start} secara bersamaan akan dimatikan dari sirkuit.
+
+Selain kontaktor, komponen penghubung dan pemutus yang juga sangat penting ialah \textit{Circuit breaker} dan \textit{fuses}. \textit{Circuit breaker} dan \textit{fuses} biasanya diletakkan antara generator dan jaringan listrik. Komponen ini digunakan untuk memutus arus listrik pada rangkaian jika arus melebihi yang telah ditentukan dikarenakan gangguan atau korsleting. \textit{Circuit Breaker} dapat dihubungkan ulang setelah kerusakan dan gangguan diperbaiki sedangkan sekring perlu diganti setelah terjadi pemutusan listrik. Selain kontaktor biasanya juga terdapat sakelar pemutus utama biasanya diletakkan di antara jaringan listrik dan seluruh sistem kelistrikan \textit{wind turbine}. Saklar ini biasanya dibiarkan tertutup, namun dapat dibuka jika ada pekerjaan yang dilakukan pada peralatan listrik turbin. Pemutusan utama harus terbuka jika ada pekerjaan yang harus dilakukan pada kontaktor utama dan akan memberikan keamanan tambahan selama dilakukan servis.
+
+Aspek terakhir pada \textit{wind turbine} adalah \textit{power factor correction capacitor} atau kapasitor koreksi faktor daya. Kapasitor koreksi faktor daya sering digunakan untuk meningkatkan faktor daya generator. Komponen ini diletakkan sedekat mungkin dengan generator, tetapi bisa juga di dasar tower atau di dekat ruangan kontrol. Ssetelah melalui kapasitor, maka listrik siap untuk disalurkan ke beban. Beban listrik berupa berbagai peralatan yang menggunakan energi yang dihasilkan oleh \textit{wind turbine}, seperti lampu, peralatan rumah, komputer, dan sebagainya. Beban biasanya membutuhkan tegangan 120 V atau 240 V. Generator biasanya menghasilkan listrik lebih besar dari tegangan tersebut sehingga diperlukan peralatan lain seperti trafo step-down. Pada PLTH Pantai Baru disediakan juga beban \textit{dummy} untuk membuang energi yang berlebih.
+
+\section{Analisis Perbandingan Metode}
+Metode yang digunakan dalam analisis \textit{blade} beranega ragam dan dua di antaranya yang paling sering digunakan adalah BEM dan CFD. Kedua metode ini memiliki kelebihan dan kekurangaan. BEM sering digunakan dalam pengembangan \textit{wind turbine} skala kecil karena memiliki efisiensi komputasi yang baik. BEM membutuhkan sumber daya untuk melakukan komputasi yang lebih sedikit jika dibandingkan dengan CFD sehingga BEM seringkali digunakan untuk analisis awal dan desain \textit{wind turbine} \cite{bem_vs_cfd}. BEM juga relatif sederhana dan mudah untuk diimplementasikan sehingga cocok untuk analsis rancangan awal \cite{bem_vs_cfd}. Selain itu, model yang digunakan untuk analisis BEM tergolong sederhana sehingga dapat memberikan hasil yang cepat dalam perancangan awal sebuah \textit{wind turbine}. Namun, disisi lain metode BEM memiliki beberapa kelemahan, di antaranya BEM didasarkan pada asumsi dan penyederhanaan seperti aliran satu dimensi dan distribusi beban yang seragam sehingga dapat mengurangi akurasi dalam kondisi operasi yang kompleks. Selain itu, BEM juga kurang mampu untuk menangani efek tiga dimensi seperti aliran turbulensi dan interaksi yang kompleks antara \textit{blade} dan aliran udara sehingga memengaruhi akurasi dari prediksi performa. Karena BEM tidak dapat melakukan simulasi dengan keadaan aliran turbulen, maka metode BEM  kurang akurat dalam keadaan lingkungan yang tidak ideal terutama jika terjadi perubahan yang signifikan pada nilai kecepatan angin dan arah angin.
+
+Disisi lain, dari segi akurasi, CFD memberikan tingkat akurasi yang lebih tinggi. CFD mampu memperhitungkan efek tiga dimensi seperti aliran turbulensi dan interaksi yang kompleks antara \textit{blade} dan aliran udara sehingga memberikan hasil yang sangat akurat. CFD mampu memberikan visualisasi detail dari aliran udara di sekitar \textit{blade} sehingga dapat membantu memahami fenomena aerodinamika yang kompleks dan mengidentifikasi area untuk peningkatan desain. Selain itu, CFD dapat digunakan untuk menganalisis berbagai kondisi operasi dan desain \textit{blade} yang bermacam-macam, termasuk variasi kecepatan angin, sudut serang, dan geometri \textit{blade}. Namun, dibalik performa yang sangat baik, CFD memiliki kelemahan yang bisa menjadi hal yang patut dipertimbangkan, di antaranya adalah biaya komputasi yang mahal. Dengan segala kelebihan yang dimiliki, CFD tentu membutuhkan \textit{resource} lebih untuk melakukan kalkulasi sehingga daya komputasi yang diperlukan juga sangat besar dan tinggi. Metode ini juga lebih kompleks dari segi pemahaman karena simulasi CFD memerlukan pemahaman mengenai dinamika fluida dan metode numerik. Karena kompleksitas dan detail yang diperhitungkan sangat tinggi, CFD memerlukan waktu pemrosesan yang lebih lama dibandingkan dengan metode BEM sehingga bisa menjadi kendala untuk pengerjaan dan analisis untuk waktu yang singkat.
+
+\section{Pertanyaan Tugas Akhir}
+Berdasarkan rumusan masalah dan tujuan penelitian yang telah dijelaskan sebelumnya, maka peneliti dapat menyusun \textit{Research Objectives} (RO) dan \textit{Research Questions} (RQ) yang bersesuaian sehinga terdapat setidaknya lima RO yang menjadi fokus pada penelitian ini.
+
+\noindent\textbf{RO1: Mengetahui cara menghitung potensi energi bayu di daerah sekitar PLTH Pantai Baru.}
+
+\begin{enumerate}[leftmargin=*, label=(\alph*)]
+\item RQ1: Bagaimana metode yang tepat untuk menghitung potensi energi bayu di daerah sekitar PLTB Pantai Baru?
+\item RQ2: Apa saja faktor-faktor yang mempengaruhi perhitungan potensi energi bayu di lokasi tersebut?
+\end{enumerate}
+
+\noindent \textbf{RO2: Mengetahui cara memodelkan koefisien daya (Cp) dengan menggunakan simulasi berbasis \textit{Blade Element Momentum}.}
+
+\begin{enumerate}[leftmargin=*, label=(\alph*)]
+    \item RQ1: Bagaimana langkah-langkah dalam memodelkan koefisien daya (Cp) menggunakan simulasi \textit{Blade Element Momentum}?
+    \item RQ2: Seberapa akurat model simulasi \textit{Blade Element Momentu}m dalam menggambarkan koefisien daya (Cp) dibandingkan dengan data empiris?
+\end{enumerate}
+
+\noindent \textbf{RO3: Mengetahui cara memodelkan sistem pembangkit listrik tenaga bayu.}
+
+\begin{enumerate}[leftmargin=*, label=(\alph*)]
+    \item RQ1: Apa saja komponen utama dalam model sistem pembangkit listrik tenaga bayu?
+    \item RQ2: Bagaimana metode terbaik untuk mengintegrasikan berbagai komponen dalam model sistem pembangkit listrik tenaga bayu?
+\end{enumerate}
+
+\noindent \textbf{RO4: Mengetahui pengaruh desain \textit{blade} dan rating generator terhadap performa wind turbine.}
+
+\begin{enumerate}[leftmargin=*, label=(\alph*)]
+    \item RQ1: Bagaimana desain \textit{blade} mempengaruhi efisiensi dan performa wind turbine?
+    \item RQ2: Apa pengaruh rating generator terhadap performa keseluruhan wind turbine?
+\end{enumerate}
+
+\noindent \textbf{RO5: Mengetahui pengaruh perbedaan desain \textit{blade} dan rating generator terhadap total produksi energi listrik.}
+
+\begin{enumerate}[leftmargin=*, label=(\alph*)]
+    \item RQ1: Bagaimana variasi desain \textit{blade} dan rating generator mempengaruhi total produksi energi listrik dari wind turbine?
+    \item RQ2: Apakah ada desain \textit{blade} dan rating generator yang optimal untuk maksimalisasi produksi energi listrik?
+\end{enumerate}

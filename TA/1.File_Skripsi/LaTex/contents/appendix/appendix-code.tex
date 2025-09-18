@@ -1,0 +1,137 @@
+\chapter*{LAMPIRAN}
+
+\section{\textit{Source Code}}
+
+\subsection{Kode Python Untung Menghitung Potensi Energi Angin}
+\begin{lstlisting}[language=Python]
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+import scipy.special as sc
+
+# Buka Data Kecepatan Angin 1 Januari 2019 - 31 Desember 2023
+raw_data = pd.read_csv('POWER Point Hourly Data 5 Tahun.csv', header=[0, 1])
+
+# Konversi ke String dan Menata Matriks
+raw_data[["YEAR", "MO", "DY", "HR"]] = raw_data[["YEAR", "MO", "DY", "HR"]].astype(str)
+raw_data['hms'] = ' ' + raw_data[["HR"]] + ":00:00"
+raw_data['date'] = raw_data[['YEAR', 'MO', 'DY']].agg('-'.join, axis=1) + raw_data['hms']
+weather_data = raw_data.rename(columns={'PS': 'pressure', 'T2M': 'temperature', 'WS10M': 'wind_speed', 'WS50M': 'wind_speed_50', 'QV2M': 'humidity'})
+weather = pd.DataFrame(weather_data)
+weather = weather.drop(columns=['YEAR', 'MO', 'DY', 'HR', 'hms'], level = 0)
+weather['date'] = pd.to_datetime(weather['date'], utc = True)
+weather.set_index('date', inplace = True)
+
+# Import Data Kecepatan Angin dari Load Data Variabel weather ke Dalam Variabel v
+v = weather[['wind_speed']]
+
+# Rumus Fungsi Weibull Distribution
+def weibull_distribution(v, c, k):
+  return (k/c)*((v/c)**(k-1))*np.exp(-(v/c)**(k-1))
+
+# Rumus Perhitungan Konstanta k
+k = (np.std(v)/np.average(v))**-1.086
+
+# Rumus Perhitungan Konstanta g
+g = np.exp(sc.gamma(1+(1/k)))
+
+# Rumus Perhitungan Konstanta c
+c = np.average(v)/g
+
+# Menghitung nilai Weibull Untuk Masing-masing Kecepatan Angin
+weibull = weibull_distribution(v, c, k)
+
+# Rumus Perhitungan Konstanta K
+weibull_df = pd.DataFrame(weibull).rename(columns = {'wind_speed': 'Probability'})
+
+N = len(v)
+colors = np.random.rand(N)
+plt.figure(0, figsize=(10,6))
+plt.scatter(v, weibull_df, c = colors, zorder = 2)
+plt.xlabel('Kecepatan angin (m/s)')
+plt.ylabel('Probabilitas')
+plt.title('Distribusi Weibull Kecepatan Angin PLTH Pantai Baru')
+plt.grid()
+plt.show()
+
+print(v.mean()[0])
+plt.figure(0, figsize=(10,6))
+plt.plot(v)
+plt.axhline(y = v.mean()[0], color = 'r', linestyle = 'dotted', linewidth=4.0)
+plt.xlabel('Waktu')
+plt.ylabel('Kecepatan angin (m/s)')
+plt.title('Kecepatan Angin PLTH Pantai Baru')
+plt.grid()
+plt.show()
+
+def power_estimation(v):
+  return 0.5*1.225*np.pi*(1.35**2)*(v**3)/1000
+data_power = power_estimation(v)
+plt.figure(0, figsize=(10,6))
+plt.plot(data_power)
+plt.axhline(y = data_power.mean()[0], color = 'r', linestyle = 'dotted', linewidth=4.0)
+plt.xlabel('Waktu')
+plt.ylabel('Daya (kW)')
+plt.title('Potensi Daya PLTH Pantai Baru')
+plt.grid()
+plt.show()
+data_power.mean()[0]
+
+def new_ws_val(v, h_hub, h_data):
+  return v*(h_hub/h_data)**(1/7)
+wind_speed_15 = new_ws_val(v, 15, 10)
+
+# Rumus Perhitungan Konstanta k
+k = (np.std(wind_speed_15)/np.average(wind_speed_15))**-1.086
+
+# Rumus Perhitungan Konstanta g
+g = np.exp(sc.gamma(1+(1/k)))
+
+# Rumus Perhitungan Konstanta c
+c = np.average(wind_speed_15)/g
+
+# Menghitung nilai Weibull Untuk Masing-masing Kecepatan Angin
+weibull = weibull_distribution(v, c, k)
+
+# Rumus Perhitungan Konstanta K
+weibull_df = pd.DataFrame(weibull).rename(columns = {'wind_speed': 'Probability'})
+
+N = len(wind_speed_15)
+colors = np.random.rand(N)
+plt.figure(0, figsize=(10,6))
+plt.scatter(v, weibull_df, c = colors, zorder = 2)
+plt.xlabel('Kecepatan angin (m/s)')
+plt.ylabel('Probabilitas')
+plt.title('Distribusi Weibull Kecepatan Angin PLTH Pantai Baru')
+plt.grid()
+plt.show()
+
+print(wind_speed_15.mean()[0])
+plt.figure(0, figsize=(10,6))
+plt.plot(wind_speed_15)
+plt.axhline(y = wind_speed_15.mean()[0], color = 'r', linestyle = 'dotted', linewidth=4.0)
+plt.xlabel('Waktu')
+plt.ylabel('Kecepatan angin (m/s)')
+plt.title('Kecepatan Angin PLTH Pantai Baru')
+plt.grid()
+plt.show()
+
+data_power_15 = power_estimation(wind_speed_15)
+plt.figure(0, figsize=(10,6))
+plt.plot(data_power_15)
+plt.axhline(y = data_power_15.mean()[0], color = 'r', linestyle = 'dotted', linewidth=4.0)
+plt.xlabel('Waktu')
+plt.ylabel('Daya (kW)')
+plt.title('Potensi Daya PLTH Pantai Baru')
+plt.grid()
+plt.show()
+data_power_15.mean()[0]
+\end{lstlisting}
+
+\newpage
+\subsection{Kode MATLAB Untuk Simulasi PMSG}
+\lstinputlisting[language=Octave]{assets/appendix/pmsg.m}
+
+\newpage
+\subsection{Kode MATLAB Untuk Plot \textit{Power Coefficient}}
+\lstinputlisting[language=Octave]{assets/appendix/plot_cp.m}

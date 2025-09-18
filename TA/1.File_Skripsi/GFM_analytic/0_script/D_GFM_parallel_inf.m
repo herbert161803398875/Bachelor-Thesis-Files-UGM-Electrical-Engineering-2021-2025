@@ -1,0 +1,577 @@
+clear;
+clc;
+%% Known Values
+VLL_n = 380;      % Nominal RMS phase-to-phase Line Voltage (V)
+fn = 50;          % Nominal frequency (Hz)
+fsw = 1e4;        % Switching Frequency (Hz)
+Sn = 75e3;        % Nominal Apparent Power (VA)
+Vdc = 800;        % DC Voltage (V)
+Ts = 5e-5;        % Sampling Time (s)
+
+%% Calculate Base Values
+Sb  = Sn;
+Vb  = VLL_n;
+wb  = 2 * pi * fn;
+wsw = 2 * pi * fsw;
+Zb  = (Vb^2) / Sb;
+Ib  = Sb / (Vb * sqrt(3));
+Lb  = Zb / wb;
+Cb  = 1 / (Zb * wb);
+
+%% Calculate Lc
+Imax  = sqrt(2) * Ib;
+DImax = Imax / 10;
+Lc    = Vdc / (6 * DImax * fsw);          % Inductance (H) 
+Lc_pu = Lc / Lb;                          % Per-unit inductance
+%% Calculate Cf
+Cf_pu = 0.05;
+Cf    = Cf_pu * Cb;                       % Capacitance (F)
+%% Calculate Lg
+Xc2Xg_ratio = 0.05;
+Lgf   = 1 / (Xc2Xg_ratio * Cf * (wsw^2)); % Inductance (H)
+Lg    = Lgf*5;
+Lg_pu = Lg / Lb;                          % Per-unit inductance
+%% Calculate Resonant Frequency
+wres = sqrt((Lc + Lg) / (Lc * Lg * Cf));  % Resonant frequency (rad/s)
+%% Calculate Rf
+Rf    = 1 / (3 * Cf * wres);              % Resistance (ohms)
+Rf_pu = Rf / Zb;                          % Per-unit resistance
+%% Calculate Rc
+Rc    = 1.0000e-05;
+Rc_pu = Rc / Zb;
+
+%% Calculate Choke filter parameters (pu)
+X     = Lc_pu + Lg_pu;                    % Choke filter parameters (pu)
+wLpu  = X;
+%% Calculate Inner Current Control
+w0    = 2 * pi * fn; 
+L     = X / w0;
+s     = tf('s');
+plant = 1 / (Rc_pu + L * s);
+
+f_bw  = 120;                               % Desired bandwidth (Hz)
+kpi   = 2 * pi * f_bw * L;
+kii   = Rc_pu / L * kpi;
+%%  Calculate Inner Voltage Control (Voltage Cascade Loop)
+wCpu  = Zb * wb * Cf;                      % Not yet using Cf_pu
+wCpu = Cf_pu;
+f_bwv = 5;
+
+tVL   = tf(1/(Cf_pu*s)) ;                  % voltage cascade loop transfer function 
+
+kpvd = 0.2; 
+kivd = 5;
+
+kpvq = 0.2;    
+kivq = 50;
+
+%% Calculate Outer Loop Control Parameter
+H   = 1;
+J   = 2*H*Sb/(wb)^2;
+kiq = 0.01;       
+md  = 0.02;
+nd  = 0.3;
+%% load flow
+Zr = Rf;
+Zc = 1i*(1/(2*pi*fn*Cf));
+Zcf=Zr - Zc;
+Ycf=1/Zcf;                                   
+Ypu=Ycf*Zb;                                  
+
+Rcf = Rf;
+Cfi = Cf;
+
+Rcf_pu = Rcf/Zb;
+Cfi_pu = Cfi/Cb;
+
+Zrg  = Rcf;
+Zcg  = 1i*(1/(2*pi*fn*Cfi));
+Zcfg = Zrg - Zcg;
+Ycfg = 1/Zcfg;                                  
+Ypug = Ycfg*Zb; 
+
+
+Lg_line_pu = Lg_pu*14;
+Lg_pu2     = Lg_pu;
+XrXg       = 0.0;
+Rg_pu      = Lg_line_pu*XrXg;
+Rg         = Rg_pu *Zb;
+XrXg1      = 0.0001;
+Rgc_pu     = Lg_pu*XrXg1;
+Rgc        = Rgc_pu *Zb;
+
+Z_pu = Rg_pu+1i*Lg_line_pu;
+scr  = 1/(abs(Z_pu));
+
+
+% Power dissipation on shunt component : Pshunt=Gshunt×∣V∣^2 and Q-shunt = Bshunt×∣V∣^2
+
+%************************ BUS DATA STARTS *********************************
+
+% bus data format
+% bus: number, voltage(pu), angle(degree), p_gen(pu), q_gen(pu), p_load(pu), q_load(pu),
+% G-shunt/Shunt Conductance (pu), B shunt/Shunt Susceptance  (p.u); bus_type
+%      bus_type - 1, swing bus
+%               - 2, generator bus (PV bus)
+%               - 3, load bus (PQ bus)
+% ---------------------------------------------------------------------
+bus = [...
+    01 1.0       0.00   0.5    0.00    0.00   0.00    0.00       0.00       2  999  -999;  % Inverter Bus 1
+    02 1.0       0.00   0.0    0.00    0.00   0.00    real(Ypu)  imag(Ypu)  3  999  -999;  % LCL Filter Bus 1
+    03 1.0       0.00   0.0    0.00    0.30   0.10    real(Ypug) imag(Ypug) 3  999  -999;  % PCC Bus
+    04 1.0       0.00   0.2    0.00    0.00   0.00    0.00       0.00       2  999  -999;  % Inverter Bus 2
+    05 1.0       0.00   0.0    0.00    0.00   0.00    real(Ypu)  imag(Ypu)  3  999  -999;  % LCL Bus 2
+    06 1.0       0.00   0.0    0.00    0.00   0.00    0.00       0.00       1  999  -999]; % inf Bus
+%************************ BUS DATA ENDS *********************************
+
+%************************ LINE DATA STARTS *******************************
+line =[...
+    01   2    Rc_pu     Lc_pu     0    1     0;
+    02   3    Rgc_pu    Lg_pu     0    1     0;  
+    03   5    Rgc_pu    Lg_pu2    0    1     0;
+    04   5    Rc_pu     Lc_pu     0    1     0;
+    03   6    Rg_pu   Lg_line_pu  0    1     0];
+
+deg_rad  = pi/180.0;                              % degree to radian,
+rad_deg  = 180.0/pi;                              % radian to degree.
+tol      = 1e-12;
+iter_max = 50;
+vmin     = 0.5; 
+vmax     = 1.3; 
+acc      = 1.0;
+disply   ='y';
+flag     = 2;
+svolt    = bus(:,2); stheta = bus(:,3)*deg_rad;
+bus_type = round(bus(:,10));
+
+swing_index=find(bus_type==1);
+    [bus_sol,line_sol,line_flow,Y1,y,tps,chrg] = ...
+        loadflow(bus,line,tol,iter_max,acc,disply,flag);
+%%%%%%%%%%%Load Flow End%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%% Network initialization 
+V           = bus_sol(:,2);
+theta       = bus_sol(:,3)*deg_rad;
+first_theta = theta(1);
+V0          = V.*(cos(theta)+ 1i*sin(theta));  % bus 1 converter, bus 2 lcl filter, bus 3 infinite bus
+Vref        = V(3,1);
+
+%% Control states intialization
+% Voltage components
+Vconv1  = V0(1,1);                                % Converter control block initial value 
+Vlcl1   = V0(2,1);
+Vpcc    = V0(3,1);
+Vconv2  = V0(4,1);                                % Converter control block initial value 
+Vlcl2   = V0(5,1);
+Vinfbus = V0(6,1);
+
+% Current components
+% with this If+Ic=Ig
+Ic1    = (Vconv1-Vlcl1)/(Rc_pu+1i*Lc_pu);
+Ic2    = (Vconv2-Vlcl2)/(Rc_pu+1i*Lc_pu);
+
+Ig1    = (Vlcl1-Vpcc)/(Rgc_pu+1i*Lg_pu);
+Ig2    = (Vlcl2-Vpcc)/(Rgc_pu+1i*Lg_pu2);
+
+Iinf  = (Vpcc-Vinfbus)/(Rg_pu+1i*Lg_line_pu);
+
+Icf1   = -Vlcl1*Ypu;
+Icf2   = -Vlcl2*Ypu;
+
+Igf    = -Vpcc*Ypug;
+
+Vcf1  = Vlcl1+ Rf_pu*Icf1;                         
+Vcf2  = Vlcl2+ Rf_pu*Icf2;      
+Vs    = Vpcc + Rf_pu*Igf;
+
+
+% Converting Associated Variables to Control RF
+% Reference angle (pcc bus angle)
+theta_ref = theta(3,1); 
+% PCC voltage in the rotating reference frame :
+Vpcc_c    = Vpcc * exp(-1i*theta_ref); 
+% Conv voltage in the rotating reference frame:
+Vconv_c1   = Vconv1 * exp(-1i*theta_ref);
+Vconv_c2   = Vconv2 * exp(-1i*theta_ref);
+% Grid current in the rotating reference frame:
+Ig_c1      = Ig1 * exp(-1i*theta_ref); 
+Ig_c2      = Ig2 * exp(-1i*theta_ref);            % Initial Value of current that goes to the grid 
+
+% sesi 1
+Pref1 = -line_flow(7,4);
+Pref2 = -line_flow(3,4);
+Qref1 = -line_flow(7,5);
+Qref2 = -line_flow(3,5);
+
+% Pref1_2 = Pref1;
+% Pref2_2 = Pref2;
+% Qref1_2 = Qref1;
+% Qref2_2 = Qref2;
+
+% sesi 2
+Pref1_2 = Pref1*1.5;
+Pref2_2 = Pref2*1.52;
+Qref1_2 = 0.1;
+Qref2_2 = 0.15;
+
+md1 = md;
+nd1 = nd;
+
+md2 = md1 * Pref2/Pref1;
+nd2 = nd1 * Qref2/Qref1;
+
+md2 = md1;
+nd2 = nd1;
+
+kfi    = 1;  
+fac    = 1;
+
+YL=diag((bus(:,6)-1i*bus(:,7))./V.^2)    ;%Constant Impedence Load model
+disp(V)
+disp('YL : ');
+disp(YL);
+Zload_pu = inv(YL(3,3));
+I_load = Vpcc/Zload_pu;
+disp(I_load)
+
+% outer loop states (GFL)
+PsiP1    = real(Ig_c1)-wCpu*imag(Vpcc_c)*fac+imag(Ig_c1)*kfi;                          % (Old GFL)initial value of outer loop GFL (for P and Q)(not used)
+PsiP2    = real(Ig_c2)-wCpu*imag(Vpcc_c)*fac+imag(Ig_c2)*kfi; 
+PsiV1    = imag(Ig_c1)+wCpu*real(Vpcc_c)*fac+real(Ig_c1)*kfi;
+PsiV2    = imag(Ig_c2)+wCpu*real(Vpcc_c)*fac+real(Ig_c2)*kfi;
+
+
+disp("SCR :: ");
+disp(1/abs(Rg_pu+1i*Lg_line_pu));
+disp(Lg_pu2);
+
+% inner current loop states
+PsiId1=real(Vconv_c1)-real(Vpcc_c)+X*imag(Ig_c1);              % Initial value of Id in the current loop (inside the integrator)
+PsiId2=real(Vconv_c2)-real(Vpcc_c)+X*imag(Ig_c2);
+PsiIq1=imag(Vconv_c1)-imag(Vpcc_c)-X*real(Ig_c1);              % Initial value of Iq in the current loop (inside the integrator)
+PsiIq2=imag(Vconv_c2)-imag(Vpcc_c)-X*real(Ig_c2);  
+
+%% 5) Tampilkan ringkasan hasil ke Command Window
+totalsp1 = Pref1 + Pref2;
+totalsq1 = Qref1 + Qref2;
+
+totalsp2 = Pref1_2 + Pref2_2;
+totalsq2 = Qref1_2 + Qref2_2;
+
+fprintf('\n======= NILAI REFERENSI INVERTER (per-pu atau MW/Mvar) =======\n');
+fprintf('                 Sesi-1\t\t\tSesi-2\n');
+fprintf('Pref1   : %+8.4f\t\t%+8.4f\n', Pref1 ,Pref1_2);
+fprintf('Pref2   : %+8.4f\t\t%+8.4f\n', Pref2 ,Pref2_2);
+fprintf('Qref1   : %+8.4f\t\t%+8.4f\n', Qref1 ,Qref1_2);
+fprintf('Qref2   : %+8.4f\t\t%+8.4f\n', Qref2 ,Qref2_2);
+fprintf('-------------------------------------------------------------\n');
+fprintf('TOTAL P : %+8.4f\t\t%+8.4f\n', totalsp1 , totalsp2);
+fprintf('TOTAL Q : %+8.4f\t\t%+8.4f\n', totalsq1 , totalsq2);
+fprintf('=============================================================\n');
+
+time_change = 5;
+
+
+% %% eigenvalues
+% model_name = 'PAR_REV_GFM';
+% 
+% % Step 1: Define Operating Point
+% load_system(model_name);
+% op = operpoint(model_name);  % Get default operating point
+% 
+% % Step 2: Linearize the System
+% io = getlinio(model_name); 
+% sys_linearize = linearize(model_name, op, io);
+% topN          = 10;      % tampilkan N state teratas per mode
+% useMagnitude  = false;   % true = |P_ij|, false = tanda kompleks
+% tol_pair      = 1e-12;   % toleransi pencocokan pasangan konjugat
+% 
+% % --------- 1. Ekstrak matriks A & nama state ---------------------------
+% A   = sys_linearize.A;
+% xnm = sys_linearize.StateName;          % cell array nama state
+% n   = size(A,1);
+% 
+% % --------- 2. Right eigenvector & eigenvalues --------------------------
+% [Vr,Dr] = eig(A);                       % Vr(:,i) , Dr(i,i)=λ_i
+% lam     = diag(Dr);
+% 
+% % --------- 3. Left eigenvector -----------------------------------------
+% %   left eigvec adalah konjugat eigenvector A'   (A hermitian adjoint)
+% [Ul,~]  = eig(A.');                      % kolom Ul = left-eigvec (tanpa conj)
+% Vl      = conj(Ul);                     % pastikan tipe kompleks konsisten
+% 
+% % --------- 4. Bi-orthogonal scaling  (w_i^T v_i = 1) -------------------
+% for i = 1:n
+%     alpha      = Vl(:,i).' * Vr(:,i);   % skalar kompleks
+%     Vl(:,i)    = Vl(:,i) / alpha;       % sekarang w_i^T v_i = 1
+%     % Vr tidak diubah (jika ingin simetris: Vr(:,i)=Vr(:,i)/sqrt(alpha) dst)
+% end
+% 
+% % --------- 5. Participation factor -------------------------------------
+% P = Vr .* (Vl.');                       % elemen-wise product (kompleks)
+% if useMagnitude, P = abs(P); end        % ambil magnitudo jika diinginkan
+% 
+% % normalisasi awal per kolom (Σ = 1) ------------------------------------
+% P = P ./ sum(P,1);
+% 
+% % --------- 6. Persiapan tampilan ---------------------------------------
+% processed = false(n,1);
+% fprintf('\nEigenvalue & Top-%d State Participation\n',topN);
+% fprintf('--------------------------------------\n');
+% 
+% for k = 1:n
+%     if processed(k), continue; end
+% 
+%     lam_k  = lam(k);
+%     pair   = [];                                            % default: tak berpasangan
+% 
+%     % cek apakah ada konjugat λ* (pada index > k)
+%     if abs(imag(lam_k)) > tol_pair
+%         idx = find(abs(lam - conj(lam_k)) < tol_pair & (1:n)' > k ,1);
+%         if ~isempty(idx), pair = idx; end
+%     end
+% 
+%     % -------- 6a. Gabung pasangan & normalisasi ulang --------------
+%     if isempty(pair)
+%         Pmode = P(:,k);
+%         mode_str = sprintf('% .4f + j% .4f',real(lam_k),imag(lam_k));
+%         processed(k) = true;
+%     else
+%         Pmode = P(:,k) + P(:,pair);    % jumlah dua kolom
+%         Pmode = Pmode / sum(Pmode);    % Σ = 1 lagi
+%         mode_str = sprintf('% .4f ± j%.4f',real(lam_k),abs(imag(lam_k)));
+%         processed([k pair]) = true;
+%     end
+% 
+%     % -------- 6b. Urut & print --------------------------------------
+%     [Ps,idx] = sort(Pmode,'descend');
+%     fprintf('Mode λ = %s\n',mode_str);
+%     fprintf('   State                Participation(%%)\n');
+%     for m = 1:min(topN,length(Ps))
+%         fprintf('   %-20s  %7.2f\n',xnm{idx(m)},Ps(m)*100);
+%     end
+%     fprintf('--------------------------------------\n');
+% end
+% % % inner voltage loop states 
+% % psiVd0 = real(Ig_c)-(kfi*real(Ic));            % Initial value of Vd in the voltage loop (inside the integrator)
+% % psiVq0 = imag(Ig_c) -(kfi*imag(Ic));            % Initial value of Vq in the voltage loop (inside the integrator)
+% % 
+% % 
+% % 
+% % % initial controller delay values for converters
+% % % Just used when we use abc controller (in this case we dont use this at all)
+% % wt0=0;
+% % Matrix= [sin(wt0) cos(wt0) 1;
+% %         sin(wt0-2*pi/3) cos(wt0-2*pi/3) 1;
+% %         sin(wt0+2*pi/3) cos(wt0+2*pi/3) 1];      % dq to abc frame matrix (inverse park transform)
+% % uabc0 = Vb*sqrt(2/3)*Matrix*[real(Vconv);imag(Vconv);0]/Vdc/2;
+% % 
+% % %% Debugging Section
+% % fprintf('\n---------------- DebugGING INFORMATION ----------------\n');
+% % 
+% % % Base Values
+% % fprintf('\n--------- Base Values ---------------------------------------------------------\n');
+% % fprintf('Sb  = %g\n', Sb);
+% % fprintf('Vb  = %g\n', Vb);
+% % fprintf('wb  = %g\n', wb);
+% % fprintf('wsw = %g\n', wsw);
+% % fprintf('Zb  = %g\n', Zb);
+% % fprintf('Ib  = %g\n', Ib);
+% % fprintf('Lb  = %g\n', Lb);
+% % fprintf('Cb  = %g\n', Cb);
+% % 
+% % % LC and CF Calculations
+% % fprintf('\n--------- Inductive & Capacitive Components ------------------------------------\n');
+% % fprintf('Imax  = %g\n', Imax);
+% % fprintf('DImax = %g\n', DImax);
+% % fprintf('Lc    = %g\n', Lc);
+% % fprintf('Lc_pu = %g\n', Lc_pu);
+% % fprintf('Cf_pu = %g\n', Cf_pu);
+% % fprintf('Cf    = %g\n', Cf);
+% % 
+% % % LG, Resonant Frequency, and Rf
+% % fprintf('\n--------- Additional Circuit Parameters ---------------------------------------\n');
+% % fprintf('Lg    = %g\n', Lg);
+% % fprintf('Lg_pu = %g\n', Lg_pu);
+% % fprintf('Lg_pu2 = %g\n', Lg_pu2);
+% % fprintf('wres  = %g\n', wres);
+% % fprintf('Rf    = %g\n', Rf);
+% % fprintf('Rf_pu = %g\n', Rf_pu);
+% % 
+% % % Control (Current Loop) Parameters
+% % fprintf('\n--------- Inner Current Control ------------------------------------------------\n');
+% % fprintf('Rc     = %g\n', Rc);
+% % fprintf('Rc_pu  = %g\n', Rc_pu);
+% % fprintf('X      = %g\n', X);
+% % fprintf('wLpu   = %g\n', wLpu);
+% % fprintf('w0     = %g\n', w0);
+% % fprintf('L      = %g\n', L);
+% % fprintf('Current loop gains:\n');
+% % fprintf('kpi    = %g\n', kpi);
+% % fprintf('kii    = %g\n', kii);
+% % 
+% % % Voltage Control Parameters
+% % fprintf('\n--------- Inner Voltage Control --------------------------------------------------\n');
+% % fprintf('wCpu  = %g\n', wCpu);
+% % fprintf('Method 1 Gains: kpv1 = %g, kiv1 = %g\n', kpv1, kiv1);
+% % fprintf('Method 2 Gains: kpv2 = %g, kiv2 = %g\n', kpv2, kiv2);
+% % fprintf('Method 3 Gains: kpv3 = %g, kiv3 = %g\n', kpv3, kiv3);
+% % fprintf('Delay constant (trc) = %g\n', trc);
+% % % Droop Coefficients
+% % fprintf('\n--------- Droop Coefficients -------------------------------------------------------\n');
+% % fprintf('Active Power Droop (md) = %g\n', md);
+% % fprintf('Reactive Power Droop (nd) = %g\n', nd);
+% % 
+% % % Load Flow Parameters
+% % fprintf('\n--------- Load Flow Components -------------------------------------------------------\n');
+% % fprintf('Zr  = %g\n', Zr);
+% % fprintf('Zc  = %g + %gi\n', real(Zc), imag(Zc));
+% % fprintf('Zcf = %g + %gi\n', real(Zcf), imag(Zcf));
+% % fprintf('Ycf = %g + %gi\n', real(Ycf), imag(Ycf));
+% % fprintf('Ypu = %g + %gi\n', real(Ypu), imag(Ypu));
+% % 
+% % % Network Initialization
+% % fprintf('\n--------- Network Initialization ------------------------------------------------------\n');
+% % fprintf('Bus Voltages (V):\n');
+% % disp(V);
+% % fprintf('Bus Angles (theta, in rad):\n');
+% % disp(theta);
+% % fprintf('First Bus Angle (first_theta) = %g\n', first_theta);
+% % fprintf('Complex Bus Voltages (V0):\n');
+% % disp(V0);
+% % fprintf('Power References: Pref = %g, Qref = %g\n', Pref, Qref);
+% % fprintf('Vref = %g\n', Vref);
+% % % Control States Initialization
+% % fprintf('\n--- Control States Initialization -------------------------------------------------------\n');
+% % fprintf('Vconv     = %g + %gi\n', real(Vconv), imag(Vconv));
+% % fprintf('Vlcl      = %g + %gi\n', real(Vlcl), imag(Vlcl));
+% % fprintf('Vpcc      = %g + %gi\n', real(Vpcc), imag(Vpcc));
+% % fprintf('Ic        = %g + %gi\n', real(Ic), imag(Ic));
+% % fprintf('Ig        = %g + %gi\n', real(Ig), imag(Ig));
+% % fprintf('Icf       = %g + %gi\n', real(Icf), imag(Icf));
+% % fprintf('Vcf0      = %g + %gi\n', real(Vcf0), imag(Vcf0));
+% % fprintf('Theta_ref = %g\n', theta_ref);
+% % fprintf('Vpcc_c    = %g + %gi\n', real(Vpcc_c), imag(Vpcc_c));
+% % fprintf('Vconv_c   = %g + %gi\n', real(Vconv_c), imag(Vconv_c));
+% % fprintf('Ig_c      = %g + %gi\n', real(Ig_c), imag(Ig_c));
+% % fprintf('Outer Loop States: PsiP0    = %g, PsiV0 = %g\n', PsiP0, PsiV0);
+% % fprintf('Inner Loop States: PsiId0   = %g, PsiIq0 = %g\n', PsiId0, PsiIq0);
+% % fprintf('Voltage Loop States: psiVd0 = %g, psiVq0 = %g\n', psiVd0, psiVq0);
+% % 
+% % fprintf('\n---------------- End of DebugGING INFORMATION --------------------------------------------\n');
+
+% %% ================= SMALL-SIGNAL MODAL ANALYSIS ========================
+% %  - linearise Simulink model
+% %  - cetak eigenvalue, damping, top-N participation
+% %  - plot mode-shape polar dengan panah ber-warna + legend
+% % =======================================================================
+% 
+% model_name = 'PAR_REV_GFM';
+% 
+% %% 1.  Linearise model ---------------------------------------------------
+% load_system(model_name);
+% op = operpoint(model_name);            % titik operasi
+% io = getlinio(model_name);             % I/O linearisation ports
+% sys_linearize = linearize(model_name,op,io);
+% 
+% %% 2.  Parameter tampilan -----------------------------------------------
+% topN         = 10;      % berapa state dicetak di console
+% th_plot      = 0.05;    % threshold mode-shape (5 % dari |v|max)
+% useMagnitude = false;   % true ⇒ |P|, false ⇒ bertanda (kompleks)
+% tol_pair     = 1e-10;   % toleransi pencocokan λ & λ★
+% 
+% %% 3.  Matriks-A & eigen-analysis ---------------------------------------
+% A   = sys_linearize.A;
+% xnm = sys_linearize.StateName(:);
+% 
+% % right eigenvector & eigenvalues
+% [Vr,Dr] = eig(A);
+% lam     = diag(Dr);
+% 
+% % left eigenvector via A' dan penskalaan wᵀv = 1
+% [Ul,~]  = eig(A.');      Vl = conj(Ul);
+% for i = 1:numel(lam)
+%     alpha    = Vl(:,i).' * Vr(:,i);
+%     Vl(:,i)  = Vl(:,i) / alpha;
+% end
+% 
+% % participation (Σ = 1 per kolom)
+% P = Vr .* (Vl.');                % bilinear
+% if useMagnitude,  P = abs(P); end
+% P = P ./ sum(P,1);
+% 
+% %% 4.  Cetak & plot mode-shape ------------------------------------------
+% processed = false(numel(lam),1);
+% fprintf('\nEigenvalue (ζ%% | f_Hz) & Top-%d State Participation\n',topN);
+% fprintf('--------------------------------------------------------------\n');
+% 
+% mode_cnt = 0;               % penomoran plot
+% for k = 1:numel(lam)
+%     if processed(k), continue; end
+% 
+%     lam_k = lam(k);   pair = [];
+%     if abs(imag(lam_k)) > tol_pair
+%         idx_pair = find(abs(lam - conj(lam_k))<tol_pair & (1:numel(lam))' > k,1);
+%         if ~isempty(idx_pair), pair = idx_pair; end
+%     end
+% 
+%     % ------ gabung pasangan -------------------------------------------
+%     if isempty(pair)                         % eigenvalue real / tak berpasangan
+%         Pmode = P(:,k);
+%         lam_mode  = lam_k;
+%         processed(k) = true;
+%     else                                     
+%         Pmode = P(:,k) + P(:,pair);          
+%         Pmode = Pmode / sum(Pmode);          % normalisasi ulang
+%         lam_mode  = lam_k;                   
+%         processed([k pair]) = true;
+%     end
+% 
+%     % data numerik
+%     zeta = -real(lam_mode)/abs(lam_mode)*100;     % persen
+%     freq = abs(imag(lam_mode))/(2*pi);            % Hz
+%     if isempty(pair)
+%         mode_str = sprintf('% .4f + j% .4f',real(lam_mode),imag(lam_mode));
+%     else
+%         mode_str = sprintf('% .4f ± j%.4f',real(lam_mode),abs(imag(lam_mode)));
+%     end
+% 
+%     % ------ console print ---------------------------------------------
+%     [Ps,idx] = sort(Pmode,'descend');
+%     fprintf('Mode λ = %s   (ζ = %.2f%% | f = %.2f Hz)\n',mode_str,zeta,freq);
+%     for m = 1:min(topN,numel(Ps))
+%         fprintf('   %-25s : %7.2f %%\n',xnm{idx(m)},Ps(m)*100);
+%     end
+%     fprintf('--------------------------------------------------------------\n');
+% 
+%     % ------ MODE-SHAPE POLAR PLOT -------------------------------------
+%     mode_cnt = mode_cnt + 1;
+%     fig = figure('Name',sprintf('Mode-Shape %d (%.2f Hz)',mode_cnt,freq));
+%     ax  = polaraxes(fig); hold(ax,'on');
+%     title(ax,sprintf('Mode-Shape %d   λ = %s   f = %.2f Hz', ...
+%                      mode_cnt, mode_str, freq));
+% 
+%     % pilih state signifikan
+%     sel = find( abs(Vr(:,k)) >= th_plot * max(abs(Vr(:,k))) );
+%     if isempty(sel)
+%         sel = idx(1:min(4,numel(idx)));      % fallback: ambil 4 terbesar
+%     end
+% 
+%     cmap = lines(numel(sel));                % warna unik
+%     hLeg = gobjects(numel(sel),1);
+%     legStr = cell(numel(sel),1);
+% 
+%     for s = 1:numel(sel)
+%         st   = sel(s);
+%         ang  = angle(Vr(st,k));              % sudut (rad)
+%         mag  = abs(Vr(st,k));                % radius
+%         hLeg(s) = polarplot(ax,[ang ang],[0 mag], ...
+%                             'Color',cmap(s,:), ...
+%                             'LineWidth',2,    ...
+%                             'Marker','>',     ...
+%                             'MarkerSize',6);
+%         legStr{s} = xnm{st};                 % label legend
+%     end
+%     rlim(ax,'auto'); rticks(ax,[]);          % rapikan
+%     legend(ax,hLeg,legStr,'Location','eastoutside');
+% end

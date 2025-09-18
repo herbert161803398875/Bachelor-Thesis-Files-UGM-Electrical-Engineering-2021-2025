@@ -1,0 +1,658 @@
+\chapter{Metode Penelitian}
+
+Pada bab ini dijelaskan pendekatan sistematis yang digunakan untuk mencapai tujuan penelitian yang telah dijelaskan pada BAB i. Bagian ini mencakup alat dan bahan, metode pengumpulan data, teknik analisis data, serta prosedur yang diterapkan. Bab ini bertujuan untuk menunjukkan gambaran komprehensif mengenai langkah-langkah yang diambil peneliti untuk menjawab pertanyaan penelitian secara sistematis.
+
+\section{Alat dan Bahan Tugas Akhir}
+
+\subsection{Alat Tugas akhir}
+
+Alat-alat yang digunakan pada tugas akhir ini berupa perangkat keras maupun perangkat lunak sebagai sarana pendukung antara lain sebagai berikut.
+
+\begin{enumerate}
+	\item Notebook ASUS A456UQK dengan spesifikasi: Windows 10, processor Intel Core i5 7200U CPU @ 2,2 GHz, memori 12GB DDR4, grafis NVIDIA GeForce GT 610 (4GB), hardisk 1TB, SSD 480GB, GPU Nvidia GeForce 940MX.
+	\item \textit{Smartphone} Samsung A54 dengan spesifikasi: OS Android 14 (Upside Down Cake), CPU Exynos 1380 (5 nm) Octa-core (4x2.4 GHz Cortex-A78, 4x2.0 GHz Cortex-A55), Mali-G68 MP5, Internal 256GB, 8GB RAM.
+	\item QBlade Community Edition 2.0.7.1
+        \item MATLAB dan Simulink R2022b
+	\item Google Colaboratory
+	\item Microsoft Office 365
+        \item Overleaf
+        \item Visual Studio Code
+\end{enumerate}
+
+\subsection{Bahan Tugas akhir}
+
+Bahan tugas akhir adalah segala sesuatu yang bersifat fisik atau digital yang digunakan untuk kebutuhan tugas akhir. Bahan tugas akhir dapat berupa:
+
+\begin{enumerate}
+	\item Data Monitoring Energi PLTH Pantai Baru.
+	\item Data kecepatan angin wilayah PLTH Pantai Baru yang diambil dari NASA Prediction Of Worldwide Energy Resources (POWER).
+	\item Data Monitoring beban listrik di PLTH Pantai Baru.
+	\item Data dari sumber lain yang diperoleh dengan izin atau sesuai dengan lisensi yang memungkinkan penggunaan langsung.
+	\item Petunjuk tertulis yang merujuk pada pedoman, hasil akhir, atau karya ilmiah yang dikutip dan dimanfaatkan.
+\end{enumerate}
+
+\section{Metode yang Digunakan}
+
+Penelitian ini menggunakan pendekatan matematik untuk memodelkan sistem menggunakan beberapa \textit{software} seperti Matlab/Simulink. Metode penelitian yang digunakan mencakup studi potensi, desain sistem, simulasi, dan analisis yang terstruktur. Model diambil dari beberapa sumber jurnal dan dilakukan dengan menggunakan \textit{software} yang telah diuji validitas dan reliabilitasnya sehingga hasil yang diperoleh dapat diandalkan dan merepresentasikan sistem yang sesungguhnya. Pada bagian selanjutnya, akan dijelaskan metode penelitian untuk masing-masing rumusan masalah.
+
+\subsection{Analisis Potensi Energi Bayu di Daerah PLTH Pantai Baru}
+Analisis potensi energi bayu dilakukan untuk mengetahui seberapa besar potensi energi dalam satuan watt yang terdapat pada energi kinetik angin yang dapat diekstrak menjadi energi mekanik untuk memutar generator. Sebelum melakukan analisis terhadap potensi angin, perlu dilakukan studi persebaran kecepatan angin dengan distribusi Weibull. Perhitungan dilakukan dengan \textit{software} Google Colaboratory dan bahasa pemrograman Python. Perhitungan distribusi Weibull dilakukan dengan persamaan \ref{eq: Persamaan weibull}. Hasil perhitungan distribusi Weibull dimuat menjadi bentuk grafik sehingga dapat disimpulkan mengenai karakteristik dari persebaran energi angin. Kemudian, analisis selanjutnya dilakukan untuk mengetahui potensi energi angin dapat dilakukan dengan menggunakan perhitungan dari persamaan \ref{eq: pout}. Data angin yang didapat dari NASA POWER merupakan data angin rata-rata dalam satu jam dalam 5 tahun terakhir. Nilai dari energi ($W$) dihitung pada tiap jam yang terdapat pada data tersebut. 
+
+Data yang diberikan oleh NASA POWER merupakan data kecepatan angin yang terdapat pada ketinggian 10 m dan 50 m, sedangkan pada sistem kali ini, \textit{wind turbine} memiliki ketinggian 15 m. Untuk melakukan koreksi kecepatan angin, dapat dilakukan perhitungan kecepatan angin dengan model yang diuraikan pada persamaan []. Setelah mendapatkan kecepatan angin pada ketinggian 15 m, maka analisis ulang dapat dilakukan dengan cara yang sama seperti paragraf sebelumnya. Dari perbedaan ketinggian ini dapat dilakukan kesimpulan mengenai pengaruh perbedaan ketinggian terhadap kecepatan angin dan potensi energi listriknya. Analisis selanjutnya dilakukan dengan melihat rata-rata produksi energi listrik dalam kurun waktu lima tahun tersebut. Selain potensi energi angin yang dapat diketahui, dari hasil perhitungan ini juga didapat pola yang menghubungkan karakteristik antara musim dengan energi angin yang tersedia. 
+
+\subsection{Pemodelan \textit{Blade} dan Perhitungan Parameter \textit{Blade}}
+Pada penelitian ini digunakan lima jenis \textit{airfoil} yang didapat dari jurnal \cite{tentang_BEM} \cite{blade_7062} \cite{blade_s1210} \cite{naca_0012}. Studi literatur yang telah dilakukan memberikan kesimpulan bahwa \textit{airfoil} yang memiliki performa terbaik, yaitu NACA 0012, NREL S833, SD7062, SG6043, dan S1210. Selanjutnya dari kelima \textit{airfoil} dibuat lima jenis \textit{blade} menggunakan perhitungan yang terdapat pada buku \cite{buku2_manwell2010wind}. Perhitungan kemudian dilakukan pada \textit{platform} Google Colaboratory dengan bahasa pemrograman Python. Parameter yang dihitung pada langkah ini berupa panjang \textit{blade section}, panjang \textit{chord}, dan \textit{twist angle}. 
+
+Analisis pada dasar teori menjadi dasar dalam prosedur melakukan desain rotor. Prosedur diawali dengan pemilihan dan perhitungan berbagai parameter rotor serta pemilihan bentuk \textit{airfoil}. Bentuk \textit{blade} awal kemudian ditentukan menggunakan metode \textit{optimum blade shape}. Bentuk \textit{blade} dengan performa terbaik bisa didapatkan dengan metode tersebut dan dilakukan secara repetitif untuk melakukan optimalisasi bentuk \textit{blade}. Langkah-langkah perhitungan sesuai dengan buku \cite{buku2_manwell2010wind} dalam menentukan desain \textit{blade} adalah sebagai berikut.
+
+\begin{enumerate}[label=(\alph*)]
+\item Pertama adalah penentuan parameter dasar \textit{blade}. Parameter diantaranya adalah daya ($P$), rata-rata kecepatan angin ($U$), asumsi koefisien daya ($C_p$), efisiensi $\eta$, dan panjang radius \textit{blade}.  
+\item Langkah selanjutnya adalah penentuan \textit{tip speed ratio} ($\lambda$), pada penelitian ini diambil nilai TSR sebesar 7.
+\item Penentuan jumlah \textit{blade} menyesuaikan spesifikasi \textit{existing} yang ada di PLTH Pantai Baru, yaitu berjumlah 3.
+\item Pemilihan \textit{airfoil} berdasarkan jurnal dan pembahasan studi pustaka dan didapatkan lima jenis \textit{airfoil}, yaitu NACA 0012, NREL S833, SD7062, SG6043, dan S1210.
+\item Pencarian dan analisis kurva empiris dari sifat aerodinamika \textit{airfoil} pada setiap \textit{section} (\textit{airfoil} dapat berbeda dari \textit{hub} hingga ujung. Namun, pada kasus ini digunakan bentuk \textit{airfoil} yang sama dari pangkal hingga ujung). Kurva empiris ini diantaranya adalah $C_L$ versus $\alpha$, $C_D$ versus $\alpha$, dan $C_M$ versus $\alpha$.
+\item \textit{Blade} kemudian dibagi menjadi $N$ diskret elemen (biasanya diantara 10-20) dan dipilih sebanyak 10 elemen diskret. Untuk menentukan parameter \textit{blade}, pada penelitian ini digunakan metode \textit{optimum rotor theory} untuk mengestimasi bentuk elemen \textit{blade} ke-\textit{i} terhadap jarak dan panjang tiap elemen, $r_i$. Persamaan \ref{eq: tsr section} menunjukkan perhitungan guna mengetahui \textit{tip speed ratio} relatif untuk masing-masing panjang \textit{section} dari \textit{blade}.
+
+\begin{equation}
+    \lambda_{r,i} = \lambda(r_i/R)
+    \label{eq: tsr section}
+\end{equation}
+
+Berdasarkan \textit{tip speed ratio} yang telah dihitung, maka nilai \textit{flow angle} untuk masing-masing bagian dapat dihitung menggunakan persamaan \ref{eq: phi section}.
+
+\begin{equation}
+    \phi_{i} = \frac{2}{3}tan^{-1}(1/\lambda_{r,i})
+    \label{eq: phi section}
+\end{equation}
+
+Panjang \textit{chord} untuk setiap \textit{sectioan} \textit{blade} kemudian dapat ditentukan denga melalui persamaan \ref{eq: phi section}.
+
+\begin{equation}
+    c_{i} = \frac{8pir_i}{BC_l}(1-cos\phi_{i})
+    \label{eq: phi section}
+\end{equation}
+
+Nilai $\phi_i$ telah diketahui melalui persamaan \ref{eq: phi section}. Nilai \textit{twist angle} dapat diketahui dengan hubungan $\phi_{i}$ dengan $\theta_{p,i}$ dalam persamaan \ref{eq: phi equation}.
+
+\begin{equation}
+    \theta_{T,i} = \theta_{p,i} - \theta_{p,0}
+    \label{eq: theta section}
+\end{equation}
+
+\begin{equation}
+        \phi_{i} = \theta_{p,i} - \alpha_i
+    \label{eq: phi equation}
+\end{equation}
+
+\end{enumerate}
+
+Kelima bentuk \textit{airfoil} dimuat ke dalam \textit{software} QBlade dan dilakukan simulasi \textit{airfoil} denga XFOIL untuk mendapatkan nilai koefisien gaya angkat $C_L$, $C_D$, dan $C_L/C_D$ terhadap $\alpha$. Setelah itu, nilai koefisien-koefisien tersebut menjadi parameter dalam perhitungan yang dilakukan di Google Colaboratory. Setelah semua perhitungan dilakukan, maka akan dihasilkan nilai parameter-parameter \textit{blade} untuk setiap \textit{section} \textit{blade}. Parameter-parameter tersebut setelah dimasukkan ke dalam \textit{software} QBlade didapatkan bentuk tiga dimensi dari \textit{blade} yang dibuat dan dapat dilakukan prediksi performa \textit{blade}. Langkah ini dilakukan berulang untuk ke empat \textit{airfoil} yang lain sehingga akan didapatkan lima bentuk \textit{blade} yang berbeda-beda sesuai dengan \textit{airfoil}.
+\subsubsection{NACA 0012}
+Bentuk \textit{airfoil} pertama adalah bentuk \textit{airfoil} yang didesain oleh National Advisory Committee for Aeronautics (NACA) dengan 4 seri nomor 0012. \textit{Airfoil} ini memiliki ketebalan yang cukup tipis (tidak terlalu tebal). Bentuk ini menjadi bentuk \textit{airfoil} pertama yang akan digunakan untuk analisis dalam penelitian ini.
+\begin{figure}[h]
+\centering
+\includegraphics[width=9cm]{assets/chapter-3/airfoil/NACA 0012.png}
+\caption{Bentuk \textit{Airfoil} NACA 0012.}
+\label{Fig: NACA0012}
+\end{figure}
+\subsubsection{NREL S833}
+Bentuk \textit{airfoil} ketiga adalah bentuk \textit{airfoil} yang didesain oleh National Renewable Energy Laboratory (NREL) dan dengan seri nomor S833. \textit{Airfoil} ini memiliki ketebalan yang cukup tebal dibandingkan dengan dua \textit{airfoil} sebelumnya. Bentuk ini menjadi bentuk \textit{airfoil} ketiga yang digunakan untuk analisis dalam penelitian ini. Dibawah ini merupakan bentuk \textit{airfoil} dari NREL S833.
+\begin{figure}[h]
+\centering
+\includegraphics[width=9cm]{assets/chapter-3/airfoil/S833.png}
+\caption{Bentuk Airfoil NREL S833.}
+\label{Fig: NREL S833}
+\end{figure}
+\subsubsection{SD7062}
+Bentuk \textit{airfoil} ketiga adalah seri SD7062. \textit{Airfoil} ini memiliki ketebalan yang memiliki ketebalan seperti \textit{airfoil} NACA sebelumnya dengan kelengkungan yang lebih landai. Bentuk ini menjadi bentuk \textit{airfoil} keempat yang digunakan untuk analisis dalam penelitian ini. Dibawah ini merupakan bentuk \textit{airfoil} dari SD7062.
+\begin{figure}[h]
+\centering
+\includegraphics[width=9cm]{assets/chapter-3/airfoil/SD7062.png}
+\caption{Bentuk Airfoil SD7062.}
+\label{Fig: SD7062}
+\end{figure}
+\subsubsection{SG6043}
+Bentuk \textit{airfoil} ketiga adalah seri SG6043. \textit{Airfoil} ini memiliki masih dalam satu keluarga dengan \textit{airfoil} sebelumnya. Bentuk ini menjadi bentuk \textit{airfoil} keenam yang digunakan untuk analisis dalam penelitian ini. Dibawah ini merupakan bentuk \textit{airfoil} dari SG6043.
+\begin{figure}[h]
+\centering
+\includegraphics[width=9cm]{assets/chapter-3/airfoil/SG6043.png}
+\caption{Bentuk Airfoil SG6043.}
+\label{Fig: SG6043}
+\end{figure}
+\subsubsection{S1210}
+Bentuk \textit{airfoil} ketiga adalah seri S1210. \textit{Airfoil} ini tidak terlalu tebal dan juga memiliki bentuk yang simetris. Bentuk ini menjadi bentuk \textit{airfoil} ketujuh yang digunakan untuk analisis dalam penelitian ini. Dibawah ini merupakan bentuk \textit{airfoil} dari SG6043.
+\begin{figure}[h]
+\centering
+\includegraphics[width=9cm]{assets/chapter-3/airfoil/S1210.png}
+\caption{Bentuk Airfoil S1210.}
+\label{Fig: S1210}
+\end{figure}
+
+\subsection{Parameter Untuk Pemodelan \textit{Blade} Dengan \textit{Optimum Blade Shape}} \label{subsection: parameter blade}
+Perhitungan dilakukan dengan menggunakan persamaan \ref{eq: tsr section} hingga \ref{eq: phi equation} menggunakan bantuan \textit{software} Google Colaboratory untuk memudahkan iterasi dan perhitungan yang berulang. Perhitungan dilakukan untuk masing-masing \textit{airfoil} dan hasil dari setiap variabel yang dibutuhkan pada persamaan tersebut digunakan untuk simulasi kelima bentuk \textit{airfoil} disajikan pada tabel berikut ini.
+
+\begin{longtable}{|c|c|c|c|c|c|c|c|c|}
+\caption{Tabel hasil perhitungan parameter \textit{blade} dengan \textit{airfoil} NACA 0012.}
+\label{tab: Parameter NACA 0012}\\
+\hline
+Index Elemen&Posisi&$V_{rel}$&$TSR_{rel}$&Chord&Reynold&Alpha&Twist\\ \hline
+\endhead
+0  & 0,200 & 5,185 & 1,037 & 0,190 & 101970,672 & 4,9 & 24,406 \\ \hline
+1  & 0,315 & 8,166 & 1,633 & 0,139 & 99179,395 & 5,0 & 15,985 \\ \hline
+2  & 0,430 & 11,148 & 2,229 & 0,107 & 98019,949 & 5,0 & 11,104 \\ \hline
+3  & 0,545 & 14,129 & 2,825 & 0,087 & 97450,118 & 5,0 & 7,991 \\ \hline
+4  & 0,660 & 17,111 & 3,422 & 0,073 & 97133,117 & 5,0 & 5,859 \\ \hline
+5  & 0,775 & 20,092 & 4,018 & 0,062 & 96940,092 & 5,0 & 4,316 \\ \hline
+6  & 0,890 & 23,074 & 4,614 & 0,055 & 96814,348 & 5,0 & 3,151 \\ \hline
+7  & 1,005 & 26,055 & 5,211 & 0,049 & 96728,065 & 5,0 & 2,241 \\ \hline
+8  & 1,120 & 29,037 & 5,807 & 0,044 & 96666,381 & 5,0 & 1,513 \\ \hline
+9  & 1,235 & 32,018 & 6,403 & 0,040 & 96620,798 & 5,0 & 0,917 \\ \hline
+10 & 1,350 & 35,000 & 7,000 & 0,036 & 96586,181 & 5,0 & 0,420 \\
+\hline
+\end{longtable}
+\pagebreak
+\begin{longtable}{|c|c|c|c|c|c|c|c|c|}
+\caption{Tabel hasil perhitungan parameter \textit{blade} dengan \textit{airfoil} NREL S833.}
+\label{tab: Parameter NRELS833}\\
+\hline
+No. Elemen&Posisi&$V_{rel}$&$TSR_{rel}$&Chord&Reynold&Alpha&Twist\\ \hline
+\endhead
+0  & 0,200 & 5,185 & 1,037 & 0,162 & 86803,553 & 9,1 & 20,206 \\ \hline
+1  & 0,315 & 8,166 & 1,633 & 0,119 & 84427,450 & 9,4 & 11,585 \\ \hline
+2  & 0,430 & 11,148 & 2,229 & 0,092 & 83440,461 & 9,3 & 6,804 \\ \hline
+3  & 0,545 & 14,129 & 2,825 & 0,074 & 82955,386 & 9,3 & 3,691 \\ \hline
+4  & 0,660 & 17,111 & 3,422 & 0,062 & 82685,536 & 9,3 & 1,559 \\ \hline
+5  & 0,775 & 20,092 & 4,018 & 0,054 & 82521,222 & 9,3 & 0,016 \\ \hline
+6  & 0,890 & 23,074 & 4,614 & 0,047 & 82414,180 & 9,3 & -1,149 \\ \hline
+7  & 1,005 & 26,055 & 5,211 & 0,042 & 82340,731 & 9,3 & -2,058 \\ \hline
+8  & 1,120 & 29,037 & 5,807 & 0,038 & 82288,222 & 9,3 & -2,787 \\ \hline
+9  & 1,235 & 32,018 & 6,403 & 0,034 & 82249,420 & 9,3 & -3,383 \\ \hline
+10 & 1,350 & 35,000 & 7,000 & 0,031 & 82219,951 & 9,3 & -3,880 \\ \hline
+\end{longtable}
+
+\begin{longtable}{|c|c|c|c|c|c|c|c|c|}
+\caption{Tabel parameter \textit{blade} dengan SD7062.}
+\label{tab: Parameter SD7062}\\
+\hline
+No. Elemen&Posisi&$V_{rel}$&$TSR_{rel}$&Chord&Reynold&Alpha&Twist\\ \hline
+\endhead
+0  & 0,200 & 5,185 & 1,037 & 0,173 & 92548,743 & 10,4 & 18,906 \\ \hline
+1  & 0,315 & 8,166 & 1,633 & 0,126 & 90015,375 & 10,4 & 10,585 \\ \hline
+2  & 0,430 & 11,148 & 2,229 & 0,098 & 88963,061 & 10,4 & 5,704 \\ \hline
+3  & 0,545 & 14,129 & 2,825 & 0,079 & 88445,881 & 10,4 & 2,591 \\ \hline
+4  & 0,660 & 17,111 & 3,422 & 0,066 & 88158,170 & 10,4 & 0,459 \\ \hline
+5  & 0,775 & 20,092 & 4,018 & 0,057 & 87982,980 & 10,4 & -1,084 \\ \hline
+6  & 0,890 & 23,074 & 4,614 & 0,050 & 87868,855 & 10,4 & -2,249 \\ \hline
+7  & 1,005 & 26,055 & 5,211 & 0,044 & 87790,544 & 10,4 & -3,158 \\ \hline
+8  & 1,120 & 29,037 & 5,807 & 0,040 & 87734,560 & 10,4 & -3,887 \\ \hline
+9  & 1,235 & 32,018 & 6,403 & 0,036 & 87693,188 & 10,4 & -4,483 \\ \hline
+10 & 1,350 & 35,000 & 7,000 & 0,033 & 87661,770 & 10,4 & -4,980 \\ \hline
+\end{longtable}
+
+\begin{longtable}{|c|c|c|c|c|c|c|c|c|}
+\caption{Tabel parameter \textit{blade} dengan SG6043.}
+\label{tab: Parameter SG6043}\\
+\hline
+No. Elemen&Posisi&$V_{rel}$&$TSR_{rel}$&Chord&Reynold&Alpha&Twist\\ \hline
+\endhead
+0  & 0,200 & 7,203 & 1,037 & 0,143 & 76464,202 & 7,5 & 21,806 \\ \hline
+1  & 0,315 & 9,576 & 1,633 & 0,104 & 74371,122 & 7,5 & 13,185 \\ \hline
+2  & 0,430 & 12,218 & 2,229 & 0,081 & 73501,695 & 7,5 & 8,304 \\ \hline
+3  & 0,545 & 14,988 & 2,825 & 0,066 & 73074,399 & 7,5 & 5,191 \\ \hline
+4  & 0,660 & 17,827 & 3,422 & 0,055 & 72836,691 & 7,5 & 3,059 \\ \hline
+5  & 0,775 & 20,705 & 4,018 & 0,047 & 72691,948 & 7,5 & 1,516 \\ \hline
+6  & 0,890 & 23,610 & 4,614 & 0,041 & 72597,657 & 7,5 & 0,351 \\ \hline
+7  & 1,005 & 26,530 & 5,211 & 0,037 & 72532,957 & 7,5 & -0,558 \\ \hline
+8  & 1,120 & 29,464 & 5,807 & 0,033 & 72486,702 & 7,5 & -1,287 \\ \hline
+9  & 1,235 & 32,407 & 6,403 & 0,030 & 72452,521 & 7,5 & -1,883 \\ \hline
+10 & 1,350 & 35,355 & 7,000 & 0,028 & 72426,562 & 7,5 & -2,380 \\ \hline
+\end{longtable}
+
+\begin{longtable}{|c|c|c|c|c|c|c|c|c|}
+\caption{Tabel parameter \textit{blade} dengan \textit{airfoil} S1210.}
+\label{tab: Parameter s1210}\\
+\hline
+No. Elemen&Posisi&$V_{rel}$&$TSR_{rel}$&Chord&Reynold&Alpha&Twist\\ \hline
+\endhead
+0  & 0,200 & 5,185 & 1,037 & 0,190 & 101970,672 & 4,9 & 24,406\\ \hline
+1  & 0,315 & 8,166 & 1,633 & 0,139 & 99179,395 & 5,0 & 15,985 \\ \hline
+2  & 0,430 & 11,148 & 2,229 & 0,107 & 98019,949 & 5,0 & 11,104\\ \hline
+3  & 0,545 & 14,129 & 2,825 & 0,087 & 97450,118 & 5,0 & 7,991 \\ \hline
+4  & 0,660 & 17,111 & 3,422 & 0,073 & 97133,117 & 5,0 & 5,859 \\ \hline
+5  & 0,775 & 20,092 & 4,018 & 0,062 & 96940,092 & 5,0 & 4,316 \\ \hline
+6  & 0,890 & 23,074 & 4,614 & 0,055 & 96814,348 & 5,0 & 3,151 \\ \hline
+7  & 1,005 & 26,055 & 5,211 & 0,049 & 96728,065 & 5,0 & 2,241 \\ \hline
+8  & 1,120 & 29,037 & 5,807 & 0,044 & 96666,381 & 5,0 & 1,513 \\ \hline
+9  & 1,235 & 32,018 & 6,403 & 0,040 & 96620,798 & 5,0 & 0,917 \\ \hline
+10 & 1,350 & 35,000 & 7,000 & 0,036 & 96586,181 & 5,0 & 0,420 \\ \hline
+\end{longtable}
+
+\subsection{Perhitungan Koefisien Daya Dengan Simulasi Berbasis \textit{Blade Element Momentum} Dengan QBlade}
+
+QBlade adalah \textit{software} penghitungan \textit{wind turbine} yang bersifat \textit{open source} dan didistribusikan di bawah \textit{Academic Public License}. \textit{Software} ini terintegrasi dengan beberapa \textit{tools} terkenal lain di dalamnya, diantaranya XFOIL, yaitu \textit{tools} untuk analisis dan desain airfoil. \textit{Software} ini secara penuh dapat digunakan untuk melakukan desain dan simulasi aerodinamika \textit{blade} dari \textit{wind turbine}. Integrasi XFOIL memungkinkan untuk melakukan desain \textit{airfoil} khusus dan menghitung kurva kinerjanya, mengekstrapolasi data kinerja ke rentang sudut serang 360°, dan langsung mengintegrasikannya ke dalam simulasi rotor turbin angin. QBlade memberikan kemudahan desain rotor HAWT dan memberikan semua perhitungan antara \textit{blade twist}, \textit{blade chord}, \textit{section airfoil performance}, \textit{turbine control}, \textit{power}, and \textit{load curves} dengan cara yang mudah dan intuitif. QBlade juga mencakup pemrosesan pasca simulasi rotor yang bisa dilakukan dan memberikan informasi mendalam ke dalam semua variabel \textit{blade} dan rotor yang relevan.
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=14cm]{assets/chapter-3/qblade process/airfoil.png}}
+\end{frame}
+\caption{Menu desain \textit{airfoil} pada QBlade.}
+\label{Fig: Desain qblade}
+\end{figure}
+
+Gambar \ref{Fig: Desain qblade} menunjukkan tampilan menu untuk melakukan desain \textit{airfoil} menggunakan QBlade. Pada penelitian ini, peneliti tidak melakukan desain \textit{airfoil} baru, tetapi menggunakan \textit{airfoil} yang telah dipilih sebelumnya. Dengan menggunakan \textit{website} seperti \href{http://www.airfoiltools.com/}{Airfoil Tools Database}, \textit{airfoil} yang telah dipilih sebelumnya di-\textit{download} dalam format (.dat). Kemudian, \textit{file} tersebut dimuat dalam \textit{software} QBlade dengan klik kanan dan memilih menu \textit{import airfoil file}. \textit{Airffoil} akan tertampil dalam \textit{software} QBlade. Selain \textit{airfoil} utama yang dimuat, \textit{airfoil} dengan bentuk \textit{circular} juga dimuat. \textit{Airfoil} ini digunakan untuk menghubungkan \textit{blade} dengan \textit{hub}.
+
+Selanjutnya, Gambar \ref{Fig: analisis airfoil qblade} menunjukkan tampilan QBlade untuk melakukan analisis \textit{airfoil}. Pada perhitungan subbab \ref{subsection: parameter blade} telah dihitung nilai bilangan Reynold untuk masing-masing \textit{section} dari \textit{blade}, maka perhitungan tersebut sangat penting untuk digunakan pada bagian ini. Analysis \textit{airfoil} dilakukan dengan memilih \textit{New} pada menu \textit{Polar Control}, maka akan tertampil definisi simulasi seperti Gambar \ref{Fig: definisi analisis airfoil qblade}. Dengan parameter \textit{default} seperti pada gambar dan dipilih \textit{create}. Selanjutnya, pada menu \textit{Analysis Setting}, dipilih centang pada \textit{Store OpPoint Data} dengan nilai \textit{Start} -30 dan \textit{End} 30 dengan \textit{delta} sebesar 0,1. Nilai ini merepresentasikan \textit{angle of attack} dari simulasi \textit{airfoil} yang akan dilakukan. Nilai \textit{delta} menunjukkan nilai \textit{step} dari \textit{angle of attack} untuk dilakukan simulasi. Semakin kecil nilai \textit{delta}, maka semakin bagus hasil simulasinya, tetapi membutuhkan waktu komputasi yang lebih lama. Nilai \textit{angle of attack} apabila semakin besar, maka semakin lebar nilai \textit{angle of attack} yang akan disimulasikan.
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=14cm]{assets/chapter-3/qblade process/airfoil analysis.png}}
+\end{frame}
+\caption{Menu analisis \textit{airfoil} pada QBlade.}
+\label{Fig: analisis airfoil qblade}
+\end{figure}
+
+Selain simulasi \textit{airfoil} seperti sebelumnya, simulasi untuk masing-masing \textit{section} juga dilakukan berdasarkan bilangan Reynold yang sudah dihitung pada \textit{platform} Google Colaboratory sebelumnya. Untuk melakukan simulasi untuk masing-masing \textit{section} dapat dilakukan dengan memilih \textit{new} pada \textit{Polar Control}. Kemudian memilih pada \textit{checkbox} \textit{User Defined}. Kemudian, diberi nama untuk menandai \textit{section} berapa yang dilakukan simulasi sebagai contoh diberi nama \textit{section\_00}. Selanjutnya pada \textit{Reynold and Mech} dimasukkan nilai bilangan Reynold sesuai perhitungan Reynold pada Google Colaboratory disesuaikan dengan \textit{section} yang berkaitan. Hal ini dilakukan secara berulang untuk ke-10 \textit{section}.
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=6cm]{assets/chapter-3/qblade process/airfoil analysis def.png}}
+\end{frame}
+\caption{Menu definisi analisis \textit{airfoil} pada QBlade.}
+\label{Fig: definisi analisis airfoil qblade}
+\end{figure}
+
+Hasil simulasi sebelumnya hanya dilakukan untuk \textit{angle of attack} dari -30$^o$ hingga 30$^o$ sehingga untuk mendapatkan 360$^o$ perlu dilakukan ekstrapolasi. Untuk melakukan ekstrapolasi dapat dilakunan dengan menu 360. Pada bagian atas dapat dipilih \textit{airfoil} dan \textit{section} yang akan dilakukan ekstrapolasi. Ekstrapolasi ini dilakukan untuk semua hasil simulasi yang telah dilakukan pada simulasi \textit{airfoil} sebelumnya. Pada bagian menu \textit{Create 360 Polar} dapat dipilih \textit{Montgomery} atau \textit{Vintera}. Selanjutnya, proses ekstrapolasi dapat dilakukan dengan menekan tombol \textit{Extrapolate} dan klik \textit{save}. Menu untuk melakukan ekstrapolasi dan contoh hasilnya ditampilkan oleh Gambar \ref{Fig: ekstrapolasi 360}.
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=14cm]{assets/chapter-3/qblade process/airfoil analysis 360.png}}
+\end{frame}
+\caption{Menu ekstrapolasi polar 360$^o$ pada QBlade.}
+\label{Fig: ekstrapolasi 360}
+\end{figure}
+
+Pada tahap ini, simulasi dan perhitungan performa aerodinamika \textit{airfoil sudah selesai dilakukan}. Selanjutnya, hasil perhitungan parameter pada Google Colaboratory dapat dimasukkan ke dalam \textit{software} QBlade pada menu \textit{HAWT Blade Design}. Pada menu ini, parameter yang di-\textit{input} berupa \textit{Position}, \textit{Chord}, \textit{Twist}, \textit{Foil}, dan Polar. Polar dapat di-\textit{input} sesuai hasil simulasi dengan \textit{section} yang bersangkutan. Hasil dari tahap ini adalah desain 3D \textit{blade} yang tertampil pada sisi kanan aplikasi. Pada desain 3D ini kita dapat melakukan rotasi pada sumbu x, y, dan z, \textit{zoom}, dan pergesaran tampilan untuk melihat \textit{blade} dengan lebih jelas dan detail. Tampilan keterangan berupa airfoil dan panjang masing-masing \textit{section} juga dapat ditampilkan agar lebih intuitif. Tampilan Desain 3D \textit{blade} beserta menu dan opsi lain ditampilkan oleh Gambar \ref{Fig: definisi rotor blade}.
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=13cm]{assets/chapter-3/qblade process/blade.png}}
+\end{frame}
+\caption{Menu definisi rotor \textit{blade} pada QBlade.}
+\label{Fig: definisi rotor blade}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=13cm]{assets/chapter-3/qblade process/bem.png}}
+\end{frame}
+\caption{Menu simulasi \textit{Blade Element Momentum} pada QBlade.}
+\label{Fig: simulasi bem}
+\end{figure}
+
+Setelah bentuk 3D \textit{blade} didapatkan, langkah selanjutnya adalah simulasi untuk melakukan perhitungan efisiensi daya dengan metode \textit{blade element momentum}. Menu simulasi BEM dapat dipilih pada menu bagian atas yang memiliki tulisan \textit{BEM}. Tampilan menu untuk melakukan simulasi berbasis BEM ditampilkan oleh Gambar \ref{Fig: simulasi bem}. Pada menu tersebut terdapat beberapa opsi dan pengaturan yang bisa diaplikasikan untuk menyesuaikan parameter simulasi yang diinginkan.
+
+Gambar \ref{Fig: definisi simulasi bem} menunjukkan tampilan menu pengisian parameter untuk melakukan simulasi berbasis BEM. Seperti pada tahp simulasi sebelumnya, untuk melakukan simulasi BEM juga harus dilakukan definisi parameter. Pada gambar terlihat parameter seperti kecepatan angin, \textit{correction}, \textit{collective pitch}, \textit{density}, \textit{kinematic velocity}, dan lainnya. Pada simulasi ini, dilakukan pengisian parameter berupa kecepatan angin sebesar 5 m/s, \textit{pitch} 0, \textit{density} 1.225, \textit{kinematic velocity}, 0,000001647, mencentang semua pilihan \textit{correction}, dan klik \textit{create}. Pada menu \textit{Analysis Settings}, \textit{Tip Speed Ratio Start} diberikan nilai 0 dan \textit{Tip Speed Ratio End} sebesar 20, dan \textit{Tip Speed Ratio Delta} sebesar 0.01. TSR \textit{Start} dan \textit{Stop} adalah rentang simulasi TSR yang akan dilakukan, semakin lebar jangkauan TSR, maka semakin lebar hasil simulasi yang akan didapatkan, tetapi membutuhkan waktu simulasi yang lama. TSR \textit{Delta} menunjukkan nilai \textit{increment} dari simulasi TSR yang akan dilakukan, semakin kecil nilai TSR \textit{Delta}, maka semakin baik nilai simulasi yang bisa didapatkan, tetapi semakin banyak \textit{resource} komputasi yang diperlukan.
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=7cm]{assets/chapter-3/qblade process/bem definition.png}}
+\end{frame}
+\caption{Menu definisi simulasi \textit{Blade Element Method} pada QBlade.}
+\label{Fig: definisi simulasi bem}
+\end{figure}
+
+\subsection{Pemodelan Pembangkit Listrik Tenaga Bayu}
+
+Pada penelitian ini, digunakan pemodelan pembangkit listrik tenaga bayu mulai dari model \textit{blade}, model \textit{wind turbine} atau (\textit{wind energy conversion system}) yang mengubah energi kinetik angin menjadi energi mekanik, dan model generator listrik dengan tipe \textit{permanent magnet synchronus generator}.
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=13cm]{assets/chapter-3/system_model/wecs.png}}
+\end{frame}
+\caption{Pemodelan sistem pembangkit listrik dengan \textit{software} Simulink.}
+\label{Fig: WECS}
+\end{figure}
+
+Model diatas merupakan model keseluruhan yang disusun dengan \textit{software} Matlab/Simulink dengan menerapkan persamaan matematika dari sistem. Gambar \ref{Fig: WECS} menunjukkan pemodelan keseluruhan sistem tersebut pada \textit{software} Simulink. Pembahasan dari pemodelan setiap bagian dijelaskan pada pembahasan berikutnya.
+
+\subsubsection{Pemodelan \textit{Wind Turbine}}
+Pada penelitian kali ini, peneliti menggunakan parameter dari desain \textit{wind turbine} \textit{existing} untuk dilakukan analisis performanya. Nilai koefisien daya yang akan menjadi salah satu komponen simulasi didapatkan dari analisis koefisien daya pada pembahasan pemodelan koefisien daya dengan simulasi berbasis BEM. Pemodelan \textit{wind turbnine} mengikutsertakan ketujuh karakteristik koefisien daya yang telah didapatkan sehingga nantinya, akan terdapat tujuh hasil simulasi. Tabel \ref{Tab: Tabel spesifikasi turbin eksisting} menunjukkan spesifikasi \textit{wind turbine} \textit{existing} di PLTH Pantai Baru. Turbin dengan spesifikasi yang sama berjumlah 20 unit sehingga total kapasitas daya maksimal PLTB tersebut sebesar 20kW. 
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=14cm]{assets/chapter-3/system_model/WT.jpg}}
+\end{frame}
+\caption{Pemodelan \textit{wind turbine} dengan \textit{software} Simulink.}
+\label{Fig: wind turbine model}
+\end{figure}
+
+\textit{Wind turbine} dimodelkan dengan blok seperti pada gambar \ref{Fig: wind turbine model}. Pada gambar tersebut terlihat bahwa model \textit{wind turbine} tersusun dari beberapa blok lain, yaitu blok \textit{Power Calculation}, blok \textit{TSR Function}, blok \textit{Cp Selector}, blok \textit{P wind to P mechanical}. Model \textit{wind turbine} ini mengimplementasikan persamaan yang membutuhkan \textit{input} berupa kecepatan angin, nilai kerapatan udara, luas sapuan \textit{blade}, panjang jari-jari \textit{blade}, kecepatan sudut motor $\omega_m$. Nilai parameter yang digunakan ditampilkan pada tabel \ref{Tab: Tabel spesifikasi turbin eksisting}. 
+\pagebreak
+\begin{longtable}{|c|c|c|}
+\caption{Spesifikasi \textit{wind turbine} \textit{existing} untuk pemodelan}
+\label{Tab: Tabel spesifikasi turbin eksisting}\\
+\hline
+Nomor&Parameter&Spesifikasi\\ \hline
+\endhead
+1 & Tipe 						& HAWT       \\ \hline
+2 & Daya Maksimal				& 1 $kW$       \\ \hline
+3 & Jari-jari \textbf{blade} 	& 1,35 $m$     \\ \hline
+4 & Swept Area	 				& 7,42 $m^2$ \\ \hline
+5 & \textit{Cut in speed}				& 3 $m/s$ \\ \hline
+6 & \textit{Cut off speed}				& 12 $m/$s \\ \hline
+7 & Sistem Tegangan 			& 240 \textit{V}, \textit{Off-grid} \\ \hline
+8 & Tipe tower 				    & \textit{Lattice} \\ \hline
+9 & Tinggi tower				& 15 \textit{m} \\ \hline
+\end{longtable}
+
+Nilai dari daya angin dapat direpresentasikan dengan blok \textit{Power Calculation} seperti pada gambar \ref{Fig: p wind turbine} dimana dibutuhkan \textit{input} berupa kerapatan udara, radius \textit{blade}, dan kecepatan angin. \textit{Output} dari blok ini adalah nilai daya angin maksimal yang dapat diekstrak oleh sistem. 
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=12cm]{assets/chapter-3/system_model/P wind turbine.jpg}}
+\end{frame}
+\caption{Model kalkulasi daya \textit{wind turbine} dengan \textit{software} Simulink.}
+\label{Fig: p wind turbine}
+\end{figure}
+
+Nilai daya angin maksimal kemudian dilakukan perkalian dengan nilai $C_p$ sehingga menhasilkan daya mekanik untuk memutar generator. Blok Matlab/Simulink untuk melakukan kalkulasi daya mekanik ditampilkan oleh gambar \ref{Fig: p mech}. \textit{Output} dari model ini adalah daya mekanik yang akan digunakan untuk memutar generator listrik PMSG.
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=8cm]{assets/chapter-3/system_model/P mech.jpg}}
+\end{frame}
+\caption{Model kalkulasi daya \textit{mechanical} dengan \textit{software} Simulink.}
+\label{Fig: p mech}
+\end{figure}
+
+Nilai dari koefisien daya ($C_p$) berbeda-beda tergantung dari bentuk \textit{blade} sehingga terdapat tujuh jenis model koefisien daya. Untuk memilih koefisien daya diperlukan fungsi \textit{selector} untuk memilih koefisien daya yang diinginkan. Model dari blok \textit{selector} koefisien daya ditampilkan pada gambar \ref{Fig: cp selector}.
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=6cm]{assets/chapter-3/system_model/CP Selector.jpg}}
+\end{frame}
+\caption{Model \textit{selector} koefisien daya dengan \textit{software} Simulink.}
+\label{Fig: cp selector}
+\end{figure}
+
+Koefisien daya turbin angin membutuhkan \textit{input} berupa \textit{tip speed ratio} (TSR). TSR adalah rasio antara kecepatan ujung bilah turbin dan kecepatan angin. Nilai TSR sangat berpengaruh terhadap efisiensi turbin dalam mengonversi energi angin menjadi energi mekanis. Perhitungan TSR didasarkan pada kecepatan rotasi turbin, panjang bilah, dan kecepatan angin. Pemodelan perhitungan ini menggunakan blok simulasi untuk mendapatkan hasil yang akurat. Dengan optimasi TSR, kinerja turbin angin dapat ditingkatkan untuk menghasilkan energi yang lebih efisien. Nilai dari \textit{tip speed ratio} dapat dihitung dengan persamaan yang dimodelkan dengan blok seperti pada gambar \ref{Fig: tsr function}
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=9cm]{assets/chapter-3/system_model/TSR function.jpg}}
+\end{frame}
+\caption{Model \textit{tip speed ratio} dengan \textit{software} Simulink.}
+\label{Fig: tsr function}
+\end{figure}
+
+\subsubsection{Pemodelan Generator \textit{Permanent Magnet Synchronus Generator}}
+
+Model matematis yang digunakan untuk merepresentasikan motor tipe PMSG dimodelkan dengan membuat beberapa asumsi: 1. \textit{Stator winding} diposisikan secara sinusoidal sepanjang celah udara sejauh menyangkut efek timbal balik dengan rotor, 2.\textit{Stator slot} tidak menyebabkan variasi induktansi rotor yang signifikan dengan posisi rotor, 3. Efek histeresis dan saturasi magnetik diabaikan, 4.\textit{Stator winding} dianggap simetris, 5. \textit{Damper winding} diabaikan, 6. Kapasitansi seluruh belitan diabaikan, 7. Resistansi kumparan diasumsikan konstan.
+
+Model dinamis PMSG diturunkan dari \textit{synchronous reference} dua fasa, \textit{axis frame} \textit{direct} (d) dan \textit{quadrature} ($q$) dimana $q$ berada $90^o$ di depan sumbu $d$ terhadap arah putaran. Transformasi Park yang digunakan pada sistem ditunjukkan oleh persamaan \ref{eq: dq transform} dan invers transfomrasi Park diberikan oleh persamaan \ref{eq: dq inverse transform} \cite{model_pmsg}. Transformasi Park digunakan untuk mengubah besaran stator tiga fasa (tegangan fasa, arus, fluks) menjadi \textit{rotating dq-frame}. $S$ pada matriks berikut dapat merepresentasikan tegangan, arus, atau fluks yang nilainya bergantung pada posisi rotor. 
+
+\begin{equation}
+    \begin{bmatrix} 
+        S_d\\ 
+        S_q\\
+        S_0
+    \end{bmatrix} =
+    \frac{2}{3}
+    \begin{bmatrix}
+        cos\omega t & cos(\omega t -\frac{2}{3}\pi) & cos(\omega t +\frac{2}{3}\pi)\\ 
+        -sin\omega t & -sin(\omega t -\frac{2}{3}\pi) & -sin(\omega t -\frac{2}{3}\pi) \\
+        0.5 & 0.5 & 0.5
+    \end{bmatrix}
+    \begin{bmatrix}
+        S_a\\ 
+        S_b\\ 
+        S_c
+    \end{bmatrix}
+    \label{eq: dq transform}
+\end{equation}
+
+\begin{equation}
+\begin{bmatrix}
+    S_a\\ 
+    S_b\\
+    S_c
+\end{bmatrix} =
+\begin{bmatrix}
+    cos\omega t & -sin\omega t & 1\\ 
+    cos(\omega t -\frac{2}{3}\pi) & -sin(\omega t -\frac{2}{3}\pi) & 1\\
+    cos(\omega t +\frac{2}{3}\pi) & -sin(\omega t +\frac{2}{3}\pi) & 1
+\end{bmatrix}
+\begin{bmatrix}
+    S_d\\ 
+    S_q\\
+    S_0
+\end{bmatrix}
+\label{eq: dq inverse transform}
+\end{equation}
+
+$S_a$, $S_b$, dan $S_c$ adalah besaran stator, sedangkan $S_d$ dan $S_q$ adalah besaran $dq-frame$. Sudut $\theta$ adalah sudut listrik rotor. Dalam sistem tiga fase $balance$, komponen ini bisa diabaikan. Invers Transformasi Park dapat digunakan untuk mengubah besaran \textit{dq-frame} menjadi besaran tiga fase kembali. Persamaan \ref{eq: dq transform} dan \ref{eq: dq inverse transform} jika dimodelkan dengan \textit{software} Matlab berurutan ditunjukkan oleh gambar \ref{Fig: transformasi park} dan \ref{Fig: transformasi park}.
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=12cm]{assets/chapter-3/system_model/park clark transform.jpg}}
+\end{frame}
+\caption{Model transformasi Park pada \textit{software} Matlab/Simulink.}
+\label{Fig: transformasi park}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=12cm]{assets/chapter-3/system_model/park clark inverse.jpg}}
+\end{frame}
+\caption{Model invers transformasi Park pada \textit{software} Matlab/Simulink.}
+\label{Fig: inverse transformasi park}
+\end{figure}
+
+Arus pada sumbu $d$ dan $q$ dalam domain waktu secara berurutan ditunjukkan oleh persamaan \ref{eq: Id equation time} dan  \ref{eq: Iq equation time}, sedangkan persamaan hasil transformasi \textit{laplace} atau arus pada sumbu $d$ dan $q$ dalam domain frekuensi secara berurutan ditunjukkan oleh persamaan \ref{eq: Id equation} dan  \ref{eq: Iq equation}.
+
+\begin{equation}
+    \frac{di_{d}}{dt} = \frac{V_{d}-i_dR+\omega_eL_qi_q}{L_{d}}
+    \label{eq: Id equation time}
+\end{equation}
+
+\noindent Jika dilakukan transformasi Laplace dengan nilai awal nol, maka didapatkan
+
+\begin{equation}
+    i_d(s) = \frac{V_{d}-i_{d}R+\omega_eL_qi_q}{L_{d}s}
+    \label{eq: Id equation}
+\end{equation}
+
+\noindent Persamaan diferensial untuk $I_d$ dapat dimodelkan dengan \textit{software} Matlab/Simulink. Model tersebut diberikan pada gambar \ref{Fig: Id formula matlab}.
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=10cm]{assets/chapter-3/system_model/id formula.jpg}}
+\end{frame}
+\caption{Model persamaan diferensial untuk $I_d$ dengan Matlab/Simulink.}
+\label{Fig: Id formula matlab}
+\end{figure}
+
+\begin{equation}
+    \frac{di_{q}}{dt} = \frac{V_{q}-i_{q}R-\omega_e(L_di_d+\lambda_{PM})}{L_{q}}
+    \label{eq: Iq equation time}
+\end{equation}
+
+\noindent Jika mengenakan transformasi Laplace lagi untuk $i_q$ dengan nilai awal nol, maka didapatkan persamaan \ref{eq: Iq equation}
+
+\begin{equation}
+    I_{q}(s) = \frac{V_{q}-i_{q}R-\omega_e(L_di_d+\lambda_{PM})}{L_{q}s}
+    \label{eq: Iq equation}
+\end{equation}
+
+\noindent Persamaan diferensial untuk $I_q$ dapat dimodelkan dengan \textit{software} Matlab/Simulink. Model tersebut diberikan pada gambar \ref{Fig: Iq formula matlab}.
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=12cm]{assets/chapter-3/system_model/iq formula.jpg}}
+\end{frame}
+\caption{Model persamaan diferensial untuk $I_q$ dengan Matlab/Simulink.}
+\label{Fig: Iq formula matlab}
+\end{figure}
+
+$V_{d}$ dan $V_{q}$ adalah tegangan stator pada sumbu $d$ dan $q$, $i_{d}$ dan $Ii_{q}$ adalah arus stator pada sumbu $d$ dan $q$, $R$ adalah resistansi stator dan $\omega_e$ adalah kecepatan sudut generator, $L_{d}$ dan $L_{q}$ adalah induktansi sumbu $d$ dan $q$ serta $\lambda_{PM}$ adalah fluks rotor. Pemodelan rangkaian sumbu $dq$ ditunjukkan pada gambar []. Torsi elektromagnetik ($Te$), kecepatan motor ($\omega_m$), dan elekrtrik ($\omega_e$) dari PMSG berurutan ditunjukkan oleh persamaan \ref{eq: Te equation}, \ref{eq: wm equation}, \ref{eq: we equation}.
+
+\begin{equation}
+    T_e = \frac{3}{2}\frac{p}{2}[(L_d-L_q)i_di_q+\lambda_{PM}i_q] 
+    \label{eq: Te equation}
+\end{equation}
+
+Besar nilai torsi elektrik bergantung dari banyaknya \textit{pole pair} dan nilai arus pada \textit{dq frame}. Nilai dari $T_e$ dapat dimodelkan pada \textit{software} Matlab/Simulink menjadi seperti pada gambar \ref{Fig: torque electric}.
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=12cm]{assets/chapter-3/system_model/electrical torque.jpg}}
+\end{frame}
+\caption{Model torsi elektrik pada \textit{software} Matlab/Simulink.}
+\label{Fig: torque electric}
+\end{figure}
+
+\begin{equation}
+    \frac{d\omega_m}{dt} = \frac{T_e-T_m-T_f-b\omega_m}{J}
+    \label{eq: wm equation}
+\end{equation}
+
+Nilai $\omega_m$ merupakan turunan pertama dari $\theta_m$ atau dapat direpresentasikan dengan persamaan sebagai berikut.
+
+\begin{equation}
+    \omega_m = \frac{d\theta_m}{dt}
+    \label{eq: wm to theta}
+\end{equation}
+
+Model PMSG memberikan keluaran berupa kecepatan sudut motor $\omega_m$. Selain itu, model ini juga membutuhkan \textit{input} berupa nilai torsi motor yang didapatkan dari \textit{output} model \textit{wind turbine}. Model kecepatan sudut dapat direpresentasikan dengan blok Matlab/Simulink seperti pada gambar \ref{Fig: wm and tetha}.
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=12cm]{assets/chapter-3/system_model/wm theta formula.jpg}}
+\end{frame}
+\caption{Model \textit{output} kecepatan sudut dan posisi sudut pada \textit{software} Matlab/Simulink.}
+\label{Fig: wm and tetha}
+\end{figure}
+
+\begin{equation}
+    \omega_e = \frac{p}{2}\omega_m
+    \label{eq: we equation}
+\end{equation}
+
+Variabel $p$ adalah jumlah pasangan kutub rotor, $J$ adalah momen inersia putaran generator dan $Tm$ adalah torsi mekanik generator. Persamaan \ref{eq: dq transform} hingga \ref{eq: wm equation}. kemudian direpresentasikan menggunakan model pada MATLAB dan Simulink. Arus stator pada sumbu $dq$, yaitu $i_{d}$ dan $i_{q}$, dalam \textit{synchronous frame} yang berputar pada kecepatan sinkron ($\omega_m$) di dalam model PMSG. Arus sumbu $dq$ kemudian diubah menjadi arus stator sumbu abc, yaitu $I_a$, $I_q$, dan $I_c$, dalam $stationary frame$ dengan menggunakan transformasi Park. Tegangan beban yang dihitung $V_a$, $V_b$, dan $V_c$ yang juga merupakan tegangan stator, diubah menjadi tegangan pada sumbu $dq$, $V_d$ dan $V_q$ dalam \textit{synchronous frame} menggunakan invers transformasi Park. Selanjutnya, perhitungan $V_d$ dan $V_q$ digunakan sebagai \textit{feedback} untuk model PMSG. Pada penelitian ini, dilakukan simulasi PSMG dengan daya keluaran maksimal 500W. Untuk mendapatkan model tersebut digunakan parameter motor seperti pada tabel \ref{tab: Tabel parameter spesifikasi generator 500W}.
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=14.5cm]{assets/chapter-3/system_model/pmsg.jpg}}
+\end{frame}
+\caption{Model PMSG pada \textit{software} Matlab/Simulink.}
+\label{Fig: PMSG model full}
+\end{figure}
+
+Setelah semua blok sistem dibuat, masing-masing komponen komponen dihubungkan koneksinya sesuai dengan \textit{port input} dan \textit{port output} yang sudah dirancang. Sistem ini akan memerlukan \textit{input} berupa torsi mekanik dan memiliki \textit{output} berupa nilai tegangan dan arus \textit{abc} serta kecepatan sudut $\omega_m$. Gambaran lengkap dari model PMSG ditunjukkan oleh gambar \ref{Fig: PMSG model full}.
+
+\begin{longtable}{|c|c|c|c|c|}
+\caption{Parameter motor 0.5kW.}
+\label{tab: Tabel parameter spesifikasi generator 500W}\\
+\hline
+    Nomor & Parameter&Symbol&Nilai&Satuan\\ \hline
+\endhead
+1     & Permanent Magnet Flux &$\lambda_{PM}$&0.22091&F\\ \hline
+2     & Jumlah Pasang Kutub &P&3&\\ \hline
+3     & Rotor Inersia&$J$&0.00098& $kgm^2$\\ \hline
+4     & Konstanta Induktansi sumbu $d$&$L_d$&0.0075& $H$\\ \hline
+5     & Konstanta Induktansi sumbu $q$&$L_q$&0.0075& $H$\\ \hline
+6     & \textit{Viscous Friction Coefficient}&$b$&0&$Nms/rad$\\ \hline
+7     & Resistansi Stator&$R$&0&$\Omega$\\ \hline
+8     & Resistansi Beban&$R_L$&0&$\Omega$\\ \hline
+\end{longtable}
+
+\section{Alur Tugas Akhir}
+
+Bagian alur tugas akhir penulis gunakan untuk memberikan gambaran yang jelas dan sistematis mengenai langkah-langkah yang diambil selama proses penelitian hingga penyusunan laporan akhir. Alur tugas akhir mencakup semua tahap mulai dari identifikasi masalah, studi literatur, perumusan hipotesis, metode penelitian yang digunakan, proses penelitian, hingga penulisan laporan. Dengan penulisan alur tugas akhir yang rinci, diharapkan dapat memberikan pemahaman proses penelitian yang telah dilakukan, kejelasan metodologi yang diterapkan, serta melihat keterkaitan antara setiap tahap dalam mencapai tujuan penelitian. Gambar \ref{Fig: Alur tugas akhir} menunjukkan alur tugas akhir yang penulis lakukan dalam mengerjakan penelitian ini.
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=14cm]{assets/chapter-3/alur_ta/Alur Penelitian-All.png}}
+\end{frame}
+\caption{Alur penelitian dari awal sampai akhir.}
+\label{Fig: Alur tugas akhir}
+\end{figure}
+
+\subsection{Studi Pustaka dan Pengumpulan Data}
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=6cm]{assets/chapter-3/alur_ta/Alur Penelitian-1.png}}
+\end{frame}
+\caption{Alur penelitian tahap studi pustaka dan pegumpulan data.}
+\label{Fig: Tahap pra penelitian}
+\end{figure}
+
+Penelitian ini dimulai dengan persiapan yang meliputi persiapan alat, bahan, perangkat, \textit{software} dan \textit{hardware} yang akan digunakan selama proses penelitian. Proses ini sangat penting karena merupakan langkah awal untuk mempersiapkan seluruh proses penelitian. Tahap pertama dalam penelitian ini dimulai dengan melakukan studi literatur. Studi literatur bertujuan untuk mengumpulkan informasi yang relevan dan terbaru mengenai teknologi PLTB, termasuk prinsip kerja, desain \textit{wind turbine}, dan teknik yang digunakan untuk menganalisis performa. Studi literatur juga mencakup tinjauan terhadap penelitian-penelitian sebelumnya yang telah dilakukan untuk memahami metode yang telah digunakan serta hasil yang telah dicapai. Alur pada tahap ini ditampilkan oleh gambar \ref{Fig: Tahap pra penelitian}.
+
+Setelah studi literatur, langkah berikutnya adalah pengumpulan data. Data yang dikumpulkan mencakup spesifikasi generator, bentuk turbin, sistem kelistrikan, dan data angin. Data spesifikasi generator mencakup informasi teknis mengenai jenis dan kapasitas generator yang digunakan di PLTH Pantai Baru. Desain \textit{wind turbine} yang dikumpulkan meliputi \textit{datasheet} dari \textit{wind turbine}. Sedangkan data sistem kelistrikan mencakup konfigurasi jaringan listrik yang akan dihubungkan dengan pembangkit. Data angin yang dikumpulkan (komponen penting dalam penelitian ini) mencakup kecepatan angin, arah angin, dan tekanan udara selama rentang waktu awal tahun 2019 hingga akhir tahun 2023. Data didapatkan dari pihak ketiga, yaitu NASA Prediction Of Worldwide Energy Resources (POWER). Data yang telah dikumpulkan kemudian diorganisasi menjadi data yang lebih terstruktur. Pengorganisasian data ini sangat penting untuk memudahkan analisis lebih lanjut. 
+
+\subsection{Analisis Potensi Energi Angin di PLTH Pantai Baru}
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=6cm]{assets/chapter-3/alur_ta/Alur Penelitian-2.png}}
+\end{frame}
+\caption{Alur penelitian tahap studi pustaka dan pegumpulan data.}
+\label{Fig: Tahap pra penelitian}
+\end{figure}
+
+Data yang telah diorganisasi dan strukturisasi siap untuk dilakukan pengolahan. Persiapan \textit{environment} dilakukan untuk mengimplementasikan algoritma Weibull yang menjadi metode dalam mengolah data angin. Proses ini dilakukan menggunakan Google Colaboratory yang merupakan salah satu \textit{platform} berbasis \textit{cloud} yang memungkinkan kolaborasi dan pengolahan data dengan \textit{resource} \textit{cloud}. Data angin yang telah diolah kemudian dianalisis untuk menentukan potensi energi angin di lokasi penelitian. Hasil analisis ini memberikan gambaran mengenai seberapa besar energi yang dapat dihasilkan dari \textit{wind turbine} yang ada di lokasi penelitian.
+
+\subsection{Perhitungan Koefisien Daya Dengan Simulasi Berbasis BEM}
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=7cm]{assets/chapter-3/alur_ta/Alur Penelitian-3.png}}   
+\end{frame}
+\caption{Alur penelitian tahap perhitungan koefisien daya.}
+\label{Fig: Tahap pra penelitian}
+\end{figure}
+
+Pada tahap ini, dilakukan perhitunga parameter \textit{blade} dan simulasi berbasis BEM untuk mendapatkan koefisien daya pada sebuah \textit{wind turbine}. Proses dimulai dengan perhitungan parameter \textit{blade} menggunakan metode \textit{Blade Element Momentum} (BEM), yang merupakan metode analisis aerodinamika untuk memprediksi performa turbin angin dengan memecah \textit{blade} menjadi elemen-elemen kecil dan menghitung gaya-gaya yang bekerja pada setiap elemen. Setelah parameter \textit{blade} berhasil dihitung melalui metode BEM, data tersebut kemudian diimpor ke dalam perangkat lunak QBlade. QBlade adalah alat simulasi yang dirancang khusus untuk menganalisis performa \textit{wind turbine} dan mengoptimalkan desain \textit{blade}. Hasil dari simulasi ini adalah koefisien daya yang merupakan ukuran efisiensi turbin angin dalam mengubah energi angin menjadi energi mekanik yang bisa digunakan. Selain itu, parameter \textit{blade} lain yang digunakan dalam simulasi juga diperoleh sehingga memberikan wawasan lebih dalam tentang performa desain \textit{blade}. Perhitungan koefisien daya ini sangat penting untuk diketahui untuk  seberapa efisien turbin dalam mengubah energi kinetik angin menjadi energi mekanik. 
+
+\subsection{Pembuatan Model dan Simulasi \textit{Wind Turbine} Pada Simulink}
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=6cm]{assets/chapter-3/alur_ta/Alur Penelitian-4.png}}
+\end{frame}
+\caption{Alur penelitian tahap pembuatan model dan simulasi pada \textit{software} Simulink.}
+\label{Fig: Tahap pra penelitian}
+\end{figure}
+
+Hasil simulasi koefisien daya menjadi kurva penting yang akan digunakan pada tahap selanjutnya. Hasil tersebut kemudian diintegrasikan ke dalam \textit{software} Simulink untuk pemodelan \textit{wind turbine} secara keseluruhan. \textit{Software} ini memungkinkan pembuatan model dan submodel \textit{wind turbine} yang lebih kompleks. Model dan submodel yang dibuat meliputi koefisien daya, \textit{wind turbine}, dan generator listrik. Melalui Simulink, proses simulasi dilakukan untuk memperkirakan daya keluaran dan perhitungan kurva daya dari \textit{wind turbine}. Hasil kurva daya yang didapat digunakan untuk analisis pada tahap selanjutnya.
+
+\subsection{Analisis Performa Kelima \textit{Wind Turbine}}
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=6cm]{assets/chapter-3/alur_ta/Alur Penelitian-5.png}}
+\end{frame}
+\caption{Alur penelitian tahap perbandingan analisis performa kelima \textit{blade}.}
+\label{Fig: Tahap pra penelitian}
+\end{figure}
+
+Kurva daya yang didapat digunakan untuk analisis performa dan simulasi produksi listrik untuk lima turbin angin yang berbeda. Langkah pertama adalah melakukan simulasi produksi listrik untuk lima jenis turbin angin untuk mengetahui energi listrik yang dapat dihasilkan oleh setiap turbin pada berbagai kondisi angin berdasarkan kurva daya masing-masing turbin. Analisis performa masing-masing turbin angin dengan kemudian dibandingkan hasilnya dengan kurva daya yang digunakan untuk mengevaluasi performa turbin dalam mengubah energi angin menjadi listrik dan untuk mengidentifikasi turbin mana yang paling efektif. Setelah semua analisis dilakukan, hasil produksi listrik dari kelima \textit{wind turbine} ini dibandingkan. Dengan demikian, peneliti dapat mengidentifikasi desain yang paling optimal untuk menghasilkan energi listrik yang paling maksimal.
+
+\subsection{Penulisan Laporan Akhir dan Makalah}
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=8cm]{assets/chapter-3/alur_ta/Alur Penelitian-6.png}}
+\end{frame}
+\caption{Alur penulisan laporan akhir dan pembuatan makalah.}
+\label{Fig: Tahap penulisan}
+\end{figure}
+
+Pada tahap akhir penelitian ini dilakukan penyusunan laporan akhir dan penulsian makalah. Penulis menyusun naskah skripsi dan makalah yang menjelaskan seluruh proses dan hasil penelitian dari tahap pra penelitian. Penulisan dilakukan menggunakan \textit{software} seperti Latex dan Microsoft Office yang memungkinkan pembuatan dokumen dengan format sesuai standar. Setelah itu, dilakukan pembuatan dokumen presentasi untuk memaparkan hasil penelitian. Penelitian berakhir ditandai dengan penyusunan laporan akhir yang komprehensif yang mencakup seluruh aspek dari penelitian ini mulai dari pengumpulan data hingga analisis performa dan optimisasi desain \textit{wind turbine}.
+
+\section{Etika, Masalah, dan Keterbatasan Penelitian}
+
+Bagian ini membahas pertimbangan etis penelitian dan [potensi] masalah serta
+keterbatasannya. Jika menyangkut penelitian dengan makhluk hidup, maka dibutuhkan adanya \textit{ethical clearance}, di bagian ini hal itu akan dibahas. Demikian juga tentang keterbatasan ataupun masalah yang akan timbul.

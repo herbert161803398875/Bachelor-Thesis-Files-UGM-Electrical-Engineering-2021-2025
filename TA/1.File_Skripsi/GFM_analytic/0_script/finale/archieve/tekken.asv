@@ -1,0 +1,14 @@
+clear all; close all; clc;
+
+% PI Controller
+Kp = 0.1;
+Ki = 72;
+C = tf([Kp Ki], [1 0]);
+
+% Rentang frekuensi (logaritmik), dari 0.1 rad/s hingga, misal, 1000 rad/s
+w = logspace(log10(0.1), log10(1000), 1000);
+
+figure;
+margin(C, w); % Plot Bode dengan sumbu-x mulai 0.1 rad/s
+grid on;
+title('Bode Plot of PI Controller (K_p = 0.02, K_i = 72)');

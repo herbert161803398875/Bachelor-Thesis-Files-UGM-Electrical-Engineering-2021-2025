@@ -1,0 +1,2684 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.23 (MiKTeX 21.8) (preloaded format=pdflatex 2023.6.30)  12 JAN 2025 18:36
+entering extended mode
+**./main.tex
+(main.tex
+LaTeX2e <2021-06-01> patch level 1
+L3 programming layer <2021-08-27> (thesisdtetiugm.cls
+Document Class: thesisdtetiugm 2018/02/08
+(C:\miktex\tex/generic/babel\babel.sty
+Package: babel 2021/07/22 3.63 The Babel package
+ (C:\miktex\tex/generic/babel\babel.def
+File: babel.def 2021/07/22 3.63 Babel common definitions
+\babel@savecnt=\count182
+\U@D=\dimen138
+\l@unhyphenated=\language79
+
+(C:\miktex\tex/generic/babel\txtbabel.def)
+\bbl@readstream=\read2
+)
+\bbl@dirlevel=\count183
+
+*************************************
+* Local config file bblopts.cfg used
+*
+(C:\miktex\tex/latex/arabi\bblopts.cfg
+File: bblopts.cfg 2005/09/08 v0.1 add Arabic and Farsi to "declared" options of
+ babel
+)
+(C:\miktex\tex/latex/babel-indonesian\bahasa.ldf
+Language: bahasa 2017/02/15 v1.0m Bahasa Indonesia support from the babel syste
+m
+
+(C:\miktex\tex/latex/babel-indonesian\indonesian.ldf
+Language: indonesian 2017/02/15 v1.0m Bahasa Indonesia support from the babel s
+ystem
+))
+(C:\miktex\tex/latex/babel-english\english.ldf
+Language: english 2017/06/06 v3.3r English support from the babel system
+Package babel Info: Hyphen rules for 'canadian' set to \l@english
+(babel)             (\language0). Reported on input line 102.
+Package babel Info: Hyphen rules for 'australian' set to \l@ukenglish
+(babel)             (\language73). Reported on input line 105.
+Package babel Info: Hyphen rules for 'newzealand' set to \l@ukenglish
+(babel)             (\language73). Reported on input line 108.
+)
+
+Package babel Warning: Last declared language option is 'bahasa',
+(babel)                but the last processed one was 'english'.
+(babel)                The main language can't be set as both a global
+(babel)                and a package option. Use 'main=bahasa' as
+(babel)                option. Reported on input line 1054.
+
+) (C:\miktex\tex/latex/etoolbox\etoolbox.sty
+Package: etoolbox 2020/10/05 v2.5k e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count184
+)
+(C:\miktex\tex/latex/tools\indentfirst.sty
+Package: indentfirst 1995/11/23 v1.03 Indent first paragraph (DPC)
+)
+(C:\miktex\tex/latex/setspace\setspace.sty
+Package: setspace 2022/12/04 v6.7b set line spacing
+)
+(C:\miktex\tex/latex/psnfss\times.sty
+Package: times 2020/03/25 PSNFSS-v9.3 (SPQR) 
+) (C:\miktex\tex/latex/base\fontenc.sty
+Package: fontenc 2021/04/29 v2.0v Standard LaTeX package
+LaTeX Font Info:    Trying to load font information for T1+ptm on input line 11
+2.
+
+(C:\miktex\tex/latex/psnfss\t1ptm.fd
+File: t1ptm.fd 2001/06/04 font definitions for T1/ptm.
+))
+(C:\miktex\tex/latex/graphics\graphicx.sty
+Package: graphicx 2020/12/05 v1.2c Enhanced LaTeX Graphics (DPC,SPQR)
+
+(C:\miktex\tex/latex/graphics\keyval.sty
+Package: keyval 2014/10/28 v1.15 key=value parser (DPC)
+\KV@toks@=\toks16
+)
+(C:\miktex\tex/latex/graphics\graphics.sty
+Package: graphics 2021/03/04 v1.4d Standard LaTeX Graphics (DPC,SPQR)
+
+(C:\miktex\tex/latex/graphics\trig.sty
+Package: trig 2016/01/03 v1.10 sin cos tan (DPC)
+)
+(C:\miktex\tex/latex/graphics-cfg\graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 107.
+
+(C:\miktex\tex/latex/graphics-def\pdftex.def
+File: pdftex.def 2020/10/05 v1.2a Graphics/color driver for pdftex
+))
+\Gin@req@height=\dimen139
+\Gin@req@width=\dimen140
+)
+(C:\miktex\tex/latex/tools\calc.sty
+Package: calc 2017/05/25 v4.3 Infix arithmetic (KKT,FJ)
+\calc@Acount=\count185
+\calc@Bcount=\count186
+\calc@Adimen=\dimen141
+\calc@Bdimen=\dimen142
+\calc@Askip=\skip47
+\calc@Bskip=\skip48
+LaTeX Info: Redefining \setlength on input line 80.
+LaTeX Info: Redefining \addtolength on input line 81.
+\calc@Ccount=\count187
+\calc@Cskip=\skip49
+) (C:\miktex\tex/latex/pdfpages\pdfpages.sty
+Package: pdfpages 2024/10/28 v0.6c Insert pages of external PDF documents (AM)
+(C:\miktex\tex/latex/base\ifthen.sty
+Package: ifthen 2020/11/24 v1.1c Standard LaTeX ifthen package (DPC)
+) (C:\miktex\tex/latex/eso-pic\eso-pic.sty
+Package: eso-pic 2023/05/03 v3.0c eso-pic (RN)
+\ESO@tempdima=\dimen143
+\ESO@tempdimb=\dimen144
+
+(C:\miktex\tex/latex/xcolor\xcolor.sty
+Package: xcolor 2016/05/11 v2.12 LaTeX color extensions (UK)
+
+(C:\miktex\tex/latex/graphics-cfg\color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: pdftex.def on input line 225.
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1348.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1352.
+Package xcolor Info: Model `RGB' extended on input line 1364.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1366.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1367.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1370.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1371.
+))
+\AM@pagewidth=\dimen145
+\AM@pageheight=\dimen146
+\AM@fboxrule=\dimen147
+
+(C:\miktex\tex/latex/pdfpages\pppdftex.def
+File: pppdftex.def 2024/10/28 v0.6c Pdfpages driver for pdfTeX (AM)
+)
+\pdfpages@includegraphics@status=\count188
+\AM@pagebox=\box50
+\AM@global@opts=\toks17
+\AM@pagecnt=\count189
+\AM@toc@title=\toks18
+\AM@lof@heading=\toks19
+\c@AM@survey=\count190
+\AM@templatesizebox=\box51
+)
+(C:\miktex\tex/latex/base\report.cls
+Document Class: report 2021/02/12 v1.4n Standard LaTeX document class
+(C:\miktex\tex/latex/base\size12.clo
+File: size12.clo 2021/02/12 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count191
+\c@chapter=\count192
+\c@section=\count193
+\c@subsection=\count194
+\c@subsubsection=\count195
+\c@paragraph=\count196
+\c@subparagraph=\count197
+\c@figure=\count198
+\c@table=\count199
+\abovecaptionskip=\skip50
+\belowcaptionskip=\skip51
+\bibindent=\dimen148
+)
+(C:\miktex\tex/latex/geometry\geometry.sty
+Package: geometry 2020/01/02 v5.9 Page Geometry
+
+(C:\miktex\tex/generic/iftex\ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+ (C:\miktex\tex/generic/iftex\iftex.sty
+Package: iftex 2020/03/06 v1.0d TeX engine tests
+))
+\Gm@cnth=\count266
+\Gm@cntv=\count267
+\c@Gm@tempcnt=\count268
+\Gm@bindingoffset=\dimen149
+\Gm@wd@mp=\dimen150
+\Gm@odd@mp=\dimen151
+\Gm@even@mp=\dimen152
+\Gm@layoutwidth=\dimen153
+\Gm@layoutheight=\dimen154
+\Gm@layouthoffset=\dimen155
+\Gm@layoutvoffset=\dimen156
+\Gm@dimlist=\toks20
+ (C:\miktex\tex/latex/geometry\geometry.cfg))
+(C:\miktex\tex/latex/caption\subcaption.sty
+Package: subcaption 2023/07/28 v1.6b Sub-captions (AR)
+
+(C:\miktex\tex/latex/caption\caption.sty
+Package: caption 2023/08/05 v3.6o Customizing captions (AR)
+
+(C:\miktex\tex/latex/caption\caption3.sty
+Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
+\caption@tempdima=\dimen157
+\captionmargin=\dimen158
+\caption@leftmargin=\dimen159
+\caption@rightmargin=\dimen160
+\caption@width=\dimen161
+\caption@indent=\dimen162
+\caption@parindent=\dimen163
+\caption@hangindent=\dimen164
+Package caption Info: Standard document class detected.
+)
+\c@caption@flags=\count269
+\c@continuedfloat=\count270
+)
+Package caption Info: New subtype `subfigure' on input line 238.
+\c@subfigure=\count271
+Package caption Info: New subtype `subtable' on input line 238.
+\c@subtable=\count272
+)
+(C:\miktex\tex/latex/tocloft\tocloft.sty
+Package: tocloft 2017/08/31 v2.3i parameterised ToC, etc., typesetting
+Package tocloft Info: The document has chapter divisions on input line 51.
+\cftparskip=\skip52
+\cftbeforetoctitleskip=\skip53
+\cftaftertoctitleskip=\skip54
+\cftbeforepartskip=\skip55
+\cftpartnumwidth=\skip56
+\cftpartindent=\skip57
+\cftbeforechapskip=\skip58
+\cftchapindent=\skip59
+\cftchapnumwidth=\skip60
+\cftbeforesecskip=\skip61
+\cftsecindent=\skip62
+\cftsecnumwidth=\skip63
+\cftbeforesubsecskip=\skip64
+\cftsubsecindent=\skip65
+\cftsubsecnumwidth=\skip66
+\cftbeforesubsubsecskip=\skip67
+\cftsubsubsecindent=\skip68
+\cftsubsubsecnumwidth=\skip69
+\cftbeforeparaskip=\skip70
+\cftparaindent=\skip71
+\cftparanumwidth=\skip72
+\cftbeforesubparaskip=\skip73
+\cftsubparaindent=\skip74
+\cftsubparanumwidth=\skip75
+\cftbeforeloftitleskip=\skip76
+\cftafterloftitleskip=\skip77
+\cftbeforefigskip=\skip78
+\cftfigindent=\skip79
+\cftfignumwidth=\skip80
+\c@lofdepth=\count273
+\c@lotdepth=\count274
+\cftbeforelottitleskip=\skip81
+\cftafterlottitleskip=\skip82
+\cftbeforetabskip=\skip83
+\cfttabindent=\skip84
+\cfttabnumwidth=\skip85
+)
+(C:\miktex\tex/latex/fancyhdr\fancyhdr.sty
+Package: fancyhdr 2025/01/01 v5.0 Extensive control of page headers and footers
+
+\f@nch@headwidth=\skip86
+\f@nch@offset@elh=\skip87
+\f@nch@offset@erh=\skip88
+\f@nch@offset@olh=\skip89
+\f@nch@offset@orh=\skip90
+\f@nch@offset@elf=\skip91
+\f@nch@offset@erf=\skip92
+\f@nch@offset@olf=\skip93
+\f@nch@offset@orf=\skip94
+\f@nch@height=\skip95
+\f@nch@footalignment=\skip96
+\f@nch@widthL=\skip97
+\f@nch@widthC=\skip98
+\f@nch@widthR=\skip99
+\@temptokenb=\toks21
+)
+(C:\miktex\tex/latex/amsmath\amsmath.sty
+Package: amsmath 2021/04/20 v2.17j AMS math features
+\@mathmargin=\skip100
+
+For additional information on amsmath, use the `?' option.
+(C:\miktex\tex/latex/amsmath\amstext.sty
+Package: amstext 2000/06/29 v2.01 AMS text
+
+(C:\miktex\tex/latex/amsmath\amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks22
+\ex@=\dimen165
+))
+(C:\miktex\tex/latex/amsmath\amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen166
+)
+(C:\miktex\tex/latex/amsmath\amsopn.sty
+Package: amsopn 2016/03/08 v2.02 operator names
+)
+\inf@bad=\count275
+LaTeX Info: Redefining \frac on input line 234.
+\uproot@=\count276
+\leftroot@=\count277
+LaTeX Info: Redefining \overline on input line 399.
+\classnum@=\count278
+\DOTSCASE@=\count279
+LaTeX Info: Redefining \ldots on input line 496.
+LaTeX Info: Redefining \dots on input line 499.
+LaTeX Info: Redefining \cdots on input line 620.
+\Mathstrutbox@=\box52
+\strutbox@=\box53
+\big@size=\dimen167
+LaTeX Font Info:    Redeclaring font encoding OML on input line 743.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 744.
+\macc@depth=\count280
+\c@MaxMatrixCols=\count281
+\dotsspace@=\muskip16
+\c@parentequation=\count282
+\dspbrk@lvl=\count283
+\tag@help=\toks23
+\row@=\count284
+\column@=\count285
+\maxfields@=\count286
+\andhelp@=\toks24
+\eqnshift@=\dimen168
+\alignsep@=\dimen169
+\tagshift@=\dimen170
+\tagwidth@=\dimen171
+\totwidth@=\dimen172
+\lineht@=\dimen173
+\@envbody=\toks25
+\multlinegap=\skip101
+\multlinetaggap=\skip102
+\mathdisplay@stack=\toks26
+LaTeX Info: Redefining \[ on input line 2923.
+LaTeX Info: Redefining \] on input line 2924.
+) (C:\miktex\tex/latex/cite\cite.sty
+LaTeX Info: Redefining \cite on input line 302.
+LaTeX Info: Redefining \nocite on input line 332.
+Package: cite 2015/02/27  v 5.5
+)
+(C:\miktex\tex/latex/multirow\multirow.sty
+Package: multirow 2024/11/12 v2.9 Span multiple rows of a table
+\multirow@colwidth=\skip103
+\multirow@cntb=\count287
+\multirow@dima=\skip104
+\bigstrutjot=\dimen174
+)
+(C:\miktex\tex/latex/titlesec\titlesec.sty
+Package: titlesec 2023/10/27 v2.16 Sectioning titles
+\ttl@box=\box54
+\beforetitleunit=\skip105
+\aftertitleunit=\skip106
+\ttl@plus=\dimen175
+\ttl@minus=\dimen176
+\ttl@toksa=\toks27
+\titlewidth=\dimen177
+\titlewidthlast=\dimen178
+\titlewidthfirst=\dimen179
+)
+(C:\miktex\tex/latex/ragged2e\ragged2e.sty
+Package: ragged2e 2021/02/05 v3.0 ragged2e Package
+\CenteringLeftskip=\skip107
+\RaggedLeftLeftskip=\skip108
+\RaggedRightLeftskip=\skip109
+\CenteringRightskip=\skip110
+\RaggedLeftRightskip=\skip111
+\RaggedRightRightskip=\skip112
+\CenteringParfillskip=\skip113
+\RaggedLeftParfillskip=\skip114
+\RaggedRightParfillskip=\skip115
+\JustifyingParfillskip=\skip116
+\CenteringParindent=\skip117
+\RaggedLeftParindent=\skip118
+\RaggedRightParindent=\skip119
+\JustifyingParindent=\skip120
+)
+(C:\miktex\tex/latex/algorithms\algorithm.sty
+Package: algorithm 2009/08/24 v0.1 Document Style `algorithm' - floating enviro
+nment
+
+(C:\miktex\tex/latex/float\float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count288
+\float@exts=\toks28
+\float@box=\box55
+\@float@everytoks=\toks29
+\@floatcapt=\box56
+)
+\@float@every@algorithm=\toks30
+\c@algorithm=\count289
+)
+(C:\miktex\tex/latex/algorithmicx\algcompatible.sty
+Package: algcompatible 
+
+(C:\miktex\tex/latex/algorithmicx\algorithmicx.sty
+Package: algorithmicx 2005/04/27 v1.2 Algorithmicx
+
+Document Style algorithmicx 1.2 - a greatly improved `algorithmic' style
+\c@ALG@line=\count290
+\c@ALG@rem=\count291
+\c@ALG@nested=\count292
+\ALG@tlm=\skip121
+\ALG@thistlm=\skip122
+\c@ALG@Lnr=\count293
+\c@ALG@blocknr=\count294
+\c@ALG@storecount=\count295
+\c@ALG@tmpcounter=\count296
+\ALG@tmplength=\skip123
+)
+Document Style - algorithmic compatible environments for the `algorithmicx' sty
+le
+) (C:\miktex\tex/latex/algorithmicx\algpseudocode.sty
+Package: algpseudocode 
+
+Document Style - pseudocode environments for use with the `algorithmicx' style
+) (C:\miktex\tex/latex/listings\listings.sty
+\lst@mode=\count297
+\lst@gtempboxa=\box57
+\lst@token=\toks31
+\lst@length=\count298
+\lst@currlwidth=\dimen180
+\lst@column=\count299
+\lst@pos=\count300
+\lst@lostspace=\dimen181
+\lst@width=\dimen182
+\lst@newlines=\count301
+\lst@lineno=\count302
+\lst@maxwidth=\dimen183
+
+(C:\miktex\tex/latex/listings\lstmisc.sty
+File: lstmisc.sty 2020/03/24 1.8d (Carsten Heinz)
+\c@lstnumber=\count303
+\lst@skipnumbers=\count304
+\lst@framebox=\box58
+)
+(C:\miktex\tex/latex/listings\listings.cfg
+File: listings.cfg 2020/03/24 1.8d listings configuration
+))
+Package: listings 2020/03/24 1.8d (Carsten Heinz)
+ (C:\miktex\tex/latex/url\url.sty
+\Urlmuskip=\muskip17
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+(C:\miktex\tex/latex/forloop\forloop.sty
+Package: forloop 2023/05/03 v3.0 For Loops for LaTeX
+)
+(C:\miktex\tex/latex/tools\longtable.sty
+Package: longtable 2021-05-07 v4.16 Multi-page Table package (DPC)
+\LTleft=\skip124
+\LTright=\skip125
+\LTpre=\skip126
+\LTpost=\skip127
+\LTchunksize=\count305
+\LTcapwidth=\dimen184
+\LT@head=\box59
+\LT@firsthead=\box60
+\LT@foot=\box61
+\LT@lastfoot=\box62
+\LT@gbox=\box63
+\LT@cols=\count306
+\LT@rows=\count307
+\c@LT@tables=\count308
+\c@LT@chunks=\count309
+\LT@p@ftn=\toks32
+)
+(C:\miktex\tex/latex/enumitem\enumitem.sty
+Package: enumitem 2019/06/20 v3.9 Customized lists
+\labelindent=\skip128
+\enit@outerparindent=\dimen185
+\enit@toks=\toks33
+\enit@inbox=\box64
+\enit@count@id=\count310
+\enitdp@description=\count311
+)
+(C:\miktex\tex/latex/hyperref\hyperref.sty
+Package: hyperref 2021-06-07 v7.00m Hypertext links for LaTeX
+
+(C:\miktex\tex/generic/ltxcmds\ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+)
+(C:\miktex\tex/generic/pdftexcmds\pdftexcmds.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+)
+
+(C:\miktex\tex/generic/infwarerr\infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode found.
+)
+(C:\miktex\tex/latex/kvsetkeys\kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+)
+(C:\miktex\tex/generic/kvdefinekeys\kvdefinekeys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+)
+(C:\miktex\tex/generic/pdfescape\pdfescape.sty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+)
+(C:\miktex\tex/latex/hycolor\hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+)
+(C:\miktex\tex/latex/letltxmacro\letltxmacro.sty
+Package: letltxmacro 2019/12/03 v1.6 Let assignment for LaTeX macros (HO)
+)
+(C:\miktex\tex/latex/auxhook\auxhook.sty
+Package: auxhook 2019-12-17 v1.6 Hooks for auxiliary files (HO)
+)
+(C:\miktex\tex/latex/kvoptions\kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+)
+\@linkdim=\dimen186
+\Hy@linkcounter=\count312
+\Hy@pagecounter=\count313
+
+(C:\miktex\tex/latex/hyperref\pd1enc.def
+File: pd1enc.def 2021-06-07 v7.00m Hyperref: PDFDocEncoding definition (HO)
+Now handling font encoding PD1 ...
+... no UTF-8 mapping file for font encoding PD1
+)
+(C:\miktex\tex/latex/hyperref\hyperref-langpatches.def
+File: hyperref-langpatches.def 2021-06-07 v7.00m Hyperref: patches for babel la
+nguages
+)
+(C:\miktex\tex/generic/intcalc\intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+(C:\miktex\tex/generic/etexcmds\etexcmds.sty
+Package: etexcmds 2019/12/15 v1.7 Avoid name clashes with e-TeX commands (HO)
+)
+\Hy@SavedSpaceFactor=\count314
+
+(C:\miktex\tex/latex/hyperref\puenc.def
+File: puenc.def 2021-06-07 v7.00m Hyperref: PDF Unicode definition (HO)
+Now handling font encoding PU ...
+... no UTF-8 mapping file for font encoding PU
+)
+Package hyperref Info: Option `bookmarks' set `true' on input line 4073.
+Package hyperref Info: Option `bookmarksnumbered' set `true' on input line 4073
+.
+Package hyperref Info: Hyper figures OFF on input line 4192.
+Package hyperref Info: Link nesting OFF on input line 4197.
+Package hyperref Info: Hyper index ON on input line 4200.
+Package hyperref Info: Plain pages OFF on input line 4207.
+Package hyperref Info: Backreferencing OFF on input line 4212.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4445.
+\c@Hy@tempcnt=\count315
+LaTeX Info: Redefining \url on input line 4804.
+\XeTeXLinkMargin=\dimen187
+
+(C:\miktex\tex/generic/bitset\bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+
+(C:\miktex\tex/generic/bigintcalc\bigintcalc.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
+)
+))
+\Fld@menulength=\count316
+\Field@Width=\dimen188
+\Fld@charsize=\dimen189
+Package hyperref Info: Hyper figures OFF on input line 6076.
+Package hyperref Info: Link nesting OFF on input line 6081.
+Package hyperref Info: Hyper index ON on input line 6084.
+Package hyperref Info: backreferencing OFF on input line 6091.
+Package hyperref Info: Link coloring OFF on input line 6096.
+Package hyperref Info: Link coloring with OCG OFF on input line 6101.
+Package hyperref Info: PDF/A mode OFF on input line 6106.
+LaTeX Info: Redefining \ref on input line 6146.
+LaTeX Info: Redefining \pageref on input line 6150.
+
+(C:\miktex\tex/latex/base\atbegshi-ltx.sty
+Package: atbegshi-ltx 2021/01/10 v1.0c Emulation of the original atbegshi
+package with kernel methods
+)
+\Hy@abspage=\count317
+\c@Item=\count318
+\c@Hfootnote=\count319
+)
+Package hyperref Info: Driver (autodetected): hpdftex.
+
+(C:\miktex\tex/latex/hyperref\hpdftex.def
+File: hpdftex.def 2021-06-07 v7.00m Hyperref driver for pdfTeX
+
+(C:\miktex\tex/latex/base\atveryend-ltx.sty
+Package: atveryend-ltx 2020/08/19 v1.0a Emulation of the original atvery packag
+e
+with kernel methods
+)
+\Fld@listcount=\count320
+\c@bookmark@seq@number=\count321
+
+(C:\miktex\tex/latex/rerunfilecheck\rerunfilecheck.sty
+Package: rerunfilecheck 2022-07-10 v1.10 Rerun checks for auxiliary files (HO)
+
+(C:\miktex\tex/generic/uniquecounter\uniquecounter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
+85.
+)
+\Hy@SectionHShift=\skip129
+)
+(C:\miktex\tex/latex/pgf/frontendlayer\tikz.sty
+(C:\miktex\tex/latex/pgf/basiclayer\pgf.sty
+(C:\miktex\tex/latex/pgf/utilities\pgfrcs.sty
+(C:\miktex\tex/generic/pgf/utilities\pgfutil-common.tex
+\pgfutil@everybye=\toks34
+\pgfutil@tempdima=\dimen190
+\pgfutil@tempdimb=\dimen191
+
+(C:\miktex\tex/generic/pgf/utilities\pgfutil-common-lists.tex))
+(C:\miktex\tex/generic/pgf/utilities\pgfutil-latex.def
+\pgfutil@abb=\box65
+)
+(C:\miktex\tex/generic/pgf/utilities\pgfrcs.code.tex
+(C:\miktex\tex/generic/pgf\pgf.revision.tex)
+Package: pgfrcs 2021/05/15 v3.1.9a (3.1.9a)
+))
+Package: pgf 2021/05/15 v3.1.9a (3.1.9a)
+
+(C:\miktex\tex/latex/pgf/basiclayer\pgfcore.sty
+(C:\miktex\tex/latex/pgf/systemlayer\pgfsys.sty
+(C:\miktex\tex/generic/pgf/systemlayer\pgfsys.code.tex
+Package: pgfsys 2021/05/15 v3.1.9a (3.1.9a)
+
+(C:\miktex\tex/generic/pgf/utilities\pgfkeys.code.tex
+\pgfkeys@pathtoks=\toks35
+\pgfkeys@temptoks=\toks36
+
+(C:\miktex\tex/generic/pgf/utilities\pgfkeysfiltered.code.tex
+\pgfkeys@tmptoks=\toks37
+))
+\pgf@x=\dimen192
+\pgf@y=\dimen193
+\pgf@xa=\dimen194
+\pgf@ya=\dimen195
+\pgf@xb=\dimen196
+\pgf@yb=\dimen197
+\pgf@xc=\dimen198
+\pgf@yc=\dimen199
+\pgf@xd=\dimen256
+\pgf@yd=\dimen257
+\w@pgf@writea=\write3
+\r@pgf@reada=\read3
+\c@pgf@counta=\count322
+\c@pgf@countb=\count323
+\c@pgf@countc=\count324
+\c@pgf@countd=\count325
+\t@pgf@toka=\toks38
+\t@pgf@tokb=\toks39
+\t@pgf@tokc=\toks40
+\pgf@sys@id@count=\count326
+
+(C:\miktex\tex/generic/pgf/systemlayer\pgf.cfg
+File: pgf.cfg 2021/05/15 v3.1.9a (3.1.9a)
+)
+Driver file for pgf: pgfsys-pdftex.def
+
+(C:\miktex\tex/generic/pgf/systemlayer\pgfsys-pdftex.def
+File: pgfsys-pdftex.def 2021/05/15 v3.1.9a (3.1.9a)
+
+(C:\miktex\tex/generic/pgf/systemlayer\pgfsys-common-pdf.def
+File: pgfsys-common-pdf.def 2021/05/15 v3.1.9a (3.1.9a)
+)))
+(C:\miktex\tex/generic/pgf/systemlayer\pgfsyssoftpath.code.tex
+File: pgfsyssoftpath.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgfsyssoftpath@smallbuffer@items=\count327
+\pgfsyssoftpath@bigbuffer@items=\count328
+)
+(C:\miktex\tex/generic/pgf/systemlayer\pgfsysprotocol.code.tex
+File: pgfsysprotocol.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+))
+(C:\miktex\tex/generic/pgf/basiclayer\pgfcore.code.tex
+Package: pgfcore 2021/05/15 v3.1.9a (3.1.9a)
+
+(C:\miktex\tex/generic/pgf/math\pgfmath.code.tex
+(C:\miktex\tex/generic/pgf/math\pgfmathcalc.code.tex
+(C:\miktex\tex/generic/pgf/math\pgfmathutil.code.tex)
+(C:\miktex\tex/generic/pgf/math\pgfmathparser.code.tex
+\pgfmath@dimen=\dimen258
+\pgfmath@count=\count329
+\pgfmath@box=\box66
+\pgfmath@toks=\toks41
+\pgfmath@stack@operand=\toks42
+\pgfmath@stack@operation=\toks43
+)
+(C:\miktex\tex/generic/pgf/math\pgfmathfunctions.code.tex
+(C:\miktex\tex/generic/pgf/math\pgfmathfunctions.basic.code.tex)
+(C:\miktex\tex/generic/pgf/math\pgfmathfunctions.trigonometric.code.tex)
+(C:\miktex\tex/generic/pgf/math\pgfmathfunctions.random.code.tex)
+(C:\miktex\tex/generic/pgf/math\pgfmathfunctions.comparison.code.tex)
+(C:\miktex\tex/generic/pgf/math\pgfmathfunctions.base.code.tex)
+(C:\miktex\tex/generic/pgf/math\pgfmathfunctions.round.code.tex)
+(C:\miktex\tex/generic/pgf/math\pgfmathfunctions.misc.code.tex)
+(C:\miktex\tex/generic/pgf/math\pgfmathfunctions.integerarithmetics.code.tex)))
+(C:\miktex\tex/generic/pgf/math\pgfmathfloat.code.tex
+\c@pgfmathroundto@lastzeros=\count330
+))
+(C:\miktex\tex/generic/pgf/math\pgfint.code.tex)
+(C:\miktex\tex/generic/pgf/basiclayer\pgfcorepoints.code.tex
+File: pgfcorepoints.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgf@picminx=\dimen259
+\pgf@picmaxx=\dimen260
+\pgf@picminy=\dimen261
+\pgf@picmaxy=\dimen262
+\pgf@pathminx=\dimen263
+\pgf@pathmaxx=\dimen264
+\pgf@pathminy=\dimen265
+\pgf@pathmaxy=\dimen266
+\pgf@xx=\dimen267
+\pgf@xy=\dimen268
+\pgf@yx=\dimen269
+\pgf@yy=\dimen270
+\pgf@zx=\dimen271
+\pgf@zy=\dimen272
+)
+(C:\miktex\tex/generic/pgf/basiclayer\pgfcorepathconstruct.code.tex
+File: pgfcorepathconstruct.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgf@path@lastx=\dimen273
+\pgf@path@lasty=\dimen274
+)
+(C:\miktex\tex/generic/pgf/basiclayer\pgfcorepathusage.code.tex
+File: pgfcorepathusage.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgf@shorten@end@additional=\dimen275
+\pgf@shorten@start@additional=\dimen276
+)
+(C:\miktex\tex/generic/pgf/basiclayer\pgfcorescopes.code.tex
+File: pgfcorescopes.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgfpic=\box67
+\pgf@hbox=\box68
+\pgf@layerbox@main=\box69
+\pgf@picture@serial@count=\count331
+)
+(C:\miktex\tex/generic/pgf/basiclayer\pgfcoregraphicstate.code.tex
+File: pgfcoregraphicstate.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgflinewidth=\dimen277
+)
+(C:\miktex\tex/generic/pgf/basiclayer\pgfcoretransformations.code.tex
+File: pgfcoretransformations.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgf@pt@x=\dimen278
+\pgf@pt@y=\dimen279
+\pgf@pt@temp=\dimen280
+)
+(C:\miktex\tex/generic/pgf/basiclayer\pgfcorequick.code.tex
+File: pgfcorequick.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+)
+(C:\miktex\tex/generic/pgf/basiclayer\pgfcoreobjects.code.tex
+File: pgfcoreobjects.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+)
+(C:\miktex\tex/generic/pgf/basiclayer\pgfcorepathprocessing.code.tex
+File: pgfcorepathprocessing.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+)
+(C:\miktex\tex/generic/pgf/basiclayer\pgfcorearrows.code.tex
+File: pgfcorearrows.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgfarrowsep=\dimen281
+)
+(C:\miktex\tex/generic/pgf/basiclayer\pgfcoreshade.code.tex
+File: pgfcoreshade.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgf@max=\dimen282
+\pgf@sys@shading@range@num=\count332
+\pgf@shadingcount=\count333
+)
+(C:\miktex\tex/generic/pgf/basiclayer\pgfcoreimage.code.tex
+File: pgfcoreimage.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+
+(C:\miktex\tex/generic/pgf/basiclayer\pgfcoreexternal.code.tex
+File: pgfcoreexternal.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgfexternal@startupbox=\box70
+))
+(C:\miktex\tex/generic/pgf/basiclayer\pgfcorelayers.code.tex
+File: pgfcorelayers.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+)
+(C:\miktex\tex/generic/pgf/basiclayer\pgfcoretransparency.code.tex
+File: pgfcoretransparency.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+)
+(C:\miktex\tex/generic/pgf/basiclayer\pgfcorepatterns.code.tex
+File: pgfcorepatterns.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+)
+(C:\miktex\tex/generic/pgf/basiclayer\pgfcorerdf.code.tex
+File: pgfcorerdf.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+)))
+(C:\miktex\tex/generic/pgf/modules\pgfmoduleshapes.code.tex
+File: pgfmoduleshapes.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgfnodeparttextbox=\box71
+)
+(C:\miktex\tex/generic/pgf/modules\pgfmoduleplot.code.tex
+File: pgfmoduleplot.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+)
+(C:\miktex\tex/latex/pgf/compatibility\pgfcomp-version-0-65.sty
+Package: pgfcomp-version-0-65 2021/05/15 v3.1.9a (3.1.9a)
+\pgf@nodesepstart=\dimen283
+\pgf@nodesepend=\dimen284
+)
+(C:\miktex\tex/latex/pgf/compatibility\pgfcomp-version-1-18.sty
+Package: pgfcomp-version-1-18 2021/05/15 v3.1.9a (3.1.9a)
+))
+(C:\miktex\tex/latex/pgf/utilities\pgffor.sty
+(C:\miktex\tex/latex/pgf/utilities\pgfkeys.sty
+(C:\miktex\tex/generic/pgf/utilities\pgfkeys.code.tex))
+(C:\miktex\tex/latex/pgf/math\pgfmath.sty
+(C:\miktex\tex/generic/pgf/math\pgfmath.code.tex))
+(C:\miktex\tex/generic/pgf/utilities\pgffor.code.tex
+Package: pgffor 2021/05/15 v3.1.9a (3.1.9a)
+
+(C:\miktex\tex/generic/pgf/math\pgfmath.code.tex)
+\pgffor@iter=\dimen285
+\pgffor@skip=\dimen286
+\pgffor@stack=\toks44
+\pgffor@toks=\toks45
+))
+(C:\miktex\tex/generic/pgf/frontendlayer/tikz\tikz.code.tex
+Package: tikz 2021/05/15 v3.1.9a (3.1.9a)
+
+(C:\miktex\tex/generic/pgf/libraries\pgflibraryplothandlers.code.tex
+File: pgflibraryplothandlers.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgf@plot@mark@count=\count334
+\pgfplotmarksize=\dimen287
+)
+\tikz@lastx=\dimen288
+\tikz@lasty=\dimen289
+\tikz@lastxsaved=\dimen290
+\tikz@lastysaved=\dimen291
+\tikz@lastmovetox=\dimen292
+\tikz@lastmovetoy=\dimen293
+\tikzleveldistance=\dimen294
+\tikzsiblingdistance=\dimen295
+\tikz@figbox=\box72
+\tikz@figbox@bg=\box73
+\tikz@tempbox=\box74
+\tikz@tempbox@bg=\box75
+\tikztreelevel=\count335
+\tikznumberofchildren=\count336
+\tikznumberofcurrentchild=\count337
+\tikz@fig@count=\count338
+
+(C:\miktex\tex/generic/pgf/modules\pgfmodulematrix.code.tex
+File: pgfmodulematrix.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgfmatrixcurrentrow=\count339
+\pgfmatrixcurrentcolumn=\count340
+\pgf@matrix@numberofcolumns=\count341
+)
+\tikz@expandcount=\count342
+
+(C:\miktex\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarytopaths.code
+.tex
+File: tikzlibrarytopaths.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+))) (C:\miktex\tex/latex/pgfplots\pgfplots.sty
+(C:\miktex\tex/generic/pgfplots\pgfplots.revision.tex)
+Package: pgfplots 2021/05/15 v1.18.1 Data Visualization (1.18.1)
+
+(C:\miktex\tex/generic/pgfplots\pgfplots.code.tex
+(C:\miktex\tex/generic/pgfplots\pgfplotscore.code.tex
+\t@pgfplots@toka=\toks46
+\t@pgfplots@tokb=\toks47
+\t@pgfplots@tokc=\toks48
+\pgfplots@tmpa=\dimen296
+\c@pgfplots@coordindex=\count343
+\c@pgfplots@scanlineindex=\count344
+
+(C:\miktex\tex/generic/pgfplots/sys\pgfplotssysgeneric.code.tex))
+(C:\miktex\tex/generic/pgfplots/libs\pgfplotslibrary.code.tex)
+(C:\miktex\tex/generic/pgfplots/oldpgfcompatib\pgfplotsoldpgfsupp_loader.code.t
+ex (C:\miktex\tex/generic/pgf/libraries\pgflibraryfpu.code.tex))
+(C:\miktex\tex/generic/pgfplots/util\pgfplotsutil.code.tex
+(C:\miktex\tex/generic/pgfplots/liststructure\pgfplotsliststructure.code.tex)
+(C:\miktex\tex/generic/pgfplots/liststructure\pgfplotsliststructureext.code.tex
+) (C:\miktex\tex/generic/pgfplots/liststructure\pgfplotsarray.code.tex
+\c@pgfplotsarray@tmp=\count345
+)
+(C:\miktex\tex/generic/pgfplots/liststructure\pgfplotsmatrix.code.tex)
+(C:\miktex\tex/generic/pgfplots/numtable\pgfplotstableshared.code.tex
+\c@pgfplotstable@counta=\count346
+\t@pgfplotstable@a=\toks49
+)
+(C:\miktex\tex/generic/pgfplots/liststructure\pgfplotsdeque.code.tex)
+(C:\miktex\tex/generic/pgfplots/util\pgfplotsbinary.code.tex
+(C:\miktex\tex/generic/pgfplots/util\pgfplotsbinary.data.code.tex))
+(C:\miktex\tex/generic/pgfplots/util\pgfplotsutil.verb.code.tex)
+(C:\miktex\tex/generic/pgfplots/libs\pgflibrarypgfplots.surfshading.code.tex
+\c@pgfplotslibrarysurf@no=\count347
+
+(C:\miktex\tex/generic/pgfplots/sys\pgflibrarypgfplots.surfshading.pgfsys-pdfte
+x.def))) (C:\miktex\tex/generic/pgfplots/util\pgfplotscolormap.code.tex
+(C:\miktex\tex/generic/pgfplots/util\pgfplotscolor.code.tex))
+(C:\miktex\tex/generic/pgfplots\pgfplotsstackedplots.code.tex)
+(C:\miktex\tex/generic/pgfplots\pgfplotsplothandlers.code.tex
+(C:\miktex\tex/generic/pgfplots\pgfplotsmeshplothandler.code.tex
+(C:\miktex\tex/generic/pgfplots\pgfplotsmeshplotimage.code.tex)))
+(C:\miktex\tex/generic/pgfplots\pgfplots.scaling.code.tex)
+(C:\miktex\tex/generic/pgfplots\pgfplotscoordprocessing.code.tex)
+(C:\miktex\tex/generic/pgfplots\pgfplots.errorbars.code.tex)
+(C:\miktex\tex/generic/pgfplots\pgfplots.markers.code.tex)
+(C:\miktex\tex/generic/pgfplots\pgfplotsticks.code.tex)
+(C:\miktex\tex/generic/pgfplots\pgfplots.paths.code.tex)
+(C:\miktex\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarydecorations.
+code.tex (C:\miktex\tex/generic/pgf/modules\pgfmoduledecorations.code.tex
+\pgfdecoratedcompleteddistance=\dimen297
+\pgfdecoratedremainingdistance=\dimen298
+\pgfdecoratedinputsegmentcompleteddistance=\dimen299
+\pgfdecoratedinputsegmentremainingdistance=\dimen300
+\pgf@decorate@distancetomove=\dimen301
+\pgf@decorate@repeatstate=\count348
+\pgfdecorationsegmentamplitude=\dimen302
+\pgfdecorationsegmentlength=\dimen303
+)
+\tikz@lib@dec@box=\box76
+)
+(C:\miktex\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarydecorations.
+pathmorphing.code.tex
+(C:\miktex\tex/generic/pgf/libraries/decorations\pgflibrarydecorations.pathmorp
+hing.code.tex))
+(C:\miktex\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarydecorations.
+pathreplacing.code.tex
+(C:\miktex\tex/generic/pgf/libraries/decorations\pgflibrarydecorations.pathrepl
+acing.code.tex))
+(C:\miktex\tex/generic/pgfplots/libs\tikzlibrarypgfplots.contourlua.code.tex)
+\pgfplots@numplots=\count349
+\pgfplots@xmin@reg=\dimen304
+\pgfplots@xmax@reg=\dimen305
+\pgfplots@ymin@reg=\dimen306
+\pgfplots@ymax@reg=\dimen307
+\pgfplots@zmin@reg=\dimen308
+\pgfplots@zmax@reg=\dimen309
+)
+(C:\miktex\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibraryplotmarks.co
+de.tex
+File: tikzlibraryplotmarks.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+ (C:\miktex\tex/generic/pgf/libraries\pgflibraryplotmarks.code.tex
+File: pgflibraryplotmarks.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+)))
+(pgf-pie.sty
+Package: pgf-pie 2011/10/02 v0.2 Some LaTeX macros for pie chart by using PGF/T
+ikz package.
+ (C:\miktex\tex/latex/carlisle\scalefnt.sty)
+\pgfpie@angleEnd=\skip130
+\c@pgfpie@explodeLength=\count350
+\c@pgfpie@colorLength=\count351
+\c@pgfpie@sliceLength=\count352
+)
+(C:\miktex\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarycalc.code.te
+x
+File: tikzlibrarycalc.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+)
+(C:\miktex\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarypositioning.
+code.tex
+File: tikzlibrarypositioning.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+)
+(C:\miktex\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibraryarrows.code.
+tex
+File: tikzlibraryarrows.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+ (C:\miktex\tex/generic/pgf/libraries\pgflibraryarrows.code.tex
+File: pgflibraryarrows.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\arrowsize=\dimen310
+))
+(C:\miktex\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibraryshapes.code.
+tex
+File: tikzlibraryshapes.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+
+(C:\miktex\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibraryshapes.geome
+tric.code.tex
+File: tikzlibraryshapes.geometric.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+
+(C:\miktex\tex/generic/pgf/libraries/shapes\pgflibraryshapes.geometric.code.tex
+File: pgflibraryshapes.geometric.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+))
+(C:\miktex\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibraryshapes.misc.
+code.tex
+File: tikzlibraryshapes.misc.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+
+(C:\miktex\tex/generic/pgf/libraries/shapes\pgflibraryshapes.misc.code.tex
+File: pgflibraryshapes.misc.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+))
+(C:\miktex\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibraryshapes.symbo
+ls.code.tex
+File: tikzlibraryshapes.symbols.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+
+(C:\miktex\tex/generic/pgf/libraries/shapes\pgflibraryshapes.symbols.code.tex
+File: pgflibraryshapes.symbols.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+))
+(C:\miktex\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibraryshapes.arrow
+s.code.tex
+File: tikzlibraryshapes.arrows.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+
+(C:\miktex\tex/generic/pgf/libraries/shapes\pgflibraryshapes.arrows.code.tex
+File: pgflibraryshapes.arrows.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+))
+(C:\miktex\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibraryshapes.callo
+uts.code.tex
+(C:\miktex\tex/generic/pgf/libraries/shapes\pgflibraryshapes.callouts.code.tex)
+)
+(C:\miktex\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibraryshapes.multi
+part.code.tex
+File: tikzlibraryshapes.multipart.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+
+(C:\miktex\tex/generic/pgf/libraries/shapes\pgflibraryshapes.multipart.code.tex
+File: pgflibraryshapes.multipart.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgfnodepartlowerbox=\box77
+\pgfnodeparttwobox=\box78
+\pgfnodepartthreebox=\box79
+\pgfnodepartfourbox=\box80
+\pgfnodeparttwentybox=\box81
+\pgfnodepartnineteenbox=\box82
+\pgfnodeparteighteenbox=\box83
+\pgfnodepartseventeenbox=\box84
+\pgfnodepartsixteenbox=\box85
+\pgfnodepartfifteenbox=\box86
+\pgfnodepartfourteenbox=\box87
+\pgfnodepartthirteenbox=\box88
+\pgfnodeparttwelvebox=\box89
+\pgfnodepartelevenbox=\box90
+\pgfnodeparttenbox=\box91
+\pgfnodepartninebox=\box92
+\pgfnodeparteightbox=\box93
+\pgfnodepartsevenbox=\box94
+\pgfnodepartsixbox=\box95
+\pgfnodepartfivebox=\box96
+)))
+\c@exm=\count353
+\c@spv=\count354
+
+
+! LaTeX Error: Command \printendorsementpdf already defined.
+               Or name \end... illegal, see p.192 of the manual.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.447 
+      
+Your command was ignored.
+Type  I <command> <return>  to replace it with another command,
+or  <return>  to continue without it.
+
+) (C:\miktex\tex/latex/graphics\lscape.sty
+Package: lscape 2020/05/28 v3.02 Landscape Pages (DPC)
+)
+(C:\miktex\tex/latex/pdflscape\pdflscape.sty
+Package: pdflscape 2022-10-27 v0.13 Display of landscape pages in PDF
+
+(C:\miktex\tex/latex/pdflscape\pdflscape-nometadata.sty
+Package: pdflscape-nometadata 2022-10-28 v0.13 Display of landscape pages in PD
+F (HO)
+Package pdflscape Info: Auto-detected driver: pdftex on input line 81.
+))
+(C:\miktex\tex/latex/tools\array.sty
+Package: array 2021/04/20 v2.5e Tabular extension package (FMi)
+\col@sep=\dimen311
+\ar@mcellbox=\box97
+\extrarowheight=\dimen312
+\NC@list=\toks50
+\extratabsurround=\skip131
+\backup@length=\skip132
+\ar@cellbox=\box98
+)
+
+! LaTeX Error: Option clash for package xcolor.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.62 
+     
+The package xcolor has already been loaded with options:
+  []
+There has now been an attempt to load it with options
+  [table]
+Adding the global options:
+  ,table
+to your \documentclass declaration may fix this.
+Try typing  <return>  to proceed.
+
+(C:\miktex\tex/latex/l3backend\l3backend-pdftex.def
+File: l3backend-pdftex.def 2021-08-04 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count355
+\l__pdf_internal_box=\box99
+) (main.aux
+(contents/chapter-1/chapter-1.aux) (contents/chapter-2/chapter-2.aux)
+(contents/chapter-3/chapter-3.aux
+
+LaTeX Warning: Label `eq: phi section' multiply defined.
+
+
+LaTeX Warning: Label `Fig: Tahap pra penelitian' multiply defined.
+
+
+LaTeX Warning: Label `Fig: Tahap pra penelitian' multiply defined.
+
+
+LaTeX Warning: Label `Fig: Tahap pra penelitian' multiply defined.
+
+
+LaTeX Warning: Label `Fig: Tahap pra penelitian' multiply defined.
+
+) (contents/chapter-4/chapter-4.aux
+
+LaTeX Warning: Label `Tab: spesifikasi plth wt pantai baru' multiply defined.
+
+
+LaTeX Warning: Label `tab: Profil Beban' multiply defined.
+
+
+LaTeX Warning: Label `tab: Profil Beban' multiply defined.
+
+) (contents/chapter-5/chapter-5.aux)
+
+LaTeX Warning: Label `Fig: single sd7062' multiply defined.
+
+
+LaTeX Warning: Label `Fig: wf sd7062' multiply defined.
+
+
+LaTeX Warning: Label `Fig: wf sd7062' multiply defined.
+
+
+LaTeX Warning: Label `Fig: wf sd7062' multiply defined.
+
+)
+\openout1 = `main.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 63.
+LaTeX Font Info:    ... okay on input line 63.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 63.
+LaTeX Font Info:    ... okay on input line 63.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 63.
+LaTeX Font Info:    ... okay on input line 63.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 63.
+LaTeX Font Info:    ... okay on input line 63.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 63.
+LaTeX Font Info:    ... okay on input line 63.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 63.
+LaTeX Font Info:    ... okay on input line 63.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 63.
+LaTeX Font Info:    ... okay on input line 63.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 63.
+LaTeX Font Info:    ... okay on input line 63.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 63.
+LaTeX Font Info:    ... okay on input line 63.
+ (C:\miktex\tex/context/base/mkii\supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count356
+\scratchdimen=\dimen313
+\scratchbox=\box100
+\nofMPsegments=\count357
+\nofMParguments=\count358
+\everyMPshowfont=\toks51
+\MPscratchCnt=\count359
+\MPscratchDim=\dimen314
+\MPnumerator=\count360
+\makeMPintoPDFobject=\count361
+\everyMPtoPDFconversion=\toks52
+) (C:\miktex\tex/latex/epstopdf-pkg\epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
+
+(C:\miktex\tex/latex/00miktex\epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
+))
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+*geometry* verbose mode - [ preamble ] result:
+* driver: pdftex
+* paper: custom
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(100.72256pt, 424.5155pt, 72.2698pt)
+* v-part:(T,H,B)=(72.2698pt, 700.50714pt, 72.2698pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04675pt
+* \textwidth=424.5155pt
+* \textheight=700.50714pt
+* \oddsidemargin=28.45258pt
+* \evensidemargin=28.45258pt
+* \topmargin=-37.00018pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=5.4pt
+* \footskip=42.67912pt
+* \marginparwidth=44.0pt
+* \marginparsep=10.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.8pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: float package is loaded.
+Package caption Info: hyperref package is loaded.
+Package caption Info: listings package is loaded.
+Package caption Info: longtable package is loaded.
+(C:\miktex\tex/latex/caption\ltcaption.sty
+Package: ltcaption 2021/01/08 v1.4c longtable captions (AR)
+)
+Package caption Info: End \AtBeginDocument code.
+\c@lstlisting=\count362
+Package hyperref Info: Link coloring OFF on input line 63.
+
+(C:\miktex\tex/latex/hyperref\nameref.sty
+Package: nameref 2021-04-02 v2.47 Cross-referencing by name of section
+
+(C:\miktex\tex/latex/refcount\refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+)
+(C:\miktex\tex/generic/gettitlestring\gettitlestring.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+)
+\c@section@level=\count363
+)
+LaTeX Info: Redefining \ref on input line 63.
+LaTeX Info: Redefining \pageref on input line 63.
+LaTeX Info: Redefining \nameref on input line 63.
+ (main.out) (main.out)
+\@outlinefile=\write4
+\openout4 = `main.out'.
+
+
+Package pgfplots notification 'compat/show suggested version=true': you might b
+enefit from \pgfplotsset{compat=1.18} (current compat level: 1.16).
+
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: custom
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(100.72256pt, 424.5155pt, 72.2698pt)
+* v-part:(T,H,B)=(72.2698pt, 700.50714pt, 72.2698pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04675pt
+* \textwidth=424.5155pt
+* \textheight=700.50714pt
+* \oddsidemargin=28.45258pt
+* \evensidemargin=28.45258pt
+* \topmargin=-37.00018pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=5.4pt
+* \footskip=42.67912pt
+* \marginparwidth=44.0pt
+* \marginparsep=10.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.8pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+<assets/logougm.png, id=390, 110.5731pt x 112.2594pt>
+File: assets/logougm.png Graphic file (type png)
+<use assets/logougm.png>
+Package pdftex.def Info: assets/logougm.png  used on input line 70.
+(pdftex.def)             Requested size: 212.25775pt x 215.51329pt.
+LaTeX Font Info:    Calculating math sizes for size <14> on input line 70.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <14> on input line 70.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <9.79996> on input line 70.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <7> on input line 70.
+
+Overfull \hbox (14.40865pt too wide) in paragraph at lines 70--70
+ [][] 
+ []
+
+[1
+
+
+{C:/Users/HP/AppData/Local/MiKTeX/pdftex/config/pdftex.map} <./assets/logougm.p
+ng>]
+
+Package pdfpages Warning: Option `page' is unknow to \includepdf.
+(pdfpages)                Did you mean `pages'? (Note the `s'!)
+(pdfpages)                OK, I'll proceed as if it were `pages'.
+
+<contents/pengesahan.pdf, id=399, 597.51233pt x 845.0471pt>
+File: contents/pengesahan.pdf Graphic file (type pdf)
+<use contents/pengesahan.pdf>
+Package pdftex.def Info: contents/pengesahan.pdf  used on input line 81.
+(pdftex.def)             Requested size: 597.51086pt x 845.04504pt.
+File: contents/pengesahan.pdf Graphic file (type pdf)
+<use contents/pengesahan.pdf>
+Package pdftex.def Info: contents/pengesahan.pdf  used on input line 81.
+(pdftex.def)             Requested size: 597.51086pt x 845.04504pt.
+<contents/pengesahan.pdf, id=402, page=1, 597.51233pt x 845.0471pt>
+File: contents/pengesahan.pdf Graphic file (type pdf)
+<use contents/pengesahan.pdf, page 1>
+Package pdftex.def Info: contents/pengesahan.pdf , page1 used on input line 81.
+
+(pdftex.def)             Requested size: 597.51086pt x 845.04504pt.
+File: contents/pengesahan.pdf Graphic file (type pdf)
+<use contents/pengesahan.pdf, page 1>
+Package pdftex.def Info: contents/pengesahan.pdf , page1 used on input line 81.
+
+(pdftex.def)             Requested size: 597.53821pt x 845.08372pt.
+File: contents/pengesahan.pdf Graphic file (type pdf)
+<use contents/pengesahan.pdf, page 1>
+Package pdftex.def Info: contents/pengesahan.pdf , page1 used on input line 81.
+
+(pdftex.def)             Requested size: 597.53821pt x 845.08372pt.
+File: contents/pengesahan.pdf Graphic file (type pdf)
+<use contents/pengesahan.pdf, page 1>
+Package pdftex.def Info: contents/pengesahan.pdf , page1 used on input line 81.
+
+(pdftex.def)             Requested size: 597.53821pt x 845.08372pt.
+pdfTeX warning (ext4): destination with the same identifier (name{page.i}) has 
+been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.81 \printendorsementpdf{contents/pengesahan.pdf}
+                                                  
+File: contents/pengesahan.pdf Graphic file (type pdf)
+<use contents/pengesahan.pdf, page 1>
+Package pdftex.def Info: contents/pengesahan.pdf , page1 used on input line 81.
+
+(pdftex.def)             Requested size: 597.53821pt x 845.08372pt.
+ [1
+
+
+ <./contents/pengesahan.pdf>]
+
+Package pdfpages Warning: Option `page' is unknow to \includepdf.
+(pdfpages)                Did you mean `pages'? (Note the `s'!)
+(pdfpages)                OK, I'll proceed as if it were `pages'.
+
+<contents/penguji.pdf, id=418, 597.51233pt x 845.0471pt>
+File: contents/penguji.pdf Graphic file (type pdf)
+<use contents/penguji.pdf>
+Package pdftex.def Info: contents/penguji.pdf  used on input line 84.
+(pdftex.def)             Requested size: 597.51086pt x 845.04504pt.
+File: contents/penguji.pdf Graphic file (type pdf)
+<use contents/penguji.pdf>
+Package pdftex.def Info: contents/penguji.pdf  used on input line 84.
+(pdftex.def)             Requested size: 597.51086pt x 845.04504pt.
+<contents/penguji.pdf, id=421, page=1, 597.51233pt x 845.0471pt>
+File: contents/penguji.pdf Graphic file (type pdf)
+<use contents/penguji.pdf, page 1>
+Package pdftex.def Info: contents/penguji.pdf , page1 used on input line 84.
+(pdftex.def)             Requested size: 597.51086pt x 845.04504pt.
+File: contents/penguji.pdf Graphic file (type pdf)
+<use contents/penguji.pdf, page 1>
+Package pdftex.def Info: contents/penguji.pdf , page1 used on input line 84.
+(pdftex.def)             Requested size: 597.53821pt x 845.08372pt.
+File: contents/penguji.pdf Graphic file (type pdf)
+<use contents/penguji.pdf, page 1>
+Package pdftex.def Info: contents/penguji.pdf , page1 used on input line 84.
+(pdftex.def)             Requested size: 597.53821pt x 845.08372pt.
+File: contents/penguji.pdf Graphic file (type pdf)
+<use contents/penguji.pdf, page 1>
+Package pdftex.def Info: contents/penguji.pdf , page1 used on input line 84.
+(pdftex.def)             Requested size: 597.53821pt x 845.08372pt.
+File: contents/penguji.pdf Graphic file (type pdf)
+<use contents/penguji.pdf, page 1>
+Package pdftex.def Info: contents/penguji.pdf , page1 used on input line 84.
+(pdftex.def)             Requested size: 597.53821pt x 845.08372pt.
+[2
+
+
+ <./contents/penguji.pdf>]
+
+Package pdfpages Warning: Option `page' is unknow to \includepdf.
+(pdfpages)                Did you mean `pages'? (Note the `s'!)
+(pdfpages)                OK, I'll proceed as if it were `pages'.
+
+
+
+pdfTeX warning: pdflatex (file ./contents/spbp.pdf): PDF inclusion: found PDF v
+ersion <1.7>, but at most version <1.5> allowed
+<contents/spbp.pdf, id=447, 598.235pt x 845.1575pt>
+File: contents/spbp.pdf Graphic file (type pdf)
+<use contents/spbp.pdf>
+Package pdftex.def Info: contents/spbp.pdf  used on input line 97.
+(pdftex.def)             Requested size: 598.23354pt x 845.15544pt.
+
+
+pdfTeX warning: pdflatex (file ./contents/spbp.pdf): PDF inclusion: found PDF v
+ersion <1.7>, but at most version <1.5> allowed
+File: contents/spbp.pdf Graphic file (type pdf)
+<use contents/spbp.pdf>
+Package pdftex.def Info: contents/spbp.pdf  used on input line 97.
+(pdftex.def)             Requested size: 598.23354pt x 845.15544pt.
+
+
+pdfTeX warning: pdflatex (file ./contents/spbp.pdf): PDF inclusion: found PDF v
+ersion <1.7>, but at most version <1.5> allowed
+
+
+pdfTeX warning: pdflatex (file ./contents/spbp.pdf): PDF inclusion: found PDF v
+ersion <1.7>, but at most version <1.5> allowed
+<contents/spbp.pdf, id=450, page=1, 598.235pt x 845.1575pt>
+File: contents/spbp.pdf Graphic file (type pdf)
+<use contents/spbp.pdf, page 1>
+Package pdftex.def Info: contents/spbp.pdf , page1 used on input line 97.
+(pdftex.def)             Requested size: 598.23354pt x 845.15544pt.
+File: contents/spbp.pdf Graphic file (type pdf)
+<use contents/spbp.pdf, page 1>
+Package pdftex.def Info: contents/spbp.pdf , page1 used on input line 97.
+(pdftex.def)             Requested size: 597.7406pt x 844.45905pt.
+File: contents/spbp.pdf Graphic file (type pdf)
+<use contents/spbp.pdf, page 1>
+Package pdftex.def Info: contents/spbp.pdf , page1 used on input line 97.
+(pdftex.def)             Requested size: 597.7406pt x 844.45905pt.
+File: contents/spbp.pdf Graphic file (type pdf)
+<use contents/spbp.pdf, page 1>
+Package pdftex.def Info: contents/spbp.pdf , page1 used on input line 97.
+(pdftex.def)             Requested size: 597.7406pt x 844.45905pt.
+File: contents/spbp.pdf Graphic file (type pdf)
+<use contents/spbp.pdf, page 1>
+Package pdftex.def Info: contents/spbp.pdf , page1 used on input line 97.
+(pdftex.def)             Requested size: 597.7406pt x 844.45905pt.
+[3
+
+
+
+ <./contents/spbp.pdf>]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: custom
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(100.72256pt, 424.5155pt, 72.2698pt)
+* v-part:(T,H,B)=(72.2698pt, 700.50714pt, 72.2698pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04675pt
+* \textwidth=424.5155pt
+* \textheight=700.50714pt
+* \oddsidemargin=28.45258pt
+* \evensidemargin=28.45258pt
+* \topmargin=-37.00018pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=5.4pt
+* \footskip=42.67912pt
+* \marginparwidth=44.0pt
+* \marginparsep=10.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.8pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ (contents/dedication/dedication.tex) [4
+
+
+
+
+]
+(contents/preface/preface.tex [5
+
+
+
+]
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <12> on input line 33.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <8> on input line 33.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <6> on input line 33.
+) [6] (main.toc [7
+
+]
+Overfull \hbox (3.46161pt too wide) in paragraph at lines 65--65
+ [][] [][]\T1/ptm/m/n/12 Perhitungan Ko-e-fi-si-en Da-ya De-ngan Si-mu-la-si Be
+r-ba-sis \T1/ptm/m/it/12 Bla-de Ele- 
+ []
+
+[8])
+\tf@toc=\write5
+\openout5 = `main.toc'.
+
+ [9] (main.lot)
+\tf@lot=\write6
+\openout6 = `main.lot'.
+
+ [10
+
+] (main.lof [11
+
+]
+Overfull \hbox (3.40112pt too wide) in paragraph at lines 49--49
+ [][] [][]\T1/ptm/m/n/12 Alur pe-ne-li-ti-an ta-hap per-ban-ding-an ana-li-sis 
+per-for-ma ke-li-ma \T1/ptm/m/it/12 bla- 
+ []
+
+[12])
+\tf@lof=\write7
+\openout7 = `main.lof'.
+
+ [13] (contents/nomenclature/nomenclature.tex) [14
+
+
+]
+(contents/abstract/intisari.tex) [15
+
+
+] (contents/abstract/abstract.tex) [16
+
+
+]
+\openout2 = `contents/chapter-1/chapter-1.aux'.
+
+
+(contents/chapter-1/chapter-1.tex
+BAB I.
+
+LaTeX Warning: Citation `konsumsi_listrik' on page 1 undefined on input line 5.
+
+
+
+LaTeX Warning: Citation `bps_kk_2022' on page 1 undefined on input line 5.
+
+<assets/chapter-1/Konsumsi Listrik Nasional.png, id=856, 361.788pt x 217.467pt>
+
+File: assets/chapter-1/Konsumsi Listrik Nasional.png Graphic file (type png)
+<use assets/chapter-1/Konsumsi Listrik Nasional.png>
+Package pdftex.def Info: assets/chapter-1/Konsumsi Listrik Nasional.png  used o
+n input line 9.
+(pdftex.def)             Requested size: 341.43306pt x 205.23196pt.
+[1
+
+
+
+
+ <./assets/chapter-1/Konsumsi Listrik Nasional.png>]
+
+LaTeX Warning: Citation `globalwindatlasGlobalWind' on page 2 undefined on inpu
+t line 21.
+
+
+LaTeX Warning: Citation `brin_penelitian' on page 2 undefined on input line 21.
+
+
+
+LaTeX Warning: Citation `brin_penelitian' on page 2 undefined on input line 21.
+
+
+[2]
+<assets/chapter-1/WSMap.jpg, id=869, 963.6pt x 397.98688pt>
+File: assets/chapter-1/WSMap.jpg Graphic file (type jpg)
+<use assets/chapter-1/WSMap.jpg>
+Package pdftex.def Info: assets/chapter-1/WSMap.jpg  used on input line 25.
+(pdftex.def)             Requested size: 341.43306pt x 141.01608pt.
+
+Overfull \hbox (1.0234pt too wide) in paragraph at lines 31--32
+[]\T1/ptm/m/n/12 Data da-ri The Glo-bal Wind At-las me-nun-jukk-an bah-wa per-s
+e-bar-an ke-ce-pat-an angin
+ []
+
+<assets/chapter-1/WPMap.jpg, id=872, 963.6pt x 394.97563pt>
+File: assets/chapter-1/WPMap.jpg Graphic file (type jpg)
+<use assets/chapter-1/WPMap.jpg>
+Package pdftex.def Info: assets/chapter-1/WPMap.jpg  used on input line 35.
+(pdftex.def)             Requested size: 341.43306pt x 139.94913pt.
+[3 <./assets/chapter-1/WSMap.jpg> <./assets/chapter-1/WPMap.jpg>] [4] [5])
+[6]
+\openout2 = `contents/chapter-2/chapter-2.aux'.
+
+ (contents/chapter-2/chapter-2.tex
+BAB II.
+
+LaTeX Warning: Citation `tentang_BEM' on page 7 undefined on input line 9.
+
+
+LaTeX Warning: Citation `blade_7062' on page 7 undefined on input line 9.
+
+
+LaTeX Warning: Citation `blade_s1210' on page 7 undefined on input line 9.
+
+
+LaTeX Warning: Citation `naca_0012' on page 7 undefined on input line 9.
+
+[7
+
+
+
+
+
+]
+
+LaTeX Warning: Citation `tentang_BEM' on page 8 undefined on input line 11.
+
+
+LaTeX Warning: Citation `tentang_BEM' on page 8 undefined on input line 11.
+
+
+LaTeX Warning: Citation `naca_0012' on page 8 undefined on input line 13.
+
+
+LaTeX Warning: Citation `blade_7062' on page 8 undefined on input line 13.
+
+
+LaTeX Warning: Citation `blade_s1210' on page 8 undefined on input line 16.
+
+[8]
+
+LaTeX Warning: Citation `pengaruh_cp' on page 9 undefined on input line 18.
+
+
+LaTeX Warning: Citation `referensi_cp_best' on page 9 undefined on input line 1
+8.
+
+
+LaTeX Warning: Citation `referensi_cp_best' on page 9 undefined on input line 1
+8.
+
+<assets/chapter-2/model_cp.png, id=916, 634.16925pt x 382.42876pt>
+File: assets/chapter-2/model_cp.png Graphic file (type png)
+<use assets/chapter-2/model_cp.png>
+Package pdftex.def Info: assets/chapter-2/model_cp.png  used on input line 22.
+(pdftex.def)             Requested size: 284.52756pt x 171.58366pt.
+
+LaTeX Warning: Citation `isinya_cfd_lagi' on page 9 undefined on input line 28.
+
+
+
+LaTeX Warning: Citation `tentang_BEM' on page 9 undefined on input line 28.
+
+
+LaTeX Warning: Citation `model_pmsg' on page 9 undefined on input line 28.
+
+
+LaTeX Warning: Citation `motor_model_book' on page 9 undefined on input line 28
+.
+
+
+LaTeX Warning: Citation `model_pmsg' on page 9 undefined on input line 28.
+
+[9 <./assets/chapter-2/model_cp.png>]
+
+LaTeX Warning: Citation `renewable_energy' on page 10 undefined on input line 3
+6.
+
+
+LaTeX Warning: Citation `renewable_energy' on page 10 undefined on input line 3
+6.
+
+
+LaTeX Warning: Citation `buku3_spera2009wind' on page 10 undefined on input lin
+e 40.
+
+
+LaTeX Warning: Citation `referensi_cp_best' on page 10 undefined on input line 
+40.
+
+
+LaTeX Warning: Citation `referensi_cp_best' on page 10 undefined on input line 
+40.
+
+
+Overfull \hbox (8.85847pt too wide) in paragraph at lines 40--41
+[]\T1/ptm/m/n/12 Pembangkit Lis-trik Te-na-ga Ba-yu (PL-TB) me-ru-pak-an pem-ba
+ng-kit lis-trik yang meng-
+ []
+
+[10]
+<assets/chapter-2/wt.png, id=928, 168.1482pt x 260.172pt>
+File: assets/chapter-2/wt.png Graphic file (type png)
+<use assets/chapter-2/wt.png>
+Package pdftex.def Info: assets/chapter-2/wt.png  used on input line 46.
+(pdftex.def)             Requested size: 170.71652pt x 264.15712pt.
+ [11 <./assets/chapter-2/wt.png>]
+
+LaTeX Warning: Citation `buku2_manwell2010wind' on page 12 undefined on input l
+ine 56.
+
+[12] [13]
+
+LaTeX Warning: Citation `windkraftanlagen' on page 14 undefined on input line 7
+5.
+
+[14]
+
+LaTeX Warning: Citation `windkraftanlagen' on page 15 undefined on input line 1
+19.
+
+
+LaTeX Warning: Citation `windkraftanlagen' on page 15 undefined on input line 1
+25.
+
+
+LaTeX Warning: Citation `windkraftanlagen' on page 15 undefined on input line 1
+31.
+
+[15]
+
+LaTeX Warning: Citation `windkraftanlagen' on page 16 undefined on input line 1
+37.
+
+
+LaTeX Warning: Citation `weibull_theory' on page 16 undefined on input line 145
+.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 152--156
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 161--165
+
+ []
+
+[16]
+<assets/chapter-2/actuator disk.png, id=974, 231.5049pt x 161.8848pt>
+File: assets/chapter-2/actuator disk.png Graphic file (type png)
+<use assets/chapter-2/actuator disk.png>
+Package pdftex.def Info: assets/chapter-2/actuator disk.png  used on input line
+ 181.
+(pdftex.def)             Requested size: 284.52756pt x 198.96396pt.
+ [17 <./assets/chapter-2/actuator disk.png>]
+Underfull \hbox (badness 10000) in paragraph at lines 192--198
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 201--205
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 217--224
+
+ []
+
+
+LaTeX Warning: Citation `rosato2018small' on page 18 undefined on input line 22
+6.
+
+
+Overfull \hbox (3.09987pt too wide) in paragraph at lines 226--227
+[]\T1/ptm/m/it/12 Blade \T1/ptm/m/n/12 me-ru-pak-an kom-po-nen uta-ma pa-da me-
+sin yang di-ge-rakk-an oleh ener-gi angin.
+ []
+
+[18]
+<assets/chapter-2/airfoil.png, id=993, 546.24075pt x 203.5605pt>
+File: assets/chapter-2/airfoil.png Graphic file (type png)
+<use assets/chapter-2/airfoil.png>
+Package pdftex.def Info: assets/chapter-2/airfoil.png  used on input line 230.
+(pdftex.def)             Requested size: 341.43306pt x 127.24052pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 236--244
+
+ []
+
+
+LaTeX Warning: Citation `buku2_manwell2010wind' on page 19 undefined on input l
+ine 255.
+
+[19 <./assets/chapter-2/airfoil.png>] [20]
+Underfull \hbox (badness 10000) in paragraph at lines 278--283
+
+ []
+
+
+LaTeX Warning: Citation `rosato2018small' on page 21 undefined on input line 29
+0.
+
+
+LaTeX Warning: Citation `rosato2018small' on page 21 undefined on input line 29
+0.
+
+[21]
+<assets/chapter-2/plot_grafik_cl_cm_cd.png, id=1010, 844.3545pt x 292.6935pt>
+File: assets/chapter-2/plot_grafik_cl_cm_cd.png Graphic file (type png)
+<use assets/chapter-2/plot_grafik_cl_cm_cd.png>
+Package pdftex.def Info: assets/chapter-2/plot_grafik_cl_cm_cd.png  used on inp
+ut line 293.
+(pdftex.def)             Requested size: 398.33858pt x 138.08403pt.
+<assets/chapter-2/clcd.png, id=1011, 302.3295pt x 296.307pt>
+File: assets/chapter-2/clcd.png Graphic file (type png)
+<use assets/chapter-2/clcd.png>
+Package pdftex.def Info: assets/chapter-2/clcd.png  used on input line 303.
+(pdftex.def)             Requested size: 170.71652pt x 167.31429pt.
+ [22 <./assets/chapter-2/plot_grafik_cl_cm_cd.png> <./assets/chapter-2/clcd.png
+>]
+Underfull \hbox (badness 10000) in paragraph at lines 345--351
+
+ []
+
+[23]
+Underfull \hbox (badness 10000) in paragraph at lines 361--367
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 378--384
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 394--399
+
+ []
+
+[24]
+
+LaTeX Warning: Citation `karakteristik_vawt' on page 25 undefined on input line
+ 406.
+
+
+LaTeX Warning: Citation `ScienceDaily_2024' on page 25 undefined on input line 
+406.
+
+[25]
+
+LaTeX Warning: Citation `efisiensi_40_persen' on page 26 undefined on input lin
+e 414.
+
+<assets/chapter-2/perbandingan_wt.png, id=1041, 599.23875pt x 380.01974pt>
+File: assets/chapter-2/perbandingan_wt.png Graphic file (type png)
+<use assets/chapter-2/perbandingan_wt.png>
+Package pdftex.def Info: assets/chapter-2/perbandingan_wt.png  used on input li
+ne 422.
+(pdftex.def)             Requested size: 284.52756pt x 180.44167pt.
+[26 <./assets/chapter-2/perbandingan_wt.png>]
+<assets/chapter-2/perbandingan_sudu.png, id=1051, 385.44pt x 359.54324pt>
+File: assets/chapter-2/perbandingan_sudu.png Graphic file (type png)
+<use assets/chapter-2/perbandingan_sudu.png>
+Package pdftex.def Info: assets/chapter-2/perbandingan_sudu.png  used on input 
+line 432.
+(pdftex.def)             Requested size: 284.52756pt x 265.41046pt.
+
+
+LaTeX Warning: Citation `Baker_2019_Reynolds' on page 27 undefined on input lin
+e 439.
+
+LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 4
+46.
+(C:\miktex\tex/latex/psnfss\ts1ptm.fd
+File: ts1ptm.fd 2001/06/04 font definitions for TS1/ptm.
+)
+
+LaTeX Warning: Citation `cfd_what_1' on page 27 undefined on input line 454.
+
+
+LaTeX Warning: Citation `cfd_what_2' on page 27 undefined on input line 454.
+
+[27 <./assets/chapter-2/perbandingan_sudu.png>]
+
+LaTeX Warning: Citation `tentang_BEM' on page 28 undefined on input line 458.
+
+
+LaTeX Warning: Citation `tentang_BEM' on page 28 undefined on input line 458.
+
+
+LaTeX Warning: Citation `tentang_BEM' on page 28 undefined on input line 458.
+
+<assets/chapter-2/BEM_model.png, id=1060, 248.127pt x 166.221pt>
+File: assets/chapter-2/BEM_model.png Graphic file (type png)
+<use assets/chapter-2/BEM_model.png>
+Package pdftex.def Info: assets/chapter-2/BEM_model.png  used on input line 462
+.
+(pdftex.def)             Requested size: 142.26378pt x 95.30238pt.
+[28 <./assets/chapter-2/BEM_model.png>] [29] [30] [31]
+Overfull \hbox (1.65872pt too wide) in paragraph at lines 583--584
+[]\T1/ptm/m/n/12 Instalasi \T1/ptm/m/it/12 wind tur-bi-ne \T1/ptm/m/n/12 me-mer
+-luk-an be-be-ra-pa kom-po-nen ke-lis-trik-an tam-bah-an yang
+ []
+
+<assets/chapter-2/aspek-tambahan.png, id=1105, 193.22188pt x 315.1775pt>
+File: assets/chapter-2/aspek-tambahan.png Graphic file (type png)
+<use assets/chapter-2/aspek-tambahan.png>
+Package pdftex.def Info: assets/chapter-2/aspek-tambahan.png  used on input lin
+e 587.
+(pdftex.def)             Requested size: 170.71652pt x 278.46799pt.
+[32 <./assets/chapter-2/aspek-tambahan.png>] [33]
+
+LaTeX Warning: Citation `bem_vs_cfd' on page 34 undefined on input line 606.
+
+
+LaTeX Warning: Citation `bem_vs_cfd' on page 34 undefined on input line 606.
+
+[34] [35]) [36]
+\openout2 = `contents/chapter-3/chapter-3.aux'.
+
+ (contents/chapter-3/chapter-3.tex
+BAB III.
+[37
+
+
+
+
+
+]
+
+LaTeX Warning: Citation `tentang_BEM' on page 38 undefined on input line 44.
+
+
+LaTeX Warning: Citation `blade_7062' on page 38 undefined on input line 44.
+
+
+LaTeX Warning: Citation `blade_s1210' on page 38 undefined on input line 44.
+
+
+LaTeX Warning: Citation `naca_0012' on page 38 undefined on input line 44.
+
+
+LaTeX Warning: Citation `buku2_manwell2010wind' on page 38 undefined on input l
+ine 44.
+
+[38]
+
+LaTeX Warning: Citation `buku2_manwell2010wind' on page 39 undefined on input l
+ine 46.
+
+
+Overfull \hbox (5.77702pt too wide) in paragraph at lines 61--62
+[]\T1/ptm/m/n/12 Berdasarkan \T1/ptm/m/it/12 tip spe-ed ra-tio \T1/ptm/m/n/12 y
+ang te-lah di-hi-tung, ma-ka ni-lai \T1/ptm/m/it/12 flow angle \T1/ptm/m/n/12 u
+n-tuk masing-
+ []
+
+[39]
+<assets/chapter-3/airfoil/NACA 0012.png, id=1179, 526.96875pt x 395.22656pt>
+File: assets/chapter-3/airfoil/NACA 0012.png Graphic file (type png)
+<use assets/chapter-3/airfoil/NACA 0012.png>
+Package pdftex.def Info: assets/chapter-3/airfoil/NACA 0012.png  used on input 
+line 94.
+(pdftex.def)             Requested size: 256.0748pt x 192.06458pt.
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+<assets/chapter-3/airfoil/S833.png, id=1180, 526.96875pt x 395.22656pt>
+File: assets/chapter-3/airfoil/S833.png Graphic file (type png)
+<use assets/chapter-3/airfoil/S833.png>
+Package pdftex.def Info: assets/chapter-3/airfoil/S833.png  used on input line 
+102.
+(pdftex.def)             Requested size: 256.0748pt x 192.06458pt.
+[40]
+<assets/chapter-3/airfoil/SD7062.png, id=1189, 526.96875pt x 395.22656pt>
+File: assets/chapter-3/airfoil/SD7062.png Graphic file (type png)
+<use assets/chapter-3/airfoil/SD7062.png>
+Package pdftex.def Info: assets/chapter-3/airfoil/SD7062.png  used on input lin
+e 110.
+(pdftex.def)             Requested size: 256.0748pt x 192.06458pt.
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+<assets/chapter-3/airfoil/SG6043.png, id=1190, 526.96875pt x 395.22656pt>
+File: assets/chapter-3/airfoil/SG6043.png Graphic file (type png)
+<use assets/chapter-3/airfoil/SG6043.png>
+Package pdftex.def Info: assets/chapter-3/airfoil/SG6043.png  used on input lin
+e 118.
+(pdftex.def)             Requested size: 256.0748pt x 192.06458pt.
+[41 <./assets/chapter-3/airfoil/NACA 0012.png (PNG copy)> <./assets/chapter-3/a
+irfoil/S833.png (PNG copy)>]
+<assets/chapter-3/airfoil/S1210.png, id=1195, 526.96875pt x 395.22656pt>
+File: assets/chapter-3/airfoil/S1210.png Graphic file (type png)
+<use assets/chapter-3/airfoil/S1210.png>
+Package pdftex.def Info: assets/chapter-3/airfoil/S1210.png  used on input line
+ 126.
+(pdftex.def)             Requested size: 256.0748pt x 192.06458pt.
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+[42 <./assets/chapter-3/airfoil/SD7062.png (PNG copy)> <./assets/chapter-3/airf
+oil/SG6043.png (PNG copy)>] [43 <./assets/chapter-3/airfoil/S1210.png (PNG copy
+)>] [44] [45]
+<assets/chapter-3/qblade process/airfoil.png, id=1215, 963.6pt x 511.9125pt>
+File: assets/chapter-3/qblade process/airfoil.png Graphic file (type png)
+<use assets/chapter-3/qblade process/airfoil.png>
+Package pdftex.def Info: assets/chapter-3/qblade process/airfoil.png  used on i
+nput line 236.
+(pdftex.def)             Requested size: 398.33858pt x 211.61174pt.
+ [46 <./assets/chapter-3/qblade process/airfoil.png>]
+<assets/chapter-3/qblade process/airfoil analysis.png, id=1226, 963.6pt x 511.9
+125pt>
+File: assets/chapter-3/qblade process/airfoil analysis.png Graphic file (type p
+ng)
+<use assets/chapter-3/qblade process/airfoil analysis.png>
+Package pdftex.def Info: assets/chapter-3/qblade process/airfoil analysis.png  
+used on input line 248.
+(pdftex.def)             Requested size: 398.33858pt x 211.61174pt.
+<assets/chapter-3/qblade process/airfoil analysis def.png, id=1227, 248.93pt x 
+230.36063pt>
+File: assets/chapter-3/qblade process/airfoil analysis def.png Graphic file (ty
+pe png)
+<use assets/chapter-3/qblade process/airfoil analysis def.png>
+Package pdftex.def Info: assets/chapter-3/qblade process/airfoil analysis def.p
+ng  used on input line 258.
+(pdftex.def)             Requested size: 170.71652pt x 157.98587pt.
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+<assets/chapter-3/qblade process/airfoil analysis 360.png, id=1229, 963.6pt x 5
+11.9125pt>
+File: assets/chapter-3/qblade process/airfoil analysis 360.png Graphic file (ty
+pe png)
+<use assets/chapter-3/qblade process/airfoil analysis 360.png>
+Package pdftex.def Info: assets/chapter-3/qblade process/airfoil analysis 360.p
+ng  used on input line 268.
+(pdftex.def)             Requested size: 398.33858pt x 211.61174pt.
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+[47 <./assets/chapter-3/qblade process/airfoil analysis.png>]
+<assets/chapter-3/qblade process/blade.png, id=1236, 963.6pt x 511.9125pt>
+File: assets/chapter-3/qblade process/blade.png Graphic file (type png)
+<use assets/chapter-3/qblade process/blade.png>
+Package pdftex.def Info: assets/chapter-3/qblade process/blade.png  used on inp
+ut line 278.
+(pdftex.def)             Requested size: 369.88582pt x 196.49718pt.
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+<assets/chapter-3/qblade process/bem.png, id=1237, 963.6pt x 511.9125pt>
+File: assets/chapter-3/qblade process/bem.png Graphic file (type png)
+<use assets/chapter-3/qblade process/bem.png>
+Package pdftex.def Info: assets/chapter-3/qblade process/bem.png  used on input
+ line 286.
+(pdftex.def)             Requested size: 369.88582pt x 196.49718pt.
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+[48 <./assets/chapter-3/qblade process/airfoil analysis def.png> <./assets/chap
+ter-3/qblade process/airfoil analysis 360.png>] [49 <./assets/chapter-3/qblade 
+process/blade.png> <./assets/chapter-3/qblade process/bem.png>]
+<assets/chapter-3/qblade process/bem definition.png, id=1252, 325.215pt x 260.9
+75pt>
+File: assets/chapter-3/qblade process/bem definition.png Graphic file (type png
+)
+<use assets/chapter-3/qblade process/bem definition.png>
+Package pdftex.def Info: assets/chapter-3/qblade process/bem definition.png  us
+ed on input line 298.
+(pdftex.def)             Requested size: 199.16928pt x 159.83167pt.
+<assets/chapter-3/system_model/wecs.png, id=1253, 773.89125pt x 417.35925pt>
+File: assets/chapter-3/system_model/wecs.png Graphic file (type png)
+<use assets/chapter-3/system_model/wecs.png>
+Package pdftex.def Info: assets/chapter-3/system_model/wecs.png  used on input 
+line 310.
+(pdftex.def)             Requested size: 369.88582pt x 199.47679pt.
+ [50 <./assets/chapter-3/qblade process/bem definition.png> <./assets/chapter-3
+/system_model/wecs.png>]
+<assets/chapter-3/system_model/WT.jpg, id=1263, 765.3393pt x 374.8404pt>
+File: assets/chapter-3/system_model/WT.jpg Graphic file (type jpg)
+<use assets/chapter-3/system_model/WT.jpg>
+Package pdftex.def Info: assets/chapter-3/system_model/WT.jpg  used on input li
+ne 323.
+(pdftex.def)             Requested size: 398.33858pt x 195.09543pt.
+ [51 <./assets/chapter-3/system_model/WT.jpg>]
+<assets/chapter-3/system_model/P wind turbine.jpg, id=1271, 443.0151pt x 293.41
+62pt>
+File: assets/chapter-3/system_model/P wind turbine.jpg Graphic file (type jpg)
+<use assets/chapter-3/system_model/P wind turbine.jpg>
+Package pdftex.def Info: assets/chapter-3/system_model/P wind turbine.jpg  used
+ on input line 352.
+(pdftex.def)             Requested size: 341.43306pt x 226.14159pt.
+<assets/chapter-3/system_model/P mech.jpg, id=1273, 265.2309pt x 104.7915pt>
+File: assets/chapter-3/system_model/P mech.jpg Graphic file (type jpg)
+<use assets/chapter-3/system_model/P mech.jpg>
+Package pdftex.def Info: assets/chapter-3/system_model/P mech.jpg  used on inpu
+t line 362.
+(pdftex.def)             Requested size: 227.62204pt x 89.93504pt.
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+[52 <./assets/chapter-3/system_model/P wind turbine.jpg>]
+<assets/chapter-3/system_model/CP Selector.jpg, id=1279, 233.87375pt x 310.1587
+5pt>
+File: assets/chapter-3/system_model/CP Selector.jpg Graphic file (type jpg)
+<use assets/chapter-3/system_model/CP Selector.jpg>
+Package pdftex.def Info: assets/chapter-3/system_model/CP Selector.jpg  used on
+ input line 372.
+(pdftex.def)             Requested size: 170.71652pt x 226.414pt.
+<assets/chapter-3/system_model/TSR function.jpg, id=1281, 317.5062pt x 154.176p
+t>
+File: assets/chapter-3/system_model/TSR function.jpg Graphic file (type jpg)
+<use assets/chapter-3/system_model/TSR function.jpg>
+Package pdftex.def Info: assets/chapter-3/system_model/TSR function.jpg  used o
+n input line 382.
+(pdftex.def)             Requested size: 256.0748pt x 124.34782pt.
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+[53 <./assets/chapter-3/system_model/P mech.jpg> <./assets/chapter-3/system_mod
+el/CP Selector.jpg>]
+
+LaTeX Warning: Citation `model_pmsg' on page 54 undefined on input line 392.
+
+<assets/chapter-3/system_model/park clark transform.jpg, id=1292, 489.2679pt x 
+79.0152pt>
+File: assets/chapter-3/system_model/park clark transform.jpg Graphic file (type
+ jpg)
+<use assets/chapter-3/system_model/park clark transform.jpg>
+Package pdftex.def Info: assets/chapter-3/system_model/park clark transform.jpg
+  used on input line 437.
+(pdftex.def)             Requested size: 341.43306pt x 55.14145pt.
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+<assets/chapter-3/system_model/park clark inverse.jpg, id=1293, 393.8715pt x 74
+.1972pt>
+File: assets/chapter-3/system_model/park clark inverse.jpg Graphic file (type j
+pg)
+<use assets/chapter-3/system_model/park clark inverse.jpg>
+Package pdftex.def Info: assets/chapter-3/system_model/park clark inverse.jpg  
+used on input line 445.
+(pdftex.def)             Requested size: 341.43306pt x 64.32233pt.
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+[54 <./assets/chapter-3/system_model/TSR function.jpg>]
+<assets/chapter-3/system_model/id formula.jpg, id=1307, 505.4082pt x 298.716pt>
+
+File: assets/chapter-3/system_model/id formula.jpg Graphic file (type jpg)
+<use assets/chapter-3/system_model/id formula.jpg>
+Package pdftex.def Info: assets/chapter-3/system_model/id formula.jpg  used on 
+input line 469.
+(pdftex.def)             Requested size: 284.52756pt x 168.16406pt.
+ [55 <./assets/chapter-3/system_model/park clark transform.jpg> <./assets/chapt
+er-3/system_model/park clark inverse.jpg> <./assets/chapter-3/system_model/id f
+ormula.jpg>]
+<assets/chapter-3/system_model/iq formula.jpg, id=1316, 593.5776pt x 292.4526pt
+>
+File: assets/chapter-3/system_model/iq formula.jpg Graphic file (type jpg)
+<use assets/chapter-3/system_model/iq formula.jpg>
+Package pdftex.def Info: assets/chapter-3/system_model/iq formula.jpg  used on 
+input line 491.
+(pdftex.def)             Requested size: 341.43306pt x 168.22588pt.
+<assets/chapter-3/system_model/electrical torque.jpg, id=1321, 515.526pt x 201.
+6333pt>
+File: assets/chapter-3/system_model/electrical torque.jpg Graphic file (type jp
+g)
+<use assets/chapter-3/system_model/electrical torque.jpg>
+Package pdftex.def Info: assets/chapter-3/system_model/electrical torque.jpg  u
+sed on input line 508.
+(pdftex.def)             Requested size: 341.43306pt x 133.54604pt.
+ [56 <./assets/chapter-3/system_model/iq formula.jpg> <./assets/chapter-3/syste
+m_model/electrical torque.jpg>]
+<assets/chapter-3/system_model/wm theta formula.jpg, id=1331, 506.6127pt x 231.
+5049pt>
+File: assets/chapter-3/system_model/wm theta formula.jpg Graphic file (type jpg
+)
+<use assets/chapter-3/system_model/wm theta formula.jpg>
+Package pdftex.def Info: assets/chapter-3/system_model/wm theta formula.jpg  us
+ed on input line 530.
+(pdftex.def)             Requested size: 341.43306pt x 156.02591pt.
+<assets/chapter-3/system_model/pmsg.jpg, id=1335, 794.97pt x 454.8192pt>
+File: assets/chapter-3/system_model/pmsg.jpg Graphic file (type jpg)
+<use assets/chapter-3/system_model/pmsg.jpg>
+Package pdftex.def Info: assets/chapter-3/system_model/pmsg.jpg  used on input 
+line 545.
+(pdftex.def)             Requested size: 412.56496pt x 236.04236pt.
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+[57 <./assets/chapter-3/system_model/wm theta formula.jpg>] [58 <./assets/chapt
+er-3/system_model/pmsg.jpg>]
+<assets/chapter-3/alur_ta/Alur Penelitian-All.png, id=1347, 963.6pt x 416.55624
+pt>
+File: assets/chapter-3/alur_ta/Alur Penelitian-All.png Graphic file (type png)
+<use assets/chapter-3/alur_ta/Alur Penelitian-All.png>
+Package pdftex.def Info: assets/chapter-3/alur_ta/Alur Penelitian-All.png  used
+ on input line 575.
+(pdftex.def)             Requested size: 398.33858pt x 172.19386pt.
+<assets/chapter-3/alur_ta/Alur Penelitian-1.png, id=1348, 261.97874pt x 350.308
+75pt>
+File: assets/chapter-3/alur_ta/Alur Penelitian-1.png Graphic file (type png)
+<use assets/chapter-3/alur_ta/Alur Penelitian-1.png>
+Package pdftex.def Info: assets/chapter-3/alur_ta/Alur Penelitian-1.png  used o
+n input line 585.
+(pdftex.def)             Requested size: 170.71652pt x 228.28062pt.
+ [59 <./assets/chapter-3/alur_ta/Alur Penelitian-All.png> <./assets/chapter-3/a
+lur_ta/Alur Penelitian-1.png>]
+<assets/chapter-3/alur_ta/Alur Penelitian-2.png, id=1356, 313.17pt x 367.3725pt
+>
+File: assets/chapter-3/alur_ta/Alur Penelitian-2.png Graphic file (type png)
+<use assets/chapter-3/alur_ta/Alur Penelitian-2.png>
+Package pdftex.def Info: assets/chapter-3/alur_ta/Alur Penelitian-2.png  used o
+n input line 599.
+(pdftex.def)             Requested size: 170.71652pt x 200.26729pt.
+ [60 <./assets/chapter-3/alur_ta/Alur Penelitian-2.png>]
+<assets/chapter-3/alur_ta/Alur Penelitian-3.png, id=1362, 313.17pt x 348.30125p
+t>
+File: assets/chapter-3/alur_ta/Alur Penelitian-3.png Graphic file (type png)
+<use assets/chapter-3/alur_ta/Alur Penelitian-3.png>
+Package pdftex.def Info: assets/chapter-3/alur_ta/Alur Penelitian-3.png  used o
+n input line 611.
+(pdftex.def)             Requested size: 199.16928pt x 221.51959pt.
+<assets/chapter-3/alur_ta/Alur Penelitian-4.png, id=1363, 293.095pt x 403.5075p
+t>
+File: assets/chapter-3/alur_ta/Alur Penelitian-4.png Graphic file (type png)
+<use assets/chapter-3/alur_ta/Alur Penelitian-4.png>
+Package pdftex.def Info: assets/chapter-3/alur_ta/Alur Penelitian-4.png  used o
+n input line 623.
+(pdftex.def)             Requested size: 170.71652pt x 235.02579pt.
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+[61 <./assets/chapter-3/alur_ta/Alur Penelitian-3.png>]
+<assets/chapter-3/alur_ta/Alur Penelitian-5.png, id=1369, 292.09125pt x 357.335
+pt>
+File: assets/chapter-3/alur_ta/Alur Penelitian-5.png Graphic file (type png)
+<use assets/chapter-3/alur_ta/Alur Penelitian-5.png>
+Package pdftex.def Info: assets/chapter-3/alur_ta/Alur Penelitian-5.png  used o
+n input line 635.
+(pdftex.def)             Requested size: 170.71652pt x 208.85747pt.
+ [62 <./assets/chapter-3/alur_ta/Alur Penelitian-4.png> <./assets/chapter-3/alu
+r_ta/Alur Penelitian-5.png>]
+<assets/chapter-3/alur_ta/Alur Penelitian-6.png, id=1377, 339.2675pt x 362.3537
+4pt>
+File: assets/chapter-3/alur_ta/Alur Penelitian-6.png Graphic file (type png)
+<use assets/chapter-3/alur_ta/Alur Penelitian-6.png>
+Package pdftex.def Info: assets/chapter-3/alur_ta/Alur Penelitian-6.png  used o
+n input line 647.
+(pdftex.def)             Requested size: 227.62204pt x 243.10748pt.
+) [63 <./assets/chapter-3/alur_ta/Alur Penelitian-6.png>] [64]
+\openout2 = `contents/chapter-4/chapter-4.aux'.
+
+
+(contents/chapter-4/chapter-4.tex
+BAB IV.
+[65
+
+
+
+
+
+] [66]
+Overfull \hbox (17.55014pt too wide) in alignment at lines 80--85
+ [] [] [] [] [] 
+ []
+
+
+Overfull \hbox (17.55014pt too wide) in alignment at lines 85--129
+ [] [] [] [] [] 
+ []
+
+[67] [68] [69]
+<assets/chapter-4/grafik_angin.png, id=1416, 602.0091pt x 395.3169pt>
+File: assets/chapter-4/grafik_angin.png Graphic file (type png)
+<use assets/chapter-4/grafik_angin.png>
+Package pdftex.def Info: assets/chapter-4/grafik_angin.png  used on input line 
+145.
+(pdftex.def)             Requested size: 398.33858pt x 261.57347pt.
+<assets/chapter-4/distribusi_weibull.png, id=1418, 611.4042pt x 395.3169pt>
+File: assets/chapter-4/distribusi_weibull.png Graphic file (type png)
+<use assets/chapter-4/distribusi_weibull.png>
+Package pdftex.def Info: assets/chapter-4/distribusi_weibull.png  used on input
+ line 155.
+(pdftex.def)             Requested size: 341.43306pt x 220.76671pt.
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+[70 <./assets/chapter-4/grafik_angin.png>]
+<assets/chapter-4/daya_power.png, id=1427, 611.4042pt x 395.3169pt>
+File: assets/chapter-4/daya_power.png Graphic file (type png)
+<use assets/chapter-4/daya_power.png>
+Package pdftex.def Info: assets/chapter-4/daya_power.png  used on input line 16
+7.
+(pdftex.def)             Requested size: 398.33858pt x 257.56216pt.
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+[71 <./assets/chapter-4/distribusi_weibull.png>]
+<assets/chapter-4/analisis potensi/kecepatan angin 15m.png, id=1438, 607.7907pt
+ x 395.3169pt>
+File: assets/chapter-4/analisis potensi/kecepatan angin 15m.png Graphic file (t
+ype png)
+<use assets/chapter-4/analisis potensi/kecepatan angin 15m.png>
+Package pdftex.def Info: assets/chapter-4/analisis potensi/kecepatan angin 15m.
+png  used on input line 181.
+(pdftex.def)             Requested size: 341.43306pt x 222.07565pt.
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+[72 <./assets/chapter-4/daya_power.png>]
+<assets/chapter-4/analisis potensi/potensi daya 15m.png, id=1445, 611.4042pt x 
+395.3169pt>
+File: assets/chapter-4/analisis potensi/potensi daya 15m.png Graphic file (type
+ png)
+<use assets/chapter-4/analisis potensi/potensi daya 15m.png>
+Package pdftex.def Info: assets/chapter-4/analisis potensi/potensi daya 15m.png
+  used on input line 191.
+(pdftex.def)             Requested size: 341.43306pt x 220.76671pt.
+ [73 <./assets/chapter-4/analisis potensi/kecepatan angin 15m.png> <./assets/ch
+apter-4/analisis potensi/potensi daya 15m.png>]
+<assets/chapter-4/CP All.png, id=1454, 537.50812pt x 281.55188pt>
+File: assets/chapter-4/CP All.png Graphic file (type png)
+<use assets/chapter-4/CP All.png>
+Package pdftex.def Info: assets/chapter-4/CP All.png  used on input line 205.
+(pdftex.def)             Requested size: 398.33858pt x 208.65443pt.
+ [74 <./assets/chapter-4/CP All.png (PNG copy)>] [75]
+
+LaTeX Warning: Reference `Fig: input sistem' on page 76 undefined on input line
+ 221.
+
+
+LaTeX Warning: Reference `Fig: p generator' on page 76 undefined on input line 
+221.
+
+<assets/chapter-4/varying/WS.jpg, id=1469, 486.31688pt x 108.90688pt>
+File: assets/chapter-4/varying/WS.jpg Graphic file (type jpg)
+<use assets/chapter-4/varying/WS.jpg>
+Package pdftex.def Info: assets/chapter-4/varying/WS.jpg  used on input line 22
+5.
+(pdftex.def)             Requested size: 398.33858pt x 89.20448pt.
+<assets/chapter-4/system response/input.png, id=1470, 579.96675pt x 136.1085pt>
+
+File: assets/chapter-4/system response/input.png Graphic file (type png)
+<use assets/chapter-4/system response/input.png>
+Package pdftex.def Info: assets/chapter-4/system response/input.png  used on in
+put line 233.
+(pdftex.def)             Requested size: 398.33858pt x 93.48712pt.
+<assets/chapter-4/varying/TM.PNG, id=1475, 475.27562pt x 109.40875pt>
+File: assets/chapter-4/varying/TM.PNG Graphic file (type png)
+<use assets/chapter-4/varying/TM.PNG>
+Package pdftex.def Info: assets/chapter-4/varying/TM.PNG  used on input line 24
+3.
+(pdftex.def)             Requested size: 398.33858pt x 91.70236pt.
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+<assets/chapter-4/system response/tm.png, id=1476, 576.35326pt x 136.1085pt>
+File: assets/chapter-4/system response/tm.png Graphic file (type png)
+<use assets/chapter-4/system response/tm.png>
+Package pdftex.def Info: assets/chapter-4/system response/tm.png  used on input
+ line 251.
+(pdftex.def)             Requested size: 398.33858pt x 94.07071pt.
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+[76 <./assets/chapter-4/varying/WS.jpg> <./assets/chapter-4/system response/inp
+ut.png>]
+
+LaTeX Warning: Reference `Fig: tm generator' on page 77 undefined on input line
+ 261.
+
+<assets/chapter-4/varying/TSR.PNG, id=1485, 478.28688pt x 109.40875pt>
+File: assets/chapter-4/varying/TSR.PNG Graphic file (type png)
+<use assets/chapter-4/varying/TSR.PNG>
+Package pdftex.def Info: assets/chapter-4/varying/TSR.PNG  used on input line 2
+65.
+(pdftex.def)             Requested size: 398.33858pt x 91.11974pt.
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+<assets/chapter-4/system response/tsr.png, id=1486, 576.9555pt x 137.313pt>
+File: assets/chapter-4/system response/tsr.png Graphic file (type png)
+<use assets/chapter-4/system response/tsr.png>
+Package pdftex.def Info: assets/chapter-4/system response/tsr.png  used on inpu
+t line 273.
+(pdftex.def)             Requested size: 398.33858pt x 94.80472pt.
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+[77 <./assets/chapter-4/varying/TM.PNG> <./assets/chapter-4/system response/tm.
+png>]
+<assets/chapter-4/varying/WM.PNG, id=1496, 479.7925pt x 110.91437pt>
+File: assets/chapter-4/varying/WM.PNG Graphic file (type png)
+<use assets/chapter-4/varying/WM.PNG>
+Package pdftex.def Info: assets/chapter-4/varying/WM.PNG  used on input line 28
+3.
+(pdftex.def)             Requested size: 398.33858pt x 92.08595pt.
+<assets/chapter-4/system response/wm.png, id=1497, 576.35326pt x 135.50626pt>
+File: assets/chapter-4/system response/wm.png Graphic file (type png)
+<use assets/chapter-4/system response/wm.png>
+Package pdftex.def Info: assets/chapter-4/system response/wm.png  used on input
+ line 291.
+(pdftex.def)             Requested size: 398.33858pt x 93.65446pt.
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+
+LaTeX Warning: Reference `Fig: omega generator' on page 78 undefined on input l
+ine 297.
+
+<assets/chapter-4/varying/V.PNG, id=1498, 483.8075pt x 114.4275pt>
+File: assets/chapter-4/varying/V.PNG Graphic file (type png)
+<use assets/chapter-4/varying/V.PNG>
+Package pdftex.def Info: assets/chapter-4/varying/V.PNG  used on input line 301
+.
+(pdftex.def)             Requested size: 398.33858pt x 94.21701pt.
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+<assets/chapter-4/system response/vabc.png, id=1499, 579.3645pt x 136.71075pt>
+File: assets/chapter-4/system response/vabc.png Graphic file (type png)
+<use assets/chapter-4/system response/vabc.png>
+Package pdftex.def Info: assets/chapter-4/system response/vabc.png  used on inp
+ut line 309.
+(pdftex.def)             Requested size: 398.33858pt x 93.99673pt.
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+[78 <./assets/chapter-4/varying/TSR.PNG> <./assets/chapter-4/system response/ts
+r.png> <./assets/chapter-4/varying/WM.PNG>]
+<assets/chapter-4/varying/I.PNG, id=1509, 486.31688pt x 111.91812pt>
+File: assets/chapter-4/varying/I.PNG Graphic file (type png)
+<use assets/chapter-4/varying/I.PNG>
+Package pdftex.def Info: assets/chapter-4/varying/I.PNG  used on input line 319
+.
+(pdftex.def)             Requested size: 398.33858pt x 91.67099pt.
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+<assets/chapter-4/system response/iabc.png, id=1510, 579.3645pt x 139.722pt>
+File: assets/chapter-4/system response/iabc.png Graphic file (type png)
+<use assets/chapter-4/system response/iabc.png>
+Package pdftex.def Info: assets/chapter-4/system response/iabc.png  used on inp
+ut line 327.
+(pdftex.def)             Requested size: 398.33858pt x 96.06715pt.
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+<assets/chapter-4/varying/P.jpg, id=1514, 480.29437pt x 110.4125pt>
+File: assets/chapter-4/varying/P.jpg Graphic file (type jpg)
+<use assets/chapter-4/varying/P.jpg>
+Package pdftex.def Info: assets/chapter-4/varying/P.jpg  used on input line 337
+.
+(pdftex.def)             Requested size: 398.33858pt x 91.57326pt.
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+<assets/chapter-4/system response/power.png, id=1515, 576.35326pt x 138.5175pt>
+
+File: assets/chapter-4/system response/power.png Graphic file (type png)
+<use assets/chapter-4/system response/power.png>
+Package pdftex.def Info: assets/chapter-4/system response/power.png  used on in
+put line 345.
+(pdftex.def)             Requested size: 398.33858pt x 95.73569pt.
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+[79 <./assets/chapter-4/system response/wm.png> <./assets/chapter-4/varying/V.P
+NG>] [80 <./assets/chapter-4/system response/vabc.png> <./assets/chapter-4/vary
+ing/I.PNG>]
+<assets/chapter-4/windpowerlib/power curve all.png, id=1536, 726.3135pt x 323.7
+696pt>
+File: assets/chapter-4/windpowerlib/power curve all.png Graphic file (type png)
+
+<use assets/chapter-4/windpowerlib/power curve all.png>
+Package pdftex.def Info: assets/chapter-4/windpowerlib/power curve all.png  use
+d on input line 393.
+(pdftex.def)             Requested size: 398.33858pt x 177.57486pt.
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+[81]
+<assets/chapter-4/comparisson/comparison swt total.png, id=1546, 365.511pt x 21
+3.087pt>
+File: assets/chapter-4/comparisson/comparison swt total.png Graphic file (type 
+png)
+<use assets/chapter-4/comparisson/comparison swt total.png>
+Package pdftex.def Info: assets/chapter-4/comparisson/comparison swt total.png 
+ used on input line 409.
+(pdftex.def)             Requested size: 284.52756pt x 165.87878pt.
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+[82 <./assets/chapter-4/system response/iabc.png> <./assets/chapter-4/varying/P
+.jpg>]
+<assets/chapter-4/comparisson/comparison swt.png, id=1555, 364.854pt x 212.43pt
+>
+File: assets/chapter-4/comparisson/comparison swt.png Graphic file (type png)
+<use assets/chapter-4/comparisson/comparison swt.png>
+Package pdftex.def Info: assets/chapter-4/comparisson/comparison swt.png  used 
+on input line 421.
+(pdftex.def)             Requested size: 341.43306pt x 198.79605pt.
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+[83 <./assets/chapter-4/system response/power.png> <./assets/chapter-4/windpowe
+rlib/power curve all.png>] [84 <./assets/chapter-4/comparisson/comparison swt t
+otal.png> <./assets/chapter-4/comparisson/comparison swt.png>]) [85]
+\openout2 = `contents/chapter-5/chapter-5.aux'.
+
+
+(contents/chapter-5/chapter-5.tex
+BAB V.
+) [86
+
+
+
+
+
+] [87]
+No file main.bbl.
+(contents/appendix/appendix-isi-lampiran.tex
+<assets/chapter-4/windpowerlib/single naca0012.png, id=1584, 623.6901pt x 228.3
+732pt>
+File: assets/chapter-4/windpowerlib/single naca0012.png Graphic file (type png)
+
+<use assets/chapter-4/windpowerlib/single naca0012.png>
+Package pdftex.def Info: assets/chapter-4/windpowerlib/single naca0012.png  use
+d on input line 10.
+(pdftex.def)             Requested size: 398.33858pt x 145.85518pt.
+<assets/chapter-4/windpowerlib/single S833.png, id=1585, 617.9085pt x 228.3732p
+t>
+File: assets/chapter-4/windpowerlib/single S833.png Graphic file (type png)
+<use assets/chapter-4/windpowerlib/single S833.png>
+Package pdftex.def Info: assets/chapter-4/windpowerlib/single S833.png  used on
+ input line 17.
+(pdftex.def)             Requested size: 398.33858pt x 147.22118pt.
+<assets/chapter-4/windpowerlib/single SD7062.png, id=1586, 617.9085pt x 228.373
+2pt>
+File: assets/chapter-4/windpowerlib/single SD7062.png Graphic file (type png)
+<use assets/chapter-4/windpowerlib/single SD7062.png>
+Package pdftex.def Info: assets/chapter-4/windpowerlib/single SD7062.png  used 
+on input line 24.
+(pdftex.def)             Requested size: 398.33858pt x 147.22118pt.
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+<assets/chapter-4/windpowerlib/single SG6043.png, id=1587, 617.9085pt x 228.373
+2pt>
+File: assets/chapter-4/windpowerlib/single SG6043.png Graphic file (type png)
+<use assets/chapter-4/windpowerlib/single SG6043.png>
+Package pdftex.def Info: assets/chapter-4/windpowerlib/single SG6043.png  used 
+on input line 31.
+(pdftex.def)             Requested size: 398.33858pt x 147.22118pt.
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+<assets/chapter-4/windpowerlib/single S1210.png, id=1588, 617.9085pt x 228.3732
+pt>
+File: assets/chapter-4/windpowerlib/single S1210.png Graphic file (type png)
+<use assets/chapter-4/windpowerlib/single S1210.png>
+Package pdftex.def Info: assets/chapter-4/windpowerlib/single S1210.png  used o
+n input line 38.
+(pdftex.def)             Requested size: 398.33858pt x 147.22118pt.
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+<assets/chapter-4/windpowerlib/single All.png, id=1589, 617.9085pt x 228.3732pt
+>
+File: assets/chapter-4/windpowerlib/single All.png Graphic file (type png)
+<use assets/chapter-4/windpowerlib/single All.png>
+Package pdftex.def Info: assets/chapter-4/windpowerlib/single All.png  used on 
+input line 45.
+(pdftex.def)             Requested size: 398.33858pt x 147.22118pt.
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+<assets/chapter-4/windpowerlib/wf naca0012.png, id=1590, 617.9085pt x 228.3732p
+t>
+File: assets/chapter-4/windpowerlib/wf naca0012.png Graphic file (type png)
+<use assets/chapter-4/windpowerlib/wf naca0012.png>
+Package pdftex.def Info: assets/chapter-4/windpowerlib/wf naca0012.png  used on
+ input line 54.
+(pdftex.def)             Requested size: 398.33858pt x 147.22118pt.
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+<assets/chapter-4/windpowerlib/wf S833.png, id=1591, 611.4042pt x 228.3732pt>
+File: assets/chapter-4/windpowerlib/wf S833.png Graphic file (type png)
+<use assets/chapter-4/windpowerlib/wf S833.png>
+Package pdftex.def Info: assets/chapter-4/windpowerlib/wf S833.png  used on inp
+ut line 61.
+(pdftex.def)             Requested size: 398.33858pt x 148.79277pt.
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+<assets/chapter-4/windpowerlib/wf SD7062.png, id=1592, 611.4042pt x 228.3732pt>
+
+File: assets/chapter-4/windpowerlib/wf SD7062.png Graphic file (type png)
+<use assets/chapter-4/windpowerlib/wf SD7062.png>
+Package pdftex.def Info: assets/chapter-4/windpowerlib/wf SD7062.png  used on i
+nput line 68.
+(pdftex.def)             Requested size: 398.33858pt x 148.79277pt.
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+<assets/chapter-4/windpowerlib/wf SG6043.png, id=1593, 611.4042pt x 228.3732pt>
+
+File: assets/chapter-4/windpowerlib/wf SG6043.png Graphic file (type png)
+<use assets/chapter-4/windpowerlib/wf SG6043.png>
+Package pdftex.def Info: assets/chapter-4/windpowerlib/wf SG6043.png  used on i
+nput line 75.
+(pdftex.def)             Requested size: 398.33858pt x 148.79277pt.
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+<assets/chapter-4/windpowerlib/wf S1210.png, id=1594, 611.4042pt x 228.3732pt>
+File: assets/chapter-4/windpowerlib/wf S1210.png Graphic file (type png)
+<use assets/chapter-4/windpowerlib/wf S1210.png>
+Package pdftex.def Info: assets/chapter-4/windpowerlib/wf S1210.png  used on in
+put line 82.
+(pdftex.def)             Requested size: 398.33858pt x 148.79277pt.
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+<assets/chapter-4/windpowerlib/wf All.png, id=1595, 611.4042pt x 228.3732pt>
+File: assets/chapter-4/windpowerlib/wf All.png Graphic file (type png)
+<use assets/chapter-4/windpowerlib/wf All.png>
+Package pdftex.def Info: assets/chapter-4/windpowerlib/wf All.png  used on inpu
+t line 89.
+(pdftex.def)             Requested size: 398.33858pt x 148.79277pt.
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+) [1
+
+
+
+
+
+ <./assets/chapter-4/windpowerlib/single naca0012.png> <./assets/chapter-4/wind
+powerlib/single S833.png>] (contents/appendix/appendix-code.tex [2 <./assets/ch
+apter-4/windpowerlib/single SD7062.png> <./assets/chapter-4/windpowerlib/single
+ SG6043.png> <./assets/chapter-4/windpowerlib/single S1210.png>] [3 <./assets/c
+hapter-4/windpowerlib/single All.png> <./assets/chapter-4/windpowerlib/wf naca0
+012.png> <./assets/chapter-4/windpowerlib/wf S833.png>] [4 <./assets/chapter-4/
+windpowerlib/wf SD7062.png> <./assets/chapter-4/windpowerlib/wf SG6043.png> <./
+assets/chapter-4/windpowerlib/wf S1210.png>] [5 <./assets/chapter-4/windpowerli
+b/wf All.png>] (C:\miktex\tex/latex/listings\lstlang1.sty
+File: lstlang1.sty 2020/03/24 1.8d listings language file
+) [6
+
+] [7] [8]
+[9] (C:\miktex\tex/latex/listings\lstlang1.sty
+File: lstlang1.sty 2020/03/24 1.8d listings language file
+) (assets/appendix/pmsg.m)
+[10] (assets/appendix/plot_cp.m)) [11] (main.aux
+(contents/chapter-1/chapter-1.aux) (contents/chapter-2/chapter-2.aux)
+(contents/chapter-3/chapter-3.aux) (contents/chapter-4/chapter-4.aux)
+(contents/chapter-5/chapter-5.aux))
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: There were multiply-defined labels.
+
+Package rerunfilecheck Info: File `main.out' has not changed.
+(rerunfilecheck)             Checksum: ECB884B549A806F2449AD5C790B6D215;23587.
+ ) 
+Here is how much of TeX's memory you used:
+ 42013 strings out of 478927
+ 928059 string characters out of 2869029
+ 1763980 words of memory out of 3000000
+ 58390 multiletter control sequences out of 15000+600000
+ 434153 words of font info for 62 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 103i,17n,106p,2132b,2045s stack positions out of 5000i,500n,10000p,200000b,80000s
+{C:/miktex/fonts/enc/dvips/base/8r.enc}<C:/miktex/fonts/type1/public/amsfonts
+/cm/cmex10.pfb><C:/miktex/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/miktex/
+fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/miktex/fonts/type1/public/amsfonts
+/cm/cmmi8.pfb><C:/miktex/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/miktex/fo
+nts/type1/public/amsfonts/cm/cmr6.pfb><C:/miktex/fonts/type1/public/amsfonts/cm
+/cmr8.pfb><C:/miktex/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/miktex/fonts
+/type1/public/amsfonts/cm/cmsy8.pfb><C:/miktex/fonts/type1/public/amsfonts/cm/c
+mti12.pfb><C:/miktex/fonts/type1/urw/times/utmb8a.pfb><C:/miktex/fonts/type1/ur
+w/times/utmbi8a.pfb><C:/miktex/fonts/type1/urw/times/utmr8a.pfb><C:/miktex/font
+s/type1/urw/times/utmri8a.pfb>
+Output written on main.pdf (115 pages, 6464501 bytes).
+PDF statistics:
+ 2014 PDF objects out of 2073 (max. 8388607)
+ 606 named destinations out of 1000 (max. 500000)
+ 1246 words of extra memory for PDF output out of 10000 (max. 10000000)
+

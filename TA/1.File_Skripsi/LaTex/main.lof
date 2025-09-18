@@ -1,0 +1,87 @@
+\babel@toc {english}{}\relax 
+\babel@toc {bahasa}{}\relax 
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {1.1}{\ignorespaces Konsumsi energi listrik nasional Indonesia tahun 2010 - 2022.}}{1}{figure.caption.20}%
+\contentsline {figure}{\numberline {1.2}{\ignorespaces Persebaran kecepatan angin di Indonesia diambil dari The Global Wind Atlas.}}{3}{figure.caption.21}%
+\contentsline {figure}{\numberline {1.3}{\ignorespaces Rapat daya dari energi per satuan luas diambil dari The Global Wind Atlas.}}{3}{figure.caption.22}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {2.1}{\ignorespaces Perubahan nilai koefisien daya terhadap variasi sudut \textit {pitch} ($\beta $) dan TSR ($\lambda $).}}{9}{figure.caption.24}%
+\contentsline {figure}{\numberline {2.2}{\ignorespaces Komponen utama dalam HAWT.}}{11}{figure.caption.25}%
+\contentsline {figure}{\numberline {2.3}{\ignorespaces Aliran fluida yang melalui turbin ideal.}}{17}{figure.caption.26}%
+\contentsline {figure}{\numberline {2.4}{\ignorespaces Bentuk \textit {airfoil} pada \textit {blade} turbin.}}{19}{figure.caption.27}%
+\contentsline {figure}{\numberline {2.5}{\ignorespaces Representasi kartesius koefisien aerodinamika \textit {airfoil}.}}{22}{figure.caption.28}%
+\contentsline {figure}{\numberline {2.6}{\ignorespaces Representasi kartesius koefisien aerodinamika \textit {airfoil}.}}{22}{figure.caption.29}%
+\contentsline {figure}{\numberline {2.7}{\ignorespaces Perbandingan performa dari tiap tipe \textit {wind turbine}.}}{26}{figure.caption.30}%
+\contentsline {figure}{\numberline {2.8}{\ignorespaces Perbandingan performa dari jumlah \textit {blade} \textit {wind turbine}.}}{27}{figure.caption.31}%
+\contentsline {figure}{\numberline {2.9}{\ignorespaces Model untuk \textit {blade Element Momentum}.}}{28}{figure.caption.32}%
+\contentsline {figure}{\numberline {2.10}{\ignorespaces Komponen elektrikal tambahan pada \textit {wind turbine}.}}{32}{figure.caption.33}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {3.1}{\ignorespaces Bentuk \textit {Airfoil} NACA 0012.}}{41}{figure.caption.35}%
+\contentsline {figure}{\numberline {3.2}{\ignorespaces Bentuk Airfoil NREL S833.}}{41}{figure.caption.36}%
+\contentsline {figure}{\numberline {3.3}{\ignorespaces Bentuk Airfoil SD7062.}}{42}{figure.caption.37}%
+\contentsline {figure}{\numberline {3.4}{\ignorespaces Bentuk Airfoil SG6043.}}{42}{figure.caption.38}%
+\contentsline {figure}{\numberline {3.5}{\ignorespaces Bentuk Airfoil S1210.}}{43}{figure.caption.39}%
+\contentsline {figure}{\numberline {3.6}{\ignorespaces Menu desain \textit {airfoil} pada QBlade.}}{46}{figure.caption.40}%
+\contentsline {figure}{\numberline {3.7}{\ignorespaces Menu analisis \textit {airfoil} pada QBlade.}}{47}{figure.caption.41}%
+\contentsline {figure}{\numberline {3.8}{\ignorespaces Menu definisi analisis \textit {airfoil} pada QBlade.}}{48}{figure.caption.42}%
+\contentsline {figure}{\numberline {3.9}{\ignorespaces Menu ekstrapolasi polar 360$^o$ pada QBlade.}}{48}{figure.caption.43}%
+\contentsline {figure}{\numberline {3.10}{\ignorespaces Menu definisi rotor \textit {blade} pada QBlade.}}{49}{figure.caption.44}%
+\contentsline {figure}{\numberline {3.11}{\ignorespaces Menu simulasi \textit {Blade Element Momentum} pada QBlade.}}{49}{figure.caption.45}%
+\contentsline {figure}{\numberline {3.12}{\ignorespaces Menu definisi simulasi \textit {Blade Element Method} pada QBlade.}}{50}{figure.caption.46}%
+\contentsline {figure}{\numberline {3.13}{\ignorespaces Pemodelan sistem pembangkit listrik dengan \textit {software} Simulink.}}{50}{figure.caption.47}%
+\contentsline {figure}{\numberline {3.14}{\ignorespaces Pemodelan \textit {wind turbine} dengan \textit {software} Simulink.}}{51}{figure.caption.48}%
+\contentsline {figure}{\numberline {3.15}{\ignorespaces Model kalkulasi daya \textit {wind turbine} dengan \textit {software} Simulink.}}{52}{figure.caption.49}%
+\contentsline {figure}{\numberline {3.16}{\ignorespaces Model kalkulasi daya \textit {mechanical} dengan \textit {software} Simulink.}}{53}{figure.caption.50}%
+\contentsline {figure}{\numberline {3.17}{\ignorespaces Model \textit {selector} koefisien daya dengan \textit {software} Simulink.}}{53}{figure.caption.51}%
+\contentsline {figure}{\numberline {3.18}{\ignorespaces Model \textit {tip speed ratio} dengan \textit {software} Simulink.}}{54}{figure.caption.52}%
+\contentsline {figure}{\numberline {3.19}{\ignorespaces Model transformasi Park pada \textit {software} Matlab/Simulink.}}{55}{figure.caption.53}%
+\contentsline {figure}{\numberline {3.20}{\ignorespaces Model invers transformasi Park pada \textit {software} Matlab/Simulink.}}{55}{figure.caption.54}%
+\contentsline {figure}{\numberline {3.21}{\ignorespaces Model persamaan diferensial untuk $I_d$ dengan Matlab/Simulink.}}{55}{figure.caption.55}%
+\contentsline {figure}{\numberline {3.22}{\ignorespaces Model persamaan diferensial untuk $I_q$ dengan Matlab/Simulink.}}{56}{figure.caption.56}%
+\contentsline {figure}{\numberline {3.23}{\ignorespaces Model torsi elektrik pada \textit {software} Matlab/Simulink.}}{56}{figure.caption.57}%
+\contentsline {figure}{\numberline {3.24}{\ignorespaces Model \textit {output} kecepatan sudut dan posisi sudut pada \textit {software} Matlab/Simulink.}}{57}{figure.caption.58}%
+\contentsline {figure}{\numberline {3.25}{\ignorespaces Model PMSG pada \textit {software} Matlab/Simulink.}}{58}{figure.caption.59}%
+\contentsline {figure}{\numberline {3.26}{\ignorespaces Alur penelitian dari awal sampai akhir.}}{59}{figure.caption.60}%
+\contentsline {figure}{\numberline {3.27}{\ignorespaces Alur penelitian tahap studi pustaka dan pegumpulan data.}}{59}{figure.caption.61}%
+\contentsline {figure}{\numberline {3.28}{\ignorespaces Alur penelitian tahap studi pustaka dan pegumpulan data.}}{60}{figure.caption.62}%
+\contentsline {figure}{\numberline {3.29}{\ignorespaces Alur penelitian tahap perhitungan koefisien daya.}}{61}{figure.caption.63}%
+\contentsline {figure}{\numberline {3.30}{\ignorespaces Alur penelitian tahap pembuatan model dan simulasi pada \textit {software} Simulink.}}{62}{figure.caption.64}%
+\contentsline {figure}{\numberline {3.31}{\ignorespaces Alur penelitian tahap perbandingan analisis performa kelima \textit {blade}.}}{62}{figure.caption.65}%
+\contentsline {figure}{\numberline {3.32}{\ignorespaces Alur penulisan laporan akhir dan pembuatan makalah.}}{63}{figure.caption.66}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {4.1}{\ignorespaces Grafik kecepatan angin di PLTH Pantai Baru pada ketinggian 10 meter.}}{70}{figure.caption.68}%
+\contentsline {figure}{\numberline {4.2}{\ignorespaces Grafik distribusi Weibull kecepatan angin di PLTB Pantai Baru.}}{71}{figure.caption.69}%
+\contentsline {figure}{\numberline {4.3}{\ignorespaces Grafik potensi energi bayu di PLTH Pantai Baru pada ketinggian 10 meter.}}{72}{figure.caption.70}%
+\contentsline {figure}{\numberline {4.4}{\ignorespaces Grafik kecepatan angin di PLTH Pantai Baru pada ketinggian 15 meter.}}{73}{figure.caption.71}%
+\contentsline {figure}{\numberline {4.5}{\ignorespaces Grafik potensi energi bayu di PLTB Pantai Baru pada ketinggian 15 meter.}}{73}{figure.caption.72}%
+\contentsline {figure}{\numberline {4.6}{\ignorespaces Model Koefisien dengan simulasi berbasis metode \textit {blade element momentum}}}{74}{figure.caption.73}%
+\contentsline {figure}{\numberline {4.7}{\ignorespaces \textit {Input} sistem berupa \textit {unit step} kecepatan angin pada variasi 0 m/s sampai 20 m/s.}}{76}{figure.caption.74}%
+\contentsline {figure}{\numberline {4.8}{\ignorespaces \textit {Input} sistem berupa \textit {unit step} kecepatan angin pada satu kecepatan angin.}}{76}{figure.caption.75}%
+\contentsline {figure}{\numberline {4.9}{\ignorespaces Respon sistem terhadap \textit {input} berupa torsi generator pada variasi kecepatan angin.}}{77}{figure.caption.76}%
+\contentsline {figure}{\numberline {4.10}{\ignorespaces Respon sistem terhadap \textit {input} berupa torsi generator pada satu kecepatan angin.}}{77}{figure.caption.77}%
+\contentsline {figure}{\numberline {4.11}{\ignorespaces Respon sistem berupa \textit {tip speed ratio} pada variasi kecepatan angin.}}{78}{figure.caption.78}%
+\contentsline {figure}{\numberline {4.12}{\ignorespaces Respon sistem berupa \textit {tip speed ratio} pada satu kecepatan angin.}}{78}{figure.caption.79}%
+\contentsline {figure}{\numberline {4.13}{\ignorespaces Respon sistem berupa kecepatan sudut generator terhadap variasi kecepatan angin.}}{78}{figure.caption.80}%
+\contentsline {figure}{\numberline {4.14}{\ignorespaces Respon sistem berupa kecepatan sudut generator terhadap satu kecepatan angin.}}{79}{figure.caption.81}%
+\contentsline {figure}{\numberline {4.15}{\ignorespaces Respon sistem berupa tegangan tiga fase terhadap variasi kecepatan angin.}}{79}{figure.caption.82}%
+\contentsline {figure}{\numberline {4.16}{\ignorespaces Respon sistem berupa tegangan tiga fase pada satu kecepatan angin.}}{80}{figure.caption.83}%
+\contentsline {figure}{\numberline {4.17}{\ignorespaces Respon sistem berupa arus tiga fase terhadap variasi kecepatan angin.}}{80}{figure.caption.84}%
+\contentsline {figure}{\numberline {4.18}{\ignorespaces Respon sistem berupa arus tiga fase pada satu kecepatan angin.}}{82}{figure.caption.85}%
+\contentsline {figure}{\numberline {4.19}{\ignorespaces Nilai daya keluaran yang dihasilkan oleh sistem terhadap variasi kecepatan angin.}}{82}{figure.caption.86}%
+\contentsline {figure}{\numberline {4.20}{\ignorespaces Nilai daya keluaran yang dihasilkan oleh sistem pada satu kecepatan angin.}}{83}{figure.caption.87}%
+\contentsline {figure}{\numberline {4.21}{\ignorespaces Kurva daya yang dihasilkan untuk masing-masing \textit {airfoil} \textit {blade}.}}{83}{figure.caption.88}%
+\contentsline {figure}{\numberline {4.22}{\ignorespaces Perbandingan total produksi energi listrik dari tahun 2019 hingga 2023 dari kelima \textit {airfoil} untuk sistem \textit {single wind turbine}.}}{84}{figure.caption.89}%
+\contentsline {figure}{\numberline {4.23}{\ignorespaces Perbandingan produksi energi listrik untuk \textit {single wind turbine} dari kelima \textit {airfoil} tahun 2019 hingga 2023.}}{84}{figure.caption.90}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {1}{\ignorespaces Produksi energi listrik untuk \textit {single} \textit {wind turbine} dengan \textit {airfoil}}}{L-1}{figure.caption.95}%
+\contentsline {figure}{\numberline {2}{\ignorespaces Produksi energi listrik untuk \textit {single} \textit {wind turbine} dengan \textit {airfoil} NREL S833.}}{L-1}{figure.caption.96}%
+\contentsline {figure}{\numberline {3}{\ignorespaces Produksi energi listrik untuk \textit {single} \textit {wind turbine} dengan \textit {airfoil} SD7062.}}{L-2}{figure.caption.97}%
+\contentsline {figure}{\numberline {4}{\ignorespaces Produksi energi listrik untuk \textit {single} \textit {wind turbine} dengan \textit {airfoil} SG6043.}}{L-2}{figure.caption.98}%
+\contentsline {figure}{\numberline {5}{\ignorespaces Produksi energi listrik untuk \textit {single} \textit {wind turbine} dengan \textit {airfoil} S1210.}}{L-2}{figure.caption.99}%
+\contentsline {figure}{\numberline {6}{\ignorespaces Perbandingan produksi energi listrik untuk \textit {single} \textit {wind turbine} dari kelima \textit {airfoil}.}}{L-3}{figure.caption.100}%
+\contentsline {figure}{\numberline {7}{\ignorespaces Produksi energi listrik untuk \textit {wind farm} dengan \textit {airfoil}}}{L-3}{figure.caption.101}%
+\contentsline {figure}{\numberline {8}{\ignorespaces Produksi energi listrik untuk \textit {wind farm} dengan \textit {airfoil} NREL S833.}}{L-3}{figure.caption.102}%
+\contentsline {figure}{\numberline {9}{\ignorespaces Produksi energi listrik untuk \textit {wind farm} dengan \textit {airfoil} SD7062.}}{L-4}{figure.caption.103}%
+\contentsline {figure}{\numberline {10}{\ignorespaces Produksi energi listrik untuk \textit {wind farm} dengan \textit {airfoil} SG6043.}}{L-4}{figure.caption.104}%
+\contentsline {figure}{\numberline {11}{\ignorespaces Produksi energi listrik untuk \textit {wind farm} dengan \textit {airfoil} S1210.}}{L-4}{figure.caption.105}%
+\contentsline {figure}{\numberline {12}{\ignorespaces Perbandingan produksi energi listrik untuk \textit {wind farm} dari kelima \textit {airfoil}.}}{L-5}{figure.caption.106}%

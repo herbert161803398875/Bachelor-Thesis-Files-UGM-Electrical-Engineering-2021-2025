@@ -1,0 +1,205 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%  Filename: thesis_template.tex
+%%%  ---
+%%%  Template for Master Thesis at DTETI UGM   		
+%%%  Created using thesisdtetiugm.cls
+%%%  --- 
+%%%  Written by Canggih Puspo Wibowo
+%%%  [canggihpw@gmail.com]
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%% Use option "bahasa" or "english" 
+%%    to change the basic language used
+%% User option "bachelor", "master", or "doctoral"
+%% 	  to change the degree
+% \documentclass[<bachelor/master/doctoral>,<bahasa/english>]{thesisdtetiugm}
+\documentclass[bachelor,bahasa]{thesisdtetiugm}
+%======================================
+% Information Input
+%======================================
+% Input author's name and ID number
+\author{YUSRON IZZA FARADISA}{20/456106/TK/50236}
+% Input the thesis' title
+\title{Title Not be Made Yet}
+% Program and the head of the program
+\program{Teknik Elektro}{Dr.Eng. Ir. Adha Imam Cahyadi, S.T., M.Eng., IPM.}{197911022008121000}
+% Name of department head and NIP
+\departmenthead{Prof. Ir. Hanung Adi Nugroho, S.T., M.E., Ph.D., IPM., SMIEEE.}{197802242002121001}
+\major{Electrical Engineering}
+\yearsubmit{2024}
+\examdate{17 Agustus 2024}
+% Name of thesis supervisors/promotors
+\addsupervisor{Harry Prabowo, S.T., M.T.}{197510082002121003}
+\addsupervisor{Prof. Dr. Ir. Sasongko Pramono Hadi, DEA}{195312271980031007}
+%\addsupervisor{<<Supervisor 3>>}{<<NIP>>}
+% Name of examiners
+%\addexaminer{<<Examiner 1>>}{<<NIP 1>>}
+%\addexaminer{<<Examiner 2>>}{<<NIP 2>>}
+%\addexaminer{<<Examiner 3>>}{<<NIP 3>>}
+%\addexaminer{<<Examiner 4>>}{<<NIP 4>>}
+%\addexaminer{<<Examiner 5>>}{<<NIP 5>>}
+%\addexaminer{<<Examiner 6>>}{<<NIP 6>>}
+%\addexaminer{<<Examiner 7>>}{<<NIP 7>>}
+%\addexaminer{<<Examiner 8>>}{<<NIP 8>>}
+%\addexaminer{<<Examiner 9>>}{<<NIP 9>>}
+
+%======================================
+
+% correct bad hyphenation here [example]
+% \babelhyphenation[<<english/bahasa>>]{op-tical net-works semi-conduc-tor}
+%% Uncomment block of code below to disable hyphenation
+%\tolerance=1
+%\emergencystretch=\maxdimen
+%\hyphenpenalty=10000
+%\hbadness=10000
+\usepackage{pdfpages}
+\usepackage{lscape}
+\usepackage{pdflscape}
+\usepackage{geometry}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage[table]{xcolor}
+
+\begin{document}
+%======================================
+% Create cover etc
+%======================================
+
+%---- COVER ----
+%\printcover{sample/logougm.png}{Pendadaran/Tesis/Ringkasan Tesis*}
+\printcover{assets/logougm.png}{Bachelor}
+% *Choose one
+
+%---- ENDORSEMENT PAGE ----
+\cleardoublepage \phantomsection
+% Select endorsement page type. If you want to use your own PDF file,  
+% 	use \printendorsementpdf, or if you want to use JPG file, use 
+% 	\printendorsementjpg. Otherwise, use \printendorsement.
+% 	Choose one only. Comment out unused command(s).
+
+% \printendorsement
+\printendorsementpdf{contents/pengesahan.pdf}
+\cleardoublepage \phantomsection
+\pdfbookmark{HALAMAN PENGESAHAN PENGUJI}{HALAMAN PENGESAHAN PENGUJI}
+\printendorsementpdfwithouttoc{contents/penguji.pdf}
+%\printendorsementjpg{sample/scanned-endorsement.jpg}
+
+%---- STATEMENT PAGE ----
+\cleardoublepage \phantomsection
+% Select statement page type. If you want to use your own PDF file, use
+%   \chapterstatementpdf{<your *.pdf file path>}, or if you want to use JPG
+%   file, use \chapterstatementjpg{<your *.jpg file path>}.  Otherwise, use
+%   \chapterstatement{contents/statement/statement}. Choose one only. Comment
+%   out unused command(s).
+
+\cleardoublepage \phantomsection
+%\chapterstatement{contents/statement/statement}
+\chapterstatementpdf{contents/spbp.pdf}
+% \chapterstatementjpg{contents/statement/statement.jpg}
+
+
+
+%---- DEDICATION PAGE ----
+\cleardoublepage \phantomsection
+
+\cleardoublepage \phantomsection
+\chapterdedication{contents/dedication/dedication}
+
+%---- STATEMENT PAGE ----
+% Select statement page type. If you want to use your own JPG file,  
+%	use \chapterstatementjpg{<your *.jpg file path>}. Otherwise, 
+%	use \chapterstatement{contents/statement/statement}.
+%	Choose one only. Comment out unused command(s).
+
+%---- PREFACE PAGE ----
+\cleardoublepage \phantomsection
+\chapterpreface{contents/preface/preface}
+
+%======================================
+% Create Table of Contents, List of Figures, List of Tables
+% <Do not change this part>
+%======================================
+\cleardoublepage \phantomsection
+\thetoc
+\onehalfspacing
+\tableofcontents
+\singlespacing
+\cleardoublepage \phantomsection
+\thelot
+\listoftables
+\cleardoublepage \phantomsection
+\thelof
+\listoffigures
+
+%======================================
+
+%---- NOMENCLATURE PAGE ----
+\cleardoublepage \phantomsection
+\chapternomenclature{contents/nomenclature/nomenclature}
+
+%---- INTISARI PAGE----
+\cleardoublepage \phantomsection
+\chapterintisari{contents/abstract/intisari}
+
+%---- ABSTRACT PAGE----
+\cleardoublepage \phantomsection
+\chapterabstract{contents/abstract/abstract}
+
+
+%======================================
+
+
+
+%======================================
+%  MAIN TEXT
+%======================================
+\startmain
+% You can change 
+%    the filename and location of the files inputted
+\cleardoublepage \phantomsection
+\include{contents/chapter-1/chapter-1}
+\cleardoublepage \phantomsection
+\include{contents/chapter-2/chapter-2}
+\cleardoublepage \phantomsection
+\include{contents/chapter-3/chapter-3}
+\cleardoublepage \phantomsection
+\include{contents/chapter-4/chapter-4}
+\cleardoublepage \phantomsection
+\include{contents/chapter-5/chapter-5}
+
+%======================================
+
+%======================================
+%  References
+%======================================
+\cleardoublepage \phantomsection
+\thereferences
+% You can change 
+%    the filename and location of the files inputted
+\bibliography{references}
+
+%Hapus bagian di bawah setelah tidak diperlukan
+% \begin{center}
+% 	\textcolor{red}{
+% 	Catatan: Daftar pustaka adalah apa yang dirujuk atau disitasi, bukan apa yang telah dibaca, jika tidak ada dalam sitasi maka tidak perlu dituliskan dalam daftar pustaka.}
+% \end{center}
+
+%======================================
+
+%======================================
+%  Appendix
+%======================================
+% You can change 
+%    the filename and location of the files inputted
+%    use \chapterappendix for the first page of the appendix
+%    use \chapterappendixadd for the next page
+
+\appendix
+
+\cleardoublepage \phantomsection
+\chapterappendix{contents/appendix/appendix-isi-lampiran}
+\chapterappendixadd{contents/appendix/appendix-code}
+
+%======================================
+
+\end{document}

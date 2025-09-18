@@ -1,0 +1,449 @@
+\chapter{Hasil dan Pembahasan}
+
+Penelitian ini dilakukan untuk memberikan hasil analisis terhadap sistem Pembangkit listrik Tenaga Bayu di Pantai Baru, Bantul, Darah Iistimewa Yogyakarta. Penelitian ini menghasilkan beberapa kajian yang disebutkan pada poin poin berikut ini:
+
+\begin{enumerate}
+\item Mengetahui cara menghitung potensi energi bayu di daerah sekitar PLTH Pantai Baru.
+\item Mengetahui cara menghitung performa \textit{airfoil} pada \textit{blade} dengan menggunakan simulasi berbasis \textit{Blade Element Momentum}?
+\item Mengetahui cara memodelkan sistem \textit{wind turbine}.
+\item Mengetahui cara menghitung produksi energi listrik pada sistem \textit{wind turbine}.
+\item Mengetahui pengaruh perbedaan \textit{airfoil} pada \textit{blade} terhadap produksi energi listrik dan performa \textit{wind turbine}.
+\end{enumerate}
+
+\section{\textit{Overview} Pembangkit Listrik Tenaga Bayu di PLTH Pantai Baru}
+
+PLTH Pantai Baru memiliki dua pembangkit, yaitu tenaga bayu dan tenaga angin. PLTB di pembangkit ini memiliki jumah \textit{wind turbine} sebanyak 20 unit dengan masing-masing kapasitas pembangkitan sebesar 1000 watt sehingga total kapasitas pembangkitan sebesar 20.000 watt. Spesifikasi lengkap mengenai PLTB di PLTH pantai baru ditampilkan pada tabel \ref{Tab: spesifikasi plth wt pantai baru}.
+
+\begin{longtable}{|c|c|c|}
+\caption{Spesifikasi \textit{wind turbine} \textit{existing} untuk pemodelan}
+\label{Tab: spesifikasi plth wt pantai baru}\\
+\hline
+Nomor&Parameter&Spesifikasi\\ \hline
+\endhead
+1 & Tipe 						& HAWT         \\ \hline
+2 & Daya Maksimal				& 1 $kW$       \\ \hline
+3 & Jari-jari \textit{blade}	& 1,35 $m$     \\ \hline
+4 & \textit{Swept Area	} 				& 7,42 $m^2$   \\ \hline
+5 & \textit{Cut in speed}				& 3 $m/s$      \\ \hline
+6 & \textit{Cut off speed}				& 12 $m/$s     \\ \hline
+7 & Sistem Tegangan 			& 240 \textit{V}, \textit{Off-grid}  \\ \hline
+8 & Tipe tower 				    & \textit{Lattice}   \\ \hline
+9 & Tinggi tower				& 15 \textit{m}      \\ \hline
+10 & \textit{Blade material}				& Polyester resin reinforced \\ \hline
+11 & \textit{Controller} 				& Off-grid, \textit{manual break} \\ \hline
+\end{longtable}
+
+\begin{longtable}{|c|l|c|}
+\caption{Spesifikasi Wind Charge Controller}
+\label{Tab: spesifikasi wcc}\\
+\hline
+No. & Parameter & Nilai \\ \hline
+\endhead
+1 & Jumlah & 4 Unit \\ \hline
+2 & Rated Batteries Voltage & 240 V \\ \hline
+3 & Over - Charge Voltage & 288 V \\ \hline
+4 & Over – Charge Recovery Voltage (V) & 264 V \\ \hline
+5 & Float Charge Voltage (V) & 274 V \\ \hline
+6 & Time Delay to Cut-Off Charge & 60 Detik \\ \hline
+7 & Time Delay to Charge Recovery & 10 Menit \\ \hline
+8 & Dump-Load Power & 5 kW \\ \hline
+9 & Rated Dump-Load Voltage & 240 V \\ \hline
+\end{longtable}
+
+\begin{longtable}[c]{|cll|}
+\caption{Spesifikasi baterai sistem 240 V}
+\label{Tab: spesifikasi baterai sistem 240}\\
+\hline
+\multicolumn{1}{|c|}{No.} & \multicolumn{1}{l|}{Parameter} & Nilai \\ \hline
+\endhead
+%
+\multicolumn{1}{|c|}{1} & \multicolumn{1}{l|}{Jumlah} & 40 Unit \\ \hline
+\multicolumn{3}{|c|}{Spesifikasi Perunit} \\ \hline
+\multicolumn{1}{|c|}{2} & \multicolumn{1}{l|}{Tegangan} & 12 V \\ \hline
+\multicolumn{1}{|c|}{3} & \multicolumn{1}{l|}{Kapasitas} & 200 Ah \\ \hline
+\multicolumn{3}{|c|}{Sistem Penyusunan} \\ \hline
+\multicolumn{1}{|c|}{4} & \multicolumn{1}{l|}{Rangkaian Seri} & 20 Unit \\ \hline
+\multicolumn{1}{|c|}{5} & \multicolumn{1}{l|}{Rangkaian Paralel} & 2 Unit \\ \hline
+\end{longtable}
+
+\begin{longtable}{|c|c|c|}
+\caption{Spesifikasi inverter 5kW sistem 240 V}
+\label{Tab: spesifikasi inverter sistem 240}\\
+\hline
+Nomor&Parameter&Spesifikasi\\ \hline
+\endhead
+1 & Tipe 						& HAWT         \\ \hline
+\end{longtable}
+
+PLTH Pantai Baru terhubung ke lima grup beban utama yang masing-masing terhubung pada satu kWh meter. Grup beban tersebut di antaranya adalah peneranagan jalan umum atau (PJU), grup beban timur, grup beban tengah, grup beban barat, dan kantor. Penerangan jalan umum merupakan prasarana penerangan area wisata pantai baru yang menghubungkan penerangan di jalur lintas selatan, penerangan jalan menuju tempat wisata, dan penerangan di area sekitar tempat wisata. Grup beban timur, tengah, dan barat merupakan beban kelistrikan oleh toko para penjual dan rumah warga yang terdapat di area wisata Pantai Baru, sedangkan kantor merupakan tempat semua ruang kontrol kelistrikan yang mengoperasikan sistem PLTH Pantai Baru. Kelima jenis beban ini adalah beban yang terhubung dengan PLTH Pantai Baru dan sistem PLTH ini tidak terhubung dengan jaringan PLN (\textit{off-grid}). Fluktuasi beban harian nyata yang terhubung pada PLTH Pantai Baru ditampilkan oleh tabel \ref{tab: Profil Beban}. Data tersebut juga menunjukkan bahwa rata-rata beban harian tertinggi terjadi di Hari Sabtu dan Minggu. Hal ini sesuai dengan kecenderungan masyarakat untuk melakukan kunjungan wisata di akhir pekan. 
+
+\begin{longtable}[c]{|c|l|l|c|c|}
+\caption{Tabel Beban Mingguan PLTH Pantai Baru.}
+\label{tab: Profil Beban}\\
+\hline
+\textbf{No} & \textbf{Hari/Tanggal} & \textbf{Jenis Beban} & \textbf{Total Beban (kWh)} & \textbf{\begin{tabular}[c]{@{}c@{}}Total Beban \\ Harian (kWh)\end{tabular}} \\ \hline
+\endhead
+%
+\multirow{6}{*}{1} & \multirow{6}{*}{Sabtu, 1 Juli 2023} & Pompa Air & 6,8 & \multirow{6}{*}{47,4} \\ \cline{3-4}
+ &  & PJU & 6,2 &  \\ \cline{3-4}
+ &  & Grup Timur & 6,8 &  \\ \cline{3-4}
+ &  & Grup Tengah & 5,8 &  \\ \cline{3-4}
+ &  & Grup Barat & 14,9 &  \\ \cline{3-4}
+ &  & Kantor & 6,9 &  \\ \hline
+\multirow{6}{*}{2} & \multirow{6}{*}{Minggu, 2 Juli 2023} & Pompa Air & 7,3 & \multirow{6}{*}{55,7} \\ \cline{3-4}
+ &  & PJU & 5,9 &  \\ \cline{3-4}
+ &  & Grup Timur & 8,7 &  \\ \cline{3-4}
+ &  & Grup Tengah & 6,7 &  \\ \cline{3-4}
+ &  & Grup Barat & 19,3 &  \\ \cline{3-4}
+ &  & Kantor & 7,8 &  \\ \hline
+\multirow{6}{*}{3} & \multirow{6}{*}{Senin, 3 Juli 2023} & Pompa Air & 7 & \multirow{6}{*}{48,1} \\ \cline{3-4}
+ &  & PJU & 6 &  \\ \cline{3-4}
+ &  & Grup Timur & 7,4 &  \\ \cline{3-4}
+ &  & Grup Tengah & 5,9 &  \\ \cline{3-4}
+ &  & Grup Barat & 14,5 &  \\ \cline{3-4}
+ &  & Kantor & 7,3 &  \\ \hline
+\multirow{6}{*}{4} & \multirow{6}{*}{Selasa, 4 Juli 2023} & Pompa Air & 6,8 & \multirow{6}{*}{45,6} \\ \cline{3-4}
+ &  & PJU & 5,2 &  \\ \cline{3-4}
+ &  & Grup Timur & 6,5 &  \\ \cline{3-4}
+ &  & Grup Tengah & 5,5 &  \\ \cline{3-4}
+ &  & Grup Barat & 12,9 &  \\ \cline{3-4}
+ &  & Kantor & 8,7 &  \\ \hline
+\multirow{6}{*}{5} & \multirow{6}{*}{Rabu, 5 Juli 2023} & Pompa Air & 6,6 & \multirow{6}{*}{44,9} \\ \cline{3-4}
+ &  & PJU & 5,2 &  \\ \cline{3-4}
+ &  & Grup Beban Timur & 6,1 &  \\ \cline{3-4}
+ &  & Grup Beban Tengah & 5,3 &  \\ \cline{3-4}
+ &  & Grup Beban Barat & 13,4 &  \\ \cline{3-4}
+ &  & Kantor & 8,3 &  \\ \hline
+\multirow{6}{*}{6} & \multirow{6}{*}{Kamis, 6 Juli 2023} & Pompa Air & 5,8 & \multirow{6}{*}{38,7} \\ \cline{3-4}
+ &  & PJU & 2,2 &  \\ \cline{3-4}
+ &  & Grup Timur & 6,1 &  \\ \cline{3-4}
+ &  & Grup Tengah & 6,2 &  \\ \cline{3-4}
+ &  & Grup Barat & 12,5 &  \\ \cline{3-4}
+ &  & Kantor & 5,9 &  \\ \hline
+\multirow{6}{*}{7} & \multirow{6}{*}{Jumat, 7 Juli 2023} & Pompa Air & 6,8 & \multirow{6}{*}{33,9} \\ \cline{3-4}
+ &  & PJU & 0 &  \\ \cline{3-4}
+ &  & Grup Beban Timur & 5,7 &  \\ \cline{3-4}
+ &  & Grup Beban Tengah & 4,2 &  \\ \cline{3-4}
+ &  & Grup Beban Barat & 11,2 &  \\ \cline{3-4}
+ &  & Kantor & 6 &  \\ \hline
+\end{longtable}
+
+\section{Potensi Energi Bayu di Daerah Sekitar PLTB Pantai Baru}
+
+Bayu merupakan energi utama penggerak pada turbin angin yang kemudian digunakan untuk menggerakkan generator listrik. Turbin angin memanfaatkan energi kinetik dari angin untuk menghasilkan listrik melalui rotasi bilah-bilah turbin yang dihubungkan dengan generator. Proses ini memungkinkan konversi energi angin menjadi energi listrik yang dapat digunakan untuk memenuhi kebutuhan energi rumah tangga, industri, dan fasilitas lainnya. Salah satu metode yang sering digunakan untuk analisis potensi energi bayu adalah distribusi Weibull. Distribusi Weibull adalah alat statistik yang sangat berguna dalam menganalisis kecepatan angin karena kemampuannya untuk menggambarkan berbagai macam pola kecepatan angin di berbagai lokasi dengan tingkat akurasi yang tinggi.
+
+Hasil analisis ini sangat penting untuk perencanaan dan optimasi PLTB karena efisiensi turbin angin dan energi yang dihasilkan sangat bergantung pada profil kecepatan angin di lokasi PLTB tersebut. Pemahaman yang mendalam tentang distribusi kecepatan angin memungkinkan pengelola PLTB untuk membuat keputusan yang lebih baik terkait dengan desain dan operasi turbin angin, sehingga dapat memaksimalkan produksi energi dan meningkatkan efisiensi keseluruhan. Selain itu, dengan menganalisis data kecepatan angin menggunakan distribusi Weibull, pengelola dapat meramalkan performa turbin angin di masa mendatang, mengidentifikasi waktu pemeliharaan yang optimal, dan mengurangi risiko kerusakan yang disebabkan oleh kondisi angin ekstrem. Hal ini tidak hanya meningkatkan keuntungan ekonomi dari investasi dalam energi terbarukan tetapi juga berkontribusi pada stabilitas dan keberlanjutan pasokan energi.
+
+Analisis energi bayu dilakukan dengan analisis data kecepatan angin yang didapatkan dari NASA Prediction Of Worldwide Energy Resources (POWER). PLTB Pantai Baru terletak pada titik koordinat \textit{latitude} $-7.9892$ dan \textit{longitude} $110.2217$. Data didapatkan dalam rentang jam dengan rentang waktu 5 tahun, dimulai dari 1 Januari 2019 hingga 31 Desember 2023. Data yang didapatkan merupakan data kecepatan angin pada ketinggian 10m. Dengan dilakukan koreksi kerapatan udara dan kecepatan udara, maka didapatkan kecepatan angin pada ketinggian 15m (ketinggian \textit{hub}) dari \textit{wind turbine}.
+
+\subsection{Potensi Energi Angin Pada Ketinggian 10 Meter}
+
+Data yang didapatkan dari NASA POWER dapat langsung dilakukan pengolahan data. Grafik dibawah menunjukkan grafik kecepatan angin terhadap waktu. Sumbu X (horizontal) menunjukkan waktu dalam tahun, dengan rentang waktu dari 2019 hingga 2024, sumbu Y (vertikal) menunjukkan kecepatan angin dalam meter per detik (m/s), sedangkan garis horizontal putus-putus merah merupakan nilai rata-rata kecepatan angin selama periode yang ditampilkan.
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=14cm]{assets/chapter-4/grafik_angin.png}}
+\end{frame}
+\caption{Grafik kecepatan angin di PLTH Pantai Baru pada ketinggian 10 meter.}
+\label{Fig: Distribusi kecepatan angin di PLTB}
+\end{figure}
+
+Gambar \ref{Fig: Distribusi kecepatan angin di PLTB} menunjukkan hasil grafik kecepatan angin dalam waktu lima tahun terakhir. Data menunjukkan rata-rata kecepatan di lokasi objek penelitian berada pada nilai 4.14 m/s. Dari segi rata-rata kecepatan angin sebenarnya nilai ini kurang memiliki potensi yang baik. Pola yang mirip juga terlihat selama lima tahun terakhir dimana terdapat puncak dan lembah dari grafik. Periode dimana angin menunjukkan nilai yang tinggi terdapat pada pertengahan tahun sedangkan periode dimana angin menunjukkan nilai yang rendah terdapat di awal dan akhir tahun. Data juga menunjukkan terdapat beberapa puncak mencapai kecepatan angin di atas 8 m/s (abnormal). Kejadian angin kencang penting untuk diperhatikan dalam guna perencanaan operasi dan pemeliharaan PLTB karena angin kencang dapat mempengaruhi kinerja dan keamanan turbin angin.
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=12cm]{assets/chapter-4/distribusi_weibull.png}}
+\end{frame}
+\caption{Grafik distribusi Weibull kecepatan angin di PLTB Pantai Baru.}
+\label{Fig: Distribusi Weibull kecepatan angin di PLTB}
+\end{figure}
+
+Selanjutnya untuk mengetahui persebara kecepatan angin lebih jelas dapat dilakukan analisis dengan distribusi Weibull. Gambar \ref{Fig: Distribusi Weibull kecepatan angin di PLTB} merupakan distribusi Weibull dari kecepatan angin yang ada di PLTB Pantai Baru, Yogyakarta. Sumbu X menunjukkan kecepatan angin dalam meter per detik (m/s). Dari gambar dapat dilihat bahwa rentang kecepatan angin berkisar dari 0 m/s hingga kurang lebih 9 m/s. Sumbu Y menunjukkan probabilitas atau kepadatan distribusi kecepatan angin. Sumbu ini menunjukkan seberapa sering kecepatan angin tertentu muncul. Dari gambar tersebut menunjukkan bahwa puncak pada sekitar kurang dari 2 m/s yang menunjukkan bahwa kecepatan angin paling sering terjadi di sekitar nilai tersebut. Kecepatan ini adalah kecepatan angin yang paling umum atau paling sering terjadi di lokasi PLTB Pantai Baru. Distribusi Weibull sering digunakan untuk menggambarkan distribusi kecepatan angin karena bentuknya yang sedcara akurat dapat mengambarkan distribusi angin. Gambar ini berbentuk tidak terlalu curam baik sisi naik dan sisi turun. Hal ini berarti bahwa disrtibusi angin merata dan tidak terlalu didominasi pada suatu nilai tertentu. Gambar \ref{Fig: Distribusi Weibull kecepatan angin di PLTB} menunjukkan bahwa terdaoat lebih banyak kecepatan angin pada kecepatan rendah dibandingkan angin dengan kecepatan tinggi. 
+
+Tahap terakhir dalam menganalisis potensi energi bayu adalah dengan menggunakan persamaan daya pada turbin angin. Hasil ditunjukkan oleh gambar \ref{Fig: Potensi daya kecepatan angin di PLTB}. Sumbu X menunjukkan rentang waktu dalam tahun, sementara sumbu Y menunjukkan potensi daya dalam kilowatt (kW). Hasil analisis ini menunjukkan variasi daya angin yang dihasilkan oleh PLTB selama lima tahun terakhir. Garis putus-putus horizontal berwarna merah pada grafik ini menggambarkan nilai rata-rata potensi daya yang dihasilkan dan berada di sekitar 0,5 kW. Fluktuasi daya yang signifikan sangat terlihat sepanjang grafik ditujukan dengan beberapa puncak mencapai lebih dari 2 kW sejalan dengan adanya pola berulang kecepatan angin pada analisis sebelumnya antara periode awal tahun, pertengahan tahun, dan akhir tahun. Dapat diartikan bahwa kenaikan potensi daya listrik linier dengan kenaikan kecepatan angin pada daerah objek penelitian.
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=14cm]{assets/chapter-4/daya_power.png}}
+\end{frame}
+\caption{Grafik potensi energi bayu di PLTH Pantai Baru pada ketinggian 10 meter.}
+\label{Fig: Potensi daya kecepatan angin di PLTB}
+\end{figure}
+
+Pemahaman fluktuasi potensi energi yang dihasilkan pada gambar \ref{Fig: Potensi daya kecepatan angin di PLTB} sangat penting untuk perencanaan dan pengelolaan PLTB. Dengan analisis yang mendalam, pengelola PLTB dapat mengidentifikasi kapan waktu terbaik untuk pemeliharaan turbin angin dan mengoptimalkan produksi energi selama periode angin kencang. Selain itu, informasi ini juga dapat membantu dalam perencanaan jangka panjang dan pengembangan lebih lanjut dari proyek energi angin di lokasi tersebut.
+
+\subsection{Potensi Energi Angin Pada Ketinggian 15 Meter}
+
+Berdasarkan teori yang telah dijelaskan, diketahui bahwa ketinggian berpengaruh terhadap temperatur udara, kerapatan udara, dan juga kecepatan angin. Semakin tinggi lokasi, maka nilai temperatur udara semakin turun, kerapatan udara semakin naik, dan kecepatan angin juga meningkat. Dengan koreksi temperatur udara, kerapatan udara, dan kecepatan angin mengikuti persamaan pada persamaan \ref{eq: suhue equation} dan \ref{eq: barometric density equation}. Gambar \ref{Fig: Distribusi kecepatan angin 15m} menunjukkan grafik potensi angin pada ketinggian 15 meter. Terlihat bahwa setelah dilakukan koreksi data kecepatan angin,, didapat bahwa pada  ketinggian 15 meter, kecepatan angin mengalami peningkatan, meskpun tidak terlalu signifikan. Hasil perhitungan menunjukkan bahwa pada ketinggian 10 meter rata-rata kecepatan angin sebesar 4,14 m/s sedangkan pada ketinggian 5 meter diatasnya, yaitu 15 meter, perhitungan menunjukkan rata-rata kecepatan angin bernilai 4,39 m/s. Gambar \ref{Fig: Distribusi kecepatan angin 15m} menunjukkan grafik kecepatan angin pada periode waktu Januari 2019 hingga Desember 2023 setelah dilakukan kalkulasi koreksi kecepatan angin. 
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=12cm]{assets/chapter-4/analisis potensi/kecepatan angin 15m.png}}
+\end{frame}
+\caption{Grafik kecepatan angin di PLTH Pantai Baru pada ketinggian 15 meter.}
+\label{Fig: Distribusi kecepatan angin 15m}
+\end{figure}
+
+Perubahan kecepatan angin setelah perhitungan diatas juga berdampak pada potensi daya angin yang dimiliki. Gambar \ref{Fig: Distribusi daya angin 15m} menunjukkan grafik potensi daya angin dalam satuan kilowatt pada periode waktu tertentu. Pada gambar tersebut didapat bahwa nilai rata-rata potensi energi angin naik dari 0,34 kW menjadi 0,40 kW. Dengan melakukan perhitungan koreksi kecepatan angin, didapatlan nilai potensi daya angin sesuai dengan ketinggian \textit{wind turbine} di PLTH Pantai Baru. Dari perhitungan yang telah dilakukan juga dapat disimpulkan bahwa untuk mendapatkan potensi daya angin yang lebih besar dapat dilakukan dengan membangun \textit{wind turbine} dengan ketinggian yang lebih tinggi. Hal ini sejalan dengan persamaan yang menunjukkan bahwa pada ketinggian yang lebih tinggi terdapat peningkatan kecepatan angin yang cukup besar.
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=12cm]{assets/chapter-4/analisis potensi/potensi daya 15m.png}}
+\end{frame}
+\caption{Grafik potensi energi bayu di PLTB Pantai Baru pada ketinggian 15 meter.}
+\label{Fig: Distribusi daya angin 15m}
+\end{figure}
+
+\section{Performa \textit{Airfoil} Pada Desain \textit{Blade} Dengan Simulasi Berbasis Metode \textit{Blade Element Momentum}}
+
+Berdasarkan pemodelan yang telah dilakukan untuk masing-masing lima jenis \textit{blade}, maka dilakukan perhitungan dan simulasi berbasis \textit{blade element method} dengan bantuan \textit{software} QBlade. Hasil perhitungan dan simulasi kemudian dilakukan visualisasi untuk melihat karakteristik dan peforma \textit{blade} dengan tujuh jenis \textit{airfoil} yang berbeda tersebut. Ketujuh kurva nilai hasil perhitungan dengan \textit{blade element method} ditampilkan pada pembahasan berikutnya.
+
+Perhitungan performa \textit{blade} pertama dilakukan untuk \textit{airfoil} NACA 0012 dengan menggunakan parameter \textit{blade} pada metode \textit{optimum blade shape} dan ditunjukkan dengan tabel \ref{tab: Parameter NACA 0012} yang telah dihitung sebelumnya. Kurva koefisien daya ($C_p$) untuk \textit{airfoil} NACA 0012 ditunjukkan oleh gambar \ref{Fig: Cp using bem}. Gambar enunjukkan hubungan antara koefisien daya pada sumbu y dan \textit{tip speed ratio} ($\lambda$) pada sumbu x. Pada awal kurva, terlihat bahwa $C_p$ dimulai dari nol dan sedikit meningkat seiring bertambahnya nilai $\lambda$. Kurva diatas mencapai puncak pada nilai $\lambda$ = 6. Selanjutnya, koefisien daya mulai menurun tajam seiring bertambahnya nilai \textit{tip speed ratio} yang menunjukkan bahwa efisiensi \textit{airfoil} NACA 0012 menurun pada \textit{tip speed} yang lebih tinggi. Nilai puncak terdapat pada 0.27.
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=14cm]{assets/chapter-4/CP All.png}}
+\end{frame}
+\caption{Model Koefisien dengan simulasi berbasis metode \textit{blade element momentum}}
+\label{Fig: Cp using bem}
+\end{figure}
+
+Perhitungan performa kedua dilakukan pada \textit{airfoil} NREL S833 dengan cara yang sama, yaitu metode \textit{optimum blade shape} dengan menggunakan persamaan pada dengan \textit{platform} Google Colaboratory. Hasil dari setiap variabel yang dibutuhkan untuk simulasi bentuk \textit{airfoil} NREL S833 disajikan pada tabel \ref{tab: Parameter NRELS833}. Kurva koefisien daya ($C_p$) untuk \textit{airfoil} NREL S833 pada gambar \ref{Fig: Cp using bem} menunjukkan awal kurva, Cp mulai dari nol dan meningkat seiring bertambahnya nilai $\lambda$ dan mencapai puncak untuk nilai $\lambda$ = 5.5 hingga 6 dengan nilai koefisien daya 0.3. Setelah mencapai puncak ini, koefisien daya mulai menurun tajam seiring bertambahnya \textit{tip speed ratio}, menunjukkan bahwa efisiensi airfoil NREL S833 menurun pada kecepatan ujung yang lebih tinggi.
+
+Perhitugan ketiga dilakukan dengan cara yang sama dengan cara sebelumnya. Kurva koefisien daya ($C_p$) untuk \textit{airfoil} SD7062 pada gambar \ref{Fig: Cp using bem} menunjukkan hubungan antara koefisien daya pada sumbu y dan \textit{tip speed ratio} ($\lambda$). Pada kurva ini, nilai $C_p$ dimulai dari nol dan meningkat secara bertahap seiring dengan peningkatan $\lambda$. Nilai $C_p$ mencapai puncak pada nilai $\lambda$ 7 sampai 8 dengan nilai maksimal 0.42. Setelah mencapai puncak, $C_p$ menurun secara bertahap dengan peningkatan $\lambda$. Terlihat penurunan nilai $C_p$ tidak terlalu tajam dibandingkan dengan airfoil NACA 0012 dan NREL S833. SD7062 memiliki efisiensi yang lebih tinggi pada kecepatan \textit{tip speed} yang tinggi dengan nilai Cp yang tinggi dan rentang \textit{tip speed ratio} optimal yang lebar. Hal ini menunjukkan bahwa SD7062 lebih efisien dan cocok untuk aplikasi di mana efisiensi pada kecepatan tinggi sangat diperlukan. Secara keseluruhan, SD7062 menunjukkan kinerja aerodinamika yang lebih baik dibandingkan dengan NACA 0012, NACA 4412, dan NREL S833. Jenis \textit{airfoil} ini baik untuk aplikasi \textit{wind turbine} dengan kecepatan rotasi yang tinggi.
+
+Perhitugan keempat dilakukan dengan cara yang sama dengan cara sebelumnya. Kurva koefisien daya ($C_p$) untuk \textit{airfoil} SG6043 pada gambar \ref{Fig: Cp using bem} menunjukkan hubungan antara koefisien daya pada sumbu y dan \textit{tip speed ratio} ($\lambda$). Pada kurva ini, nilai $C_p$ dimulai dari nol dan meningkat secara bertahap seiring dengan peningkatan $\lambda$. Airfoil ini menunjukkan performa yang stabil dan dapat diandalkan dalam rentang $\lambda$ yang lebih luas. Grafik ini menunjukkan bahwa $C_p$ untuk SG6043 meningkat secara bertahap hingga mencapai puncak sekitar 0.35 pada nilai $\lambda=6.5$. Setelah mencapai nilai puncak, $C_p$ menurun secara perlahan. \textit{Airfoil} ini mengalami penurunan yang lebih lambat dibandingkan dengan \textit{airfoil} lainnya dan menjadi negatif pada $\lambda$ sekitar 12. Grafik ini menunjukkan bahwa \textit{airfoil} SG6043 memiliki efisiensi yang baik dan stabil dalam rentang kecepatan putar yang luas sehingga cocok untuk aplikasi di mana kecepatan angin bisa sangat bervariasi, dan kestabilan performa lebih diutamakan daripada efisiensi puncak.
+
+Perhitugan kelima dilakukan dengan cara yang sama dengan cara sebelumnya. Kurva koefisien daya ($C_p$) untuk \textit{airfoil} S1210 pada gambar \ref{Fig: Cp using bem} menunjukkan hubungan antara koefisien daya pada sumbu y dan \textit{tip speed ratio} ($\lambda$). Pada kurva ini, nilai $C_p$ dimulai dari nol dan meningkat secara bertahap seiring dengan peningkatan $\lambda$. Grafik ini menunjukkan bahwa $C_p$ untuk S1210 meningkat secara signifikan, mencapai puncak sekitar 0.38 pada $\lambda = 6$. $C_p$ maksimum ini adalah salah satu yang tertinggi di antara airfoil yang dibandingkan. Hal ini menunjukkan bahwa S1210 sangat efisien dalam menghasilkan daya pada \textit{Tip Speed Ratio} yang optimal. Setelah mencapai nilai puncak, $C_p$ menurun perlahan, tetapi masih tetap pada nilai positif hingga saat $\lambda = 13$, nilai $C_p$ turun menjadi negatif. Grafik menunjukkan bahwa S1210 tidak hanya sangat efisien, tetapi juga memiliki rentang operasional yang lebih luas sebelum mengalami penurunan performa yang signifikan. Hal ini membuat S1210 ideal untuk digunakan di turbin angin di lokasi dengan kecepatan angin yang bervariasi. Dapat disimpulkan juga bahwa S1210 adalah \textit{airfoil} yang dirancang untuk aplikasi dengan efisiensi energi adalah prioritas utama.
+
+\section{Hasil Simulasi Pemodelan Generator PMSG dan Sistem \textit{Wind Turbine}}
+
+Model yang telah dibuat dalam \textit{software} Matlab/Simulink kemudian dilakukan simulasi dengan asumsi \textit{input} kecepatan angin sebesar 6 m/s dan waktu simulasi selama 0.12 detik didapatkan hasil seperti pada gambar \ref{Fig: input sistem} sampai \ref{Fig: p generator}. Parameter yang di tampilkan merupakan respon sistem berupa \textit{input} sistem, daya yang dihasilkan, tegangan yang dihasilkan, arus yang dihasilkan, torsi generator, \textit{tip speed ratio}, kecepatan sudut generator, dan RPM generator.
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=14cm]{assets/chapter-4/varying/WS.jpg}}
+\end{frame}
+\caption{\textit{Input} sistem berupa \textit{unit step} kecepatan angin pada variasi 0 m/s sampai 20 m/s.}
+\label{Fig: input sistem variasi}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=14cm]{assets/chapter-4/system response/input.png}}
+\end{frame}
+\caption{\textit{Input} sistem berupa \textit{unit step} kecepatan angin pada satu kecepatan angin.}
+\label{Fig: input sistem satu}
+\end{figure}
+
+Gambar \ref{Fig: input sistem variasi} dan \ref{Fig: input sistem satu} merupakan \textit{input} sistem berupa \textit{unit step}. Gambar \ref{Fig: input sistem variasi} menunjukkan variasi kecepatan angin antara 0 m/s sampai 20 m/s, sedangkan pada gambar \ref{Fig: input sistem satu} menunjukkan \textit{input} sistem pada satu kecepatan waktu. Pada saat waktu $t=0$ sistem diberikan \textit{input} nilai kecepatan angin sebesar 0 m/s, kemudian pada waktu $t=0.04 s$ kecepatan angin berubah menjadi 6 m/s. Terlihat pada gambar tersebut bahwa dari gambar menunjukkan bentuk \textit{input} \textit{unit step} pada umumnya.
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=14cm]{assets/chapter-4/varying/TM.PNG}}
+\end{frame}
+\caption{Respon sistem terhadap \textit{input} berupa torsi generator pada variasi kecepatan angin.}
+\label{Fig: tm generator variasi}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=14cm]{assets/chapter-4/system response/tm.png}}
+\end{frame}
+\caption{Respon sistem terhadap \textit{input} berupa torsi generator pada satu kecepatan angin.}
+\label{Fig: tm generator satu}
+\end{figure}
+
+Gambar \ref{Fig: tm generator variasi} dan \ref{Fig: tm generator satu} sumbu y menggambarkan respon torsi (Nm) yang diterapkan pada generator ketika diberikan \textit{input} berupa kecepatan angin yang digunakan untuk memutar generator tersebut. Torsi motor diatas berupa gaya yang diterapkan pada poros generator untuk menggerakkannya dan menghasilkan energi listrik. Gambar \ref{Fig: tm generator satu} menunjukkan pada awal grafik, sebelum \textit{input} torsi motor diaplikasikan pada generator, torsi yang diterima oleh generator adalah nol yang menunjukkan bahwa motor belum memberikan gaya apapun untuk memutar poros generator. Ketika \textit{input} \textit{step} berupa torsi motor diberikan sekitar waktu 0,04 detik, grafik menunjukkan adanya lonjakan tajam pada nilai torsi. Ini menunjukkan bahwa generator secara tiba-tiba memberikan merespons gaya putar yang diterapkan oleh motor yang memicu peningkatan cepat pada torsi.
+
+Lonjakan ini adalah karakteristik dari respons transien ketika sistem bereaksi secara cepat terhadap perubahan pada \textit{input}. Puncak torsi yang terjadi menunjukkan titik di mana gaya putar dari motor mencapai maksimum hingga sistem bisa mencapai nominal torsi. Setelah mencapai puncak, torsi mulai menurun karena sistem sudah mencapai nilai untuk memutar generator. Terdapat osilasi kecil sebelum akhirnya torsi stabil pada nilai 5 Nm setelah 0,02 detik. Pada waktu setelah 0,06 detik, grafik menunjukkan bahwa sistem telah mencapai kondisi tunak (\textit{steady-state}), ditunjukkan oleh torsi yang diterima oleh generator menjadi konstan dan tidak lagi berubah.
+
+Kondisi \textit{steady-state} merupakan informasi penting dalam operasi generator karena menunjukkan bahwa sistem telah menyesuaikan terhadap \textit{input} yang diberikan dan dapat beroperasi dengan stabil dalam memutar poros generator secara konsisten untuk menghasilkan listrik. Gambar \ref{Fig: tm generator} memberikan gambaran bagaimana sistem mekanis dan elektrik bereaksi terhadap \textit{input} torsi motor (yang didapatkan dari kecepatan angin) yang menunjukkan respon transien untuk mencapai keadaan operasi stabil.
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=14cm]{assets/chapter-4/varying/TSR.PNG}}
+\end{frame}
+\caption{Respon sistem berupa \textit{tip speed ratio} pada variasi kecepatan angin.}
+\label{Fig: tsr sistem variasi}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=14cm]{assets/chapter-4/system response/tsr.png}}
+\end{frame}
+\caption{Respon sistem berupa \textit{tip speed ratio} pada satu kecepatan angin.}
+\label{Fig: tsr sistem satu}
+\end{figure}
+
+Gambar \ref{Fig: tsr sistem variasi} dan \ref{Fig: tsr sistem satu} menunjukkan grafik yang merepresentasikan perubahan \textit{Tip Speed Ratio} (TSR) terhadap waktu dalam sebuah sistem terhadap perubahan \textit{input}. Gambar \ref{Fig: tsr sistem satu} menunjukkan pada awal grafik, nilai TSR berada pada nilai 0, tetapi pada gambar terlihat justru lonjakan tinggi karena diakibatkan nilai awal kecepatan sudut 0 menyebabkan pembagian dengan 0 menghasilkan nilai tak hingga. Namun, pada sekitar waktu 0,04 detik terjadi kenaikan grafik dimana nilai TSR naik dan stabil di sekitar angka 15. Ini menunjukkan bahwa sistem berhasil menyesuaikan dengan kondisi perubahan kecepatan angin ke keadaan operasi yang stabil. Grafik ini secara keseluruhan menggambarkan respons transien dari sistem terhadap perubahan.
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=14cm]{assets/chapter-4/varying/WM.PNG}}
+\end{frame}
+\caption{Respon sistem berupa kecepatan sudut generator terhadap variasi kecepatan angin.}
+\label{Fig: omega generator variasi}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=14cm]{assets/chapter-4/system response/wm.png}}
+\end{frame}
+\caption{Respon sistem berupa kecepatan sudut generator terhadap satu kecepatan angin.}
+\label{Fig: omega generator satu}
+\end{figure}
+
+Gambar \ref{Fig: omega generator} menunjukkan respon kecepatan sudut generator ada awal grafik (0 detik hingga 0.04 detik), kecepatan sudut (Wm) berada di nol, menunjukkan bahwa generator berada dalam kondisi diam atau tidak ada perubahan kecepatan angin pada sistem. Pada sekitar 0.04 detik, terjadi perubahan pada kecepatan sudut, yang berarti generator mengalami suatu gangguan atau kondisi yang menyebabkan perubahan, yaitu dimana diberikan \textit{input} kecepatan angin. Setelah mengalami perubahan, kecepatan sudut perlahan menuju stabil pada suatu nilai konstan \textit{steady state}. Pada keadaan ini, torsi diterapkan pada generator, tidak ada torsi yang dihasilkan oleh mesin, akibatnya arah putaran generator dapat berbalik. Inversi arah putaran ini menyebabkan kecepatan sudut menjadi negatif.
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=14cm]{assets/chapter-4/varying/V.PNG}}
+\end{frame}
+\caption{Respon sistem berupa tegangan tiga fase terhadap variasi kecepatan angin.}
+\label{Fig: vabc generator variasi}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=14cm]{assets/chapter-4/system response/vabc.png}}
+\end{frame}
+\caption{Respon sistem berupa tegangan tiga fase pada satu kecepatan angin.}
+\label{Fig: vabc generator satu}
+\end{figure}
+
+Gambar \ref{Fig: vabc generator variasi} dan \ref{Fig: vabc generator satu} menunjukkan tegangan tiga fase (Vabc) yang dihasilkan generator, dengan tiga kurva yang mewakili masing-masing fase: fase 1 (hijau), fase 2 (biru), dan fase 3 (oranye). Pada awalnya, ketiga fase ini berada pada nol hingga waktu 0,04 detik, yang menandakan bahwa sistem dalam kondisi diam atau tidak ada torsi yang diterapkan. Setelah 0,04 detik, ketiga tegangan mulai berosilasi dengan pergeseran fase yang khas dari sistem tiga fase, di mana setiap kurva menunjukkan bentuk gelombang sinusoidal yang bergeser 120 derajat dari satu sama lain. Amplitudo dari tegangan ini mendekati ±5 volt untuk kecepatan angin 6 m/s.
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=14cm]{assets/chapter-4/varying/I.PNG}}
+\end{frame}
+\caption{Respon sistem berupa arus tiga fase terhadap variasi kecepatan angin.}
+\label{Fig: iabc generator variasi}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=14cm]{assets/chapter-4/system response/iabc.png}}
+\end{frame}
+\caption{Respon sistem berupa arus tiga fase pada satu kecepatan angin.}
+\label{Fig: iabc generator satu}
+\end{figure}
+
+Gambar \ref{Fig: iabc generator variasi} dan \ref{Fig: iabc generator satu} menggambarkan arus tiga fase (Iabc) dalam sistem yang sama, dengan fase 1 (hijau), fase 2 (biru), dan fase 3 (oranye). Seperti pada grafik tegangan \ref{Fig: iabc generator satu}, arus juga dimulai dari nol dan tetap nol hingga 0,04 detik. Setelah itu, arus mulai berosilasi dengan cara yang sama seperti tegangan, mengikuti pola sinusoidal. Perbedaan antara gambar ini dan grafik tegangan adalah bahwa amplitudo arus lebih tinggi, dengan fase 3 menunjukkan amplitudo negatif yang lebih besar daripada yang lain, mencapai hampir -10 A.
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=14cm]{assets/chapter-4/varying/P.jpg}}
+\end{frame}
+\caption{Nilai daya keluaran yang dihasilkan oleh sistem terhadap variasi kecepatan angin.}
+\label{Fig: p generator variasi}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=14cm]{assets/chapter-4/system response/power.png}}
+\end{frame}
+\caption{Nilai daya keluaran yang dihasilkan oleh sistem pada satu kecepatan angin.}
+\label{Fig: p generator satu}
+\end{figure}
+
+Gambar \ref{Fig: p generator variasi} dan \ref{Fig: p generator satu} menunjukkan daya yang dihasilkan oleh sistem seiring waktu. Pada awal gambar \ref{Fig: p generator satu}, daya berada pada nilai nol hingga sekitar 0,04 detik. Setelah itu, daya meningkat secara tajam dan mencapai nilai sekitar 70 hingga 80 unit, setelah itu daya stabil pada level ini hingga akhir periode simulasi. Gambar ini menunjukkan bahwa setelah sistem menerima kecepatan angin dan tegangan serta arus mulai berosilasi, daya yang dihasilkan oleh sistem mencapai kondisi stabil dengan efisiensi yang konstan. Peningkatan ini menunjukkan respons sistem yang baik terhadap perubahan kecepatan angin. Kestabilan daya menandakan bahwa sistem berhasil mencapai kondisi operasi yang diinginkan.
+
+\section{Produksi Energi Listrik Pada Sistem \textit{Wind Turbine}}
+
+Berdasarkan model yang telah dilakukan pada bagian sebelumnya, maka nilai estimasi daya listrik dapat diketahui. Dengan melakukan variasi pada kecepatan angin dan bentuk \textit{airfoil}, maka akan didapatkan variasi daya listrik keluaran yang bisa didapatkan. Nilai daya \textit{output} diambil dari nilai pada saat keadaan tunak/\textit{steady state} setelah sistem diberikan input \textit{step function} berupa kecepatan angin. Nilai untuk daya yang sikeluarkan sistem terhadap variasi kecepatan angin dan bentuk \textit{airfoil blade} ditampilkan pada tabel \ref{tab: Power curve table}.
+
+\begin{longtable}[c]{|c|ccccc|}
+\caption{Tabel daya listrik terhadap kecepatan angin dari keseluruhan \textit{blade}.}
+\label{tab: Power curve table}\\
+\hline
+\multirow{2}{*}{\begin{tabular}[c]{@{}c@{}}Kecepatan Angin \\ (m/s)\end{tabular}} & \multicolumn{5}{c|}{Daya   Listrik (watt)} \\ \cline{2-6} 
+ & \multicolumn{1}{c|}{NACA 0012} & \multicolumn{1}{c|}{NREL S833} & \multicolumn{1}{c|}{SD7062} & \multicolumn{1}{c|}{SG6043} & S1210 \\ \hline
+\endfirsthead
+%
+\endhead
+%
+1 & \multicolumn{1}{c|}{0,004} & \multicolumn{1}{c|}{0,001} & \multicolumn{1}{c|}{0,432} & \multicolumn{1}{c|}{0,070} & 0,334 \\ \hline
+2 & \multicolumn{1}{c|}{0,051} & \multicolumn{1}{c|}{0,015} & \multicolumn{1}{c|}{4,193} & \multicolumn{1}{c|}{3.639} & 3,142 \\ \hline
+3 & \multicolumn{1}{c|}{1,005} & \multicolumn{1}{c|}{0,069} & \multicolumn{1}{c|}{13,510} & \multicolumn{1}{c|}{10,150} & 9,023 \\ \hline
+4 & \multicolumn{1}{c|}{2,134} & \multicolumn{1}{c|}{17,631} & \multicolumn{1}{c|}{28,786} & \multicolumn{1}{c|}{20,026} & 18,463 \\ \hline
+5 & \multicolumn{1}{c|}{3,862} & \multicolumn{1}{c|}{28,769} & \multicolumn{1}{c|}{49,365} & \multicolumn{1}{c|}{33,167} & 31,758 \\ \hline
+6 & \multicolumn{1}{c|}{6,868} & \multicolumn{1}{c|}{42,205} & \multicolumn{1}{c|}{73,925} & \multicolumn{1}{c|}{48.843} & 47,740 \\ \hline
+7 & \multicolumn{1}{c|}{8,335} & \multicolumn{1}{c|}{57,624} & \multicolumn{1}{c|}{101,053} & \multicolumn{1}{c|}{66,679} & 65,815 \\ \hline
+8 & \multicolumn{1}{c|}{11,306} & \multicolumn{1}{c|}{74,874} & \multicolumn{1}{c|}{129,332} & \multicolumn{1}{c|}{86,206} & 85,021 \\ \hline
+9 & \multicolumn{1}{c|}{14,678} & \multicolumn{1}{c|}{92,850} & \multicolumn{1}{c|}{157,615} & \multicolumn{1}{c|}{106,713} & 105,085 \\ \hline
+10 & \multicolumn{1}{c|}{18,278} & \multicolumn{1}{c|}{111,709} & \multicolumn{1}{c|}{184,931} & \multicolumn{1}{c|}{127,529} & 125,597 \\ \hline
+11 & \multicolumn{1}{c|}{22,243} & \multicolumn{1}{c|}{130,859} & \multicolumn{1}{c|}{210,677} & \multicolumn{1}{c|}{148,271} & 146,110 \\ \hline
+12 & \multicolumn{1}{c|}{26,646} & \multicolumn{1}{c|}{149,531} & \multicolumn{1}{c|}{234,641} & \multicolumn{1}{c|}{168,657} & 166,338 \\ \hline
+13 & \multicolumn{1}{c|}{31,537} & \multicolumn{1}{c|}{167,845} & \multicolumn{1}{c|}{256,854} & \multicolumn{1}{c|}{188,340} & 185,940 \\ \hline
+14 & \multicolumn{1}{c|}{222,570} & \multicolumn{1}{c|}{185,717} & \multicolumn{1}{c|}{276,700} & \multicolumn{1}{c|}{207,070} & 204,737 \\ \hline
+15 & \multicolumn{1}{c|}{241,040} & \multicolumn{1}{c|}{202,886} & \multicolumn{1}{c|}{294,841} & \multicolumn{1}{c|}{224,904} & 222,705 \\ \hline
+16 & \multicolumn{1}{c|}{258,235} & \multicolumn{1}{c|}{219,275} & \multicolumn{1}{c|}{311,210} & \multicolumn{1}{c|}{241,648} & 239,585 \\ \hline
+17 & \multicolumn{1}{c|}{274,182} & \multicolumn{1}{c|}{234,812} & \multicolumn{1}{c|}{325,963} & \multicolumn{1}{c|}{257,398} & 255,511 \\ \hline
+18 & \multicolumn{1}{c|}{288,910} & \multicolumn{1}{c|}{249,641} & \multicolumn{1}{c|}{339,225} & \multicolumn{1}{c|}{272,110} & 270,395 \\ \hline
+19 & \multicolumn{1}{c|}{302,499} & \multicolumn{1}{c|}{263,488} & \multicolumn{1}{c|}{351,151} & \multicolumn{1}{c|}{285,905} & 284,161 \\ \hline
+20 & \multicolumn{1}{c|}{315,008} & \multicolumn{1}{c|}{276,485} & \multicolumn{1}{c|}{361,910} & \multicolumn{1}{c|}{298,678} & 296,977 \\ \hline
+\end{longtable}
+
+Dari tabel \ref{tab: Power curve table} terlihat bahwa daya \textit{output} sistem sangat beragam dan bervariasi terhadap perubahan kecepatan angin dan bentuk \textit{airfoil blade}. Pada kecepatan paling rendah, yaitu 1 m/s, \textit{airfoil} SD7062 dan S1210 memberikan nilai tertinggi, yaitu dengan nilai daya \textit{output} berurutan sebesar 0,432 dan 0,334 watt. Namun, pada kecepatan diatasnya, yaitu 2 m/s, tampak bahwa daya \textit{output} terbesar, berurutan diberikan oleh SD7062 dan SG6043 dengan nilai 4,193 dan 3,639 watt. Gambar \ref{Fig: Power curve image} menunjukkan tabel \ref{tab: Power curve table} secara grafis visual.
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=14cm]{assets/chapter-4/windpowerlib/power curve all.png}}
+\end{frame}
+\caption{Kurva daya yang dihasilkan untuk masing-masing \textit{airfoil} \textit{blade}.}
+\label{Fig: Power curve image}
+\end{figure}
+
+Gambar \ref{Fig: Power curve image} memperlihatkan sumbu x merupakan rentang kecepatan angin dan sumbu y adalah daya yang dihasilkan (watt). Terlihat bahwa pada kecepatan rendah, yaitu dari 0 m/s hingga 2,5 m/s, kelima \textit{airfoil} memberikan performa yang saling berhimpit. Akan tetapi, pada kecepatan yang lebih tinggi dari 2,5 m/s, terlihat performa dari masing-masing \textit{airfoil} sangat berbeda terutama SD7062 dengan NACA 0012. NACA 0012 memiliki performa yang kurang baik pada kecepatan angin rendah dibawah 13 m/s. Akan tetapi pada kecepatan angin yang lebih tinggi, yaitu diatas 13 m/s, NACA 0012 memiliki performa yang lebih baik daripada tiga \textit{airfoil} yang lain, yaitu NRL S833, SG6043, dan S1210.
+
+\section{Pengaruh Perbedaan Desain \textit{Blade} Terhadap Produksi Energi Listrik dan Performa \textit{Wind Turbine}}
+
+Berdasarkan tabel \ref{tab: Power curve table}, terlihat bahwa perbedaan desain \textit{blade} terutama dari bentuk \textit{airfoil} berdampak terhadap performa \textit{wind turbine} dan produksi energi listrik. Selain desain \textit{blade} memengaruhi efisiensi turbin angin dalam menangkap energi kinetik angin dan mengubahnya menjadi energi listrik, variasi dalam bentuk \textit{airfoil} dapat secara signifikan mempengaruhi performa aerodinamika \textit{blade} yang pada akhirnya berdampak pada kapasitas produksi energi. Pada pembahasan ini akan dilakukan analisis terhadap seberapa besar pengaruh \textit{airfoil} terhadap hasil produksi energi listrik dengan membandingkan total produksi listrik dari waktu ke waktu. 
+
+Gambar \ref{Fig: single naca00112} hingga \ref{Fig: single s1210} menunjukkan estimasi perskiraan produksi listrik dari masing-masing bentuk \textit{airfoil}. Sumbu x menunjukkan waktu dan sumbu y menunjukkan total produksi listrik dalam satuan kilowatt. Dari data tersebut dapat terlihat perbedaan produksi energi listrik dari masing-masing bentuk \textit{airfoil} memberikan nilai yang cukup berbeda. Garis merah putuhs-putus pada gambar menunjukkan rata-rata nilai produksi energi listrik tiap jam selama periode waktu awal tahun 2019 dan akhir tahun 2023. Dari hasil perhitungan didapatkan bahwa nilai rata-rata produksi energi listrik tiap jam untuk \textit{airfoil} NACA 0012 sebesar 0.679 Wh, NREL S833 sebesar 2,418 Wh, SD7062 sebesar 10,382 Wh, SG6043 sebesar 7,7033 Wh, dan S1210 sebesar 6,9539 Wh. Nilai rata-rata produksi energi listrik terbesar diberikan oleh \textit{airfoil} SD7052 dan terkecil diberikan oleh \textit{airfoil} NACA 0012. Gambar \ref{Fig: single naca00112} menunjukkan total produksi energi listrik pada \textit{single wind turbine} dengan \textit{airfoil} NACA 0012 dengan \textit{input} kecepatan angin. Data kecepatan angin merupakan kecepatan angin rata-rata dalam periode satu jam, sehingga nilai total produksi energi listrik dalam kkW dapat dilakukan dengan mengalikan nilai hasil produksi listrik dengan satu jam.
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=10cm]{assets/chapter-4/comparisson/comparison swt total.png}}
+\end{frame}
+\caption{Perbandingan total produksi energi listrik dari tahun 2019 hingga 2023 dari kelima \textit{airfoil} untuk sistem \textit{single wind turbine}.}
+\label{Fig: total 2019 2023 SWT}
+\end{figure}
+
+Gambar \ref{Fig: total 2019 2023 SWT} menunjukkan total energi listrik yang dihasilkan untuk tiap-tiap \textit{airfoil} dari tahun 2019 sampai 2023. Energi listrik yang dihasilkan merupakan untuk \textit{single wind turbine}. Dari grafik dapat terlihat perbandingan perbedaan yang signifikan di antara kelima \textit{airfoil}. Total energi listrik terbesar dihasilkan oleh \textit{airfoil} SD7062 sebesar 454.95 kWh, SG6043 sebesar 337.58 kWh, S1210 sebesar 304.74 kWh, NREL S833 sebesar 105.95 kWh, dan NACA 0012 sebesar 29.79 kWh. Dengan estimasi mengalikan produksi energi listrik masing-masing \textit{airfoil} dengan dua puluh (estimasi \textit{wind turbine} sebanyak dua puluh unit), maka dihasilkan total produksi energi listrik yang sangat signifikan di antara kelima \textit{airfoil}. Total energi listrik terbesar dihasilkan oleh \textit{airfoil} SD7062 sebesar 9,53 MWh, SG6043 sebesar 6,886 MWh, S1210 sebesar 6,322 MWh, NREL S833 sebesar 3,256 MWh, dan NACA 0012 sebesar 653.63 kWh.
+ 
+Gambar \ref{Fig: 2019 2023 All Single} menunjukkan total energi listrik yang dihasilkan untuk tiap-tiap \textit{airfoil} dan pada setiap tahun, antara tahun 2019 sampai tahun 2023. Gambar \ref{Fig: 2019 2023 All Single} menunjukkan energi listrik yang dihasilkan untuk \textit{single wind turbine}. Dari grafik dapat terlihat perbandingan perbedaan yang signifikan di antara kelima \textit{airfoil} dari setiap tahun.
+
+\begin{figure}[h]
+\centering
+\begin{frame}{\includegraphics[width=12cm]{assets/chapter-4/comparisson/comparison swt.png}}
+\end{frame}
+\caption{Perbandingan produksi energi listrik untuk \textit{single wind turbine} dari kelima \textit{airfoil} tahun 2019 hingga 2023.}
+\label{Fig: 2019 2023 All Single}
+\end{figure}
+
+Pada gambar \ref{Fig: 2019 2023 All Single}, terlihat perbandingan yang sangat jelas produksi listrik dari berbagai jenis \textit{airfoil}. Setiap tahunnya, \textit{airfoil} SD7062 secara konsisten menghasilkan listrik tertinggi dibandingkan jenis \textit{airfoil} lainnya yang mencapai lebih dari 100 kWh pada tahun 2019 dan 2023. \textit{Airfoil} SG6043 dan S1210 juga menunjukkan kinerja yang kuat, terutama di tahun 2023, dengan produksi listrik mendekati 80 kWh. Di sisi lain, \textit{airfoil} NACA0012 dan NRELS833 memiliki produksi yang paling rendah, dengan nilai yang relatif konsisten tetapi jauh di bawah jenis \textit{airfoil} lainnya.
+
+Untuk jumlah \textit{wind turbine} lebih dari satu, pada kasus PLTH Pantai Baru yang terdiri dari 20 \textit{wind turbine} didapat perbandingan produksi listrik dari berbagai \textit{airfoil} lebih besar. Jumlah produksi dapat diestimasi dengan mengalikan 20 kali hasil pada \textit{single wind turbine}. Perhitungan menunjukkan bahwa pada 20 \textit{wind turbine} hasil yang didapatkan lebih tinggi secara keseluruhan dibandingkan \textit{Single Wind Turbine}. \textit{Airfoil} SD7062 terus mendominasi dengan produksi yang mencapai lebih dari 2000 kWh pada tahun-tahun tertentu, terutama pada tahun 2019 dan 2023. \textit{Airfoil} SG6043 dan S1210 juga berkontribusi dengan signifikan, meskipun sedikit lebih rendah dari SD7062. NRELS833 menunjukkan peningkatan yang signifikan dibandingkan dengan grafik \textit{Single Wind Turbine}, menghasilkan hampir 1000 kWh di beberapa tahun, meskipun tetap berada di bawah \textit{airfoil} dominan lainnya. Gambar ini memperlihatkan bagaimana dalam skala yang lebih besar (\textit{Wind Farm}), produksi listrik dari setiap \textit{airfoil} meningkat drastis, dan menunjukkan efisiensi serta keunggulan performa \textit{airfoil} SD7062. Tabel \ref{tab:tabel produksi swt} menunjukkan hasil produksi energi listrik untuk masing-masing \textit{airfoil} pada tiap tahun dan perbandingannya pada (\textit{single wind turbine}.
+
+\begin{longtable}[c]{|c|ccccc|}
+\caption{Perbandingan produksi energi listrik dalam kWh dari kelima jenis \textit{airfoil} tahun 2019 hingga 2023 untuk \textit{single wind turbine}}
+\label{tab:tabel produksi swt}\\
+\hline
+\multirow{2}{*}{Tahun} & \multicolumn{5}{c|}{Produksi Energi Listrik (kWh)} \\ \cline{2-6} 
+ & \multicolumn{1}{c|}{NACA0012} & \multicolumn{1}{c|}{NRELS833} & \multicolumn{1}{c|}{SD7062} & \multicolumn{1}{c|}{SG6043} & S1210 \\ \hline
+\endfirsthead
+%
+\endhead
+%
+2019 & \multicolumn{1}{c|}{6,01} & \multicolumn{1}{c|}{21,57} & \multicolumn{1}{c|}{91,82} & \multicolumn{1}{c|}{68,13} & 61,49 \\ \hline
+2020 & \multicolumn{1}{c|}{6,90} & \multicolumn{1}{c|}{27,27} & \multicolumn{1}{c|}{101,79} & \multicolumn{1}{c|}{74,80} & 67,73 \\ \hline
+2021 & \multicolumn{1}{c|}{5,54} & \multicolumn{1}{c|}{18,12} & \multicolumn{1}{c|}{86,06} & \multicolumn{1}{c|}{64,21} & 57,84 \\ \hline
+2022 & \multicolumn{1}{c|}{5,37} & \multicolumn{1}{c|}{19,69} & \multicolumn{1}{c|}{83,71} & \multicolumn{1}{c|}{62,18} & 56,21 \\ \hline
+2023 & \multicolumn{1}{c|}{5,96} & \multicolumn{1}{c|}{19,31} & \multicolumn{1}{c|}{91,55} & \multicolumn{1}{c|}{68,25} & 61,45 \\ \hline
+Total & \multicolumn{1}{c|}{29,79} & \multicolumn{1}{c|}{105,95} & \multicolumn{1}{c|}{454,95} & \multicolumn{1}{c|}{337,58} & 304,74 \\ \hline
+\end{longtable}
+
+%\section{Perbandingan Hasil Penelitian dengan Hasil Terdahulu}

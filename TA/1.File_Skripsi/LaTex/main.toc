@@ -1,0 +1,97 @@
+\babel@toc {english}{}\relax 
+\babel@toc {bahasa}{}\relax 
+\contentsline {chapter}{HALAMAN PENGESAHAN}{i}{section*.1}%
+\contentsline {chapter}{PERNYATAAN BEBAS PLAGIASI}{iii}{section*.4}%
+\contentsline {chapter}{HALAMAN PERSEMBAHAN}{iv}{chapter*.7}%
+\contentsline {chapter}{KATA PENGANTAR}{vi}{Item.10}%
+\contentsline {chapter}{DAFTAR ISI}{vii}{section*.10}%
+\contentsline {chapter}{DAFTAR TABEL}{x}{section*.11}%
+\contentsline {chapter}{DAFTAR GAMBAR}{xi}{section*.12}%
+\contentsline {chapter}{DAFTAR SINGKATAN}{xiv}{chapter*.14}%
+\contentsline {chapter}{INTISARI}{xv}{chapter*.16}%
+\contentsline {chapter}{ABSTRACT}{xvi}{chapter*.18}%
+\contentsline {chapter}{\numberline {I}Pendahuluan}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Latar Belakang}{1}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Rumusan Masalah}{4}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Tujuan Penelitian}{5}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Batasan Penelitian}{5}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Manfaat Penelitian}{5}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Sistematika Penulisan}{6}{section.1.6}%
+\contentsline {chapter}{\numberline {II}Tinjauan Pustaka dan Dasar Teori}{7}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Tinjauan Pustaka}{7}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Dasar Teori}{10}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}Energi Baru Terbarukan}{10}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.2.2}Pembangkit Listrik Tenaga Bayu}{10}{subsection.2.2.2}%
+\contentsline {subsection}{\numberline {2.2.3}Karakteristik dan Ketersediaan Sumber Daya Angin}{12}{subsection.2.2.3}%
+\contentsline {subsubsection}{\numberline {2.2.3.1}Karakteristik Umum Sumber Daya Angin}{12}{subsubsection.2.2.3.1}%
+\contentsline {subsubsection}{\numberline {2.2.3.2}Karakteristik dari \textit {Atmospheric Boundary Layer}}{13}{subsubsection.2.2.3.2}%
+\contentsline {subsubsection}{\numberline {2.2.3.3}Analisis Data Angin dengan \textit {Weibull Distribution}}{16}{subsubsection.2.2.3.3}%
+\contentsline {subsubsection}{\numberline {2.2.3.4}Teori Momentum Satu Dimensi dan \textit {Betz Limit}}{17}{subsubsection.2.2.3.4}%
+\contentsline {subsubsection}{\numberline {2.2.3.5}Teori Dari \textit {Wing Section}}{18}{subsubsection.2.2.3.5}%
+\contentsline {subsubsection}{\numberline {2.2.3.6}Konsep Aerodinamika dan \textit {Airfoil}}{19}{subsubsection.2.2.3.6}%
+\contentsline {subsubsection}{\numberline {2.2.3.7}Desain \textit {Blade}}{20}{subsubsection.2.2.3.7}%
+\contentsline {subsubsection}{\numberline {2.2.3.8}Teori Momentum dan Teori \textit {Blade Element}}{20}{subsubsection.2.2.3.8}%
+\contentsline {subsection}{\numberline {2.2.4}Efek Udara Pada \textit {Blade}}{21}{subsection.2.2.4}%
+\contentsline {subsubsection}{\numberline {2.2.4.1}Koefisien \textit {Lift Force}, \textit {Drag Force}, dan Momen}{21}{subsubsection.2.2.4.1}%
+\contentsline {subsubsection}{\numberline {2.2.4.2}Representasi Koefisien Aerodinamika}{21}{subsubsection.2.2.4.2}%
+\contentsline {subsubsection}{\numberline {2.2.4.3}Definisi dan Terminoogi}{23}{subsubsection.2.2.4.3}%
+\contentsline {subsection}{\numberline {2.2.5}Klasifikasi \textit {Wind Turbine}}{25}{subsection.2.2.5}%
+\contentsline {subsubsection}{\numberline {2.2.5.1}\textit {Vertical Axis Wind Turbine}}{25}{subsubsection.2.2.5.1}%
+\contentsline {subsubsection}{\numberline {2.2.5.2}\textit {Horizontal Axis Wind Turbine}}{25}{subsubsection.2.2.5.2}%
+\contentsline {subsubsection}{\numberline {2.2.5.3}Perbandingan Tipe \textit {wind turbine}}{26}{subsubsection.2.2.5.3}%
+\contentsline {subsection}{\numberline {2.2.6}\textit {Dimensionless Number} (Bilangan Reynold)}{27}{subsection.2.2.6}%
+\contentsline {subsection}{\numberline {2.2.7}Analisis \textit {Computational Fluid Dynamics}}{28}{subsection.2.2.7}%
+\contentsline {subsection}{\numberline {2.2.8}Analisis \textit {Blade Element Momentum}}{28}{subsection.2.2.8}%
+\contentsline {subsection}{\numberline {2.2.9}Aspek Kelistrikan Pada Wind Turbine}{30}{subsection.2.2.9}%
+\contentsline {subsubsection}{\numberline {2.2.9.1}\textit {Power Transformer}}{30}{subsubsection.2.2.9.1}%
+\contentsline {subsubsection}{\numberline {2.2.9.2}Mesin Listrik (Generator dan Motor)}{31}{subsubsection.2.2.9.2}%
+\contentsline {subsubsection}{\numberline {2.2.9.3}Konverter Daya}{31}{subsubsection.2.2.9.3}%
+\contentsline {subsubsection}{\numberline {2.2.9.4}Komponen Kelistrikan Lainnya}{32}{subsubsection.2.2.9.4}%
+\contentsline {section}{\numberline {2.3}Analisis Perbandingan Metode}{34}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Pertanyaan Tugas Akhir}{35}{section.2.4}%
+\contentsline {chapter}{\numberline {III}Metode Penelitian}{37}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Alat dan Bahan Tugas Akhir}{37}{section.3.1}%
+\contentsline {subsection}{\numberline {3.1.1}Alat Tugas akhir}{37}{subsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.1.2}Bahan Tugas akhir}{37}{subsection.3.1.2}%
+\contentsline {section}{\numberline {3.2}Metode yang Digunakan}{38}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Analisis Potensi Energi Bayu di Daerah PLTH Pantai Baru}{38}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}Pemodelan \textit {Blade} dan Perhitungan Parameter \textit {Blade}}{39}{subsection.3.2.2}%
+\contentsline {subsubsection}{\numberline {3.2.2.1}NACA 0012}{40}{subsubsection.3.2.2.1}%
+\contentsline {subsubsection}{\numberline {3.2.2.2}NREL S833}{40}{subsubsection.3.2.2.2}%
+\contentsline {subsubsection}{\numberline {3.2.2.3}SD7062}{41}{subsubsection.3.2.2.3}%
+\contentsline {subsubsection}{\numberline {3.2.2.4}SG6043}{41}{subsubsection.3.2.2.4}%
+\contentsline {subsubsection}{\numberline {3.2.2.5}S1210}{42}{subsubsection.3.2.2.5}%
+\contentsline {subsection}{\numberline {3.2.3}Parameter Untuk Pemodelan \textit {Blade} Dengan \textit {Optimum Blade Shape}}{42}{subsection.3.2.3}%
+\contentsline {subsection}{\numberline {3.2.4}Perhitungan Koefisien Daya Dengan Simulasi Berbasis \textit {Blade Element Momentum} Dengan QBlade}{45}{subsection.3.2.4}%
+\contentsline {subsection}{\numberline {3.2.5}Pemodelan Pembangkit Listrik Tenaga Bayu}{50}{subsection.3.2.5}%
+\contentsline {subsubsection}{\numberline {3.2.5.1}Pemodelan \textit {Wind Turbine}}{51}{subsubsection.3.2.5.1}%
+\contentsline {subsubsection}{\numberline {3.2.5.2}Pemodelan Generator \textit {Permanent Magnet Synchronus Generator}}{53}{subsubsection.3.2.5.2}%
+\contentsline {section}{\numberline {3.3}Alur Tugas Akhir}{58}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}Studi Pustaka dan Pengumpulan Data}{59}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {3.3.2}Analisis Potensi Energi Angin di PLTH Pantai Baru}{60}{subsection.3.3.2}%
+\contentsline {subsection}{\numberline {3.3.3}Perhitungan Koefisien Daya Dengan Simulasi Berbasis BEM}{61}{subsection.3.3.3}%
+\contentsline {subsection}{\numberline {3.3.4}Pembuatan Model dan Simulasi \textit {Wind Turbine} Pada Simulink}{61}{subsection.3.3.4}%
+\contentsline {subsection}{\numberline {3.3.5}Analisis Performa Kelima \textit {Wind Turbine}}{62}{subsection.3.3.5}%
+\contentsline {subsection}{\numberline {3.3.6}Penulisan Laporan Akhir dan Makalah}{63}{subsection.3.3.6}%
+\contentsline {section}{\numberline {3.4}Etika, Masalah, dan Keterbatasan Penelitian}{63}{section.3.4}%
+\contentsline {chapter}{\numberline {IV}Hasil dan Pembahasan}{65}{chapter.4}%
+\contentsline {section}{\numberline {4.1}\textit {Overview} Pembangkit Listrik Tenaga Bayu di PLTH Pantai Baru}{65}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Potensi Energi Bayu di Daerah Sekitar PLTB Pantai Baru}{69}{section.4.2}%
+\contentsline {subsection}{\numberline {4.2.1}Potensi Energi Angin Pada Ketinggian 10 Meter}{70}{subsection.4.2.1}%
+\contentsline {subsection}{\numberline {4.2.2}Potensi Energi Angin Pada Ketinggian 15 Meter}{72}{subsection.4.2.2}%
+\contentsline {section}{\numberline {4.3}Performa \textit {Airfoil} Pada Desain \textit {Blade} Dengan Simulasi Berbasis Metode \textit {Blade Element Momentum}}{74}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Hasil Simulasi Pemodelan Generator PMSG dan Sistem \textit {Wind Turbine}}{76}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Produksi Energi Listrik Pada Sistem \textit {Wind Turbine}}{80}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Pengaruh Perbedaan Desain \textit {Blade} Terhadap Produksi Energi Listrik dan Performa \textit {Wind Turbine}}{81}{section.4.6}%
+\contentsline {chapter}{\numberline {V}Kesimpulan dan Saran}{86}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Kesimpulan}{86}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Saran}{86}{section.5.2}%
+\contentsline {chapter}{DAFTAR PUSTAKA}{L-1}{section*.92}%
+\contentsline {chapter}{LAMPIRAN}{L-1}{section*.93}%
+\contentsline {section}{\numberline {L.1}Grafik Produksi Energi Listrik Untung Masing-masing \textit {Airfoil}}{L-1}{section.Alph0.1}%
+\contentsline {subsection}{\numberline {L.1.1}\textit {Single Wind Turbine}}{L-1}{subsection.Alph0.1.1}%
+\contentsline {subsection}{\numberline {L.1.2}\textit {Wind Farm}}{L-1}{subsection.Alph0.1.2}%
+\contentsline {section}{\numberline {L.2}\textit {Source Code}}{L-6}{section.Alph0.2}%
+\contentsline {subsection}{\numberline {L.2.1}Kode Python Untung Menghitung Potensi Energi Angin}{L-6}{subsection.Alph0.2.1}%
+\contentsline {subsection}{\numberline {L.2.2}Kode MATLAB Untuk Simulasi PMSG}{L-10}{subsection.Alph0.2.2}%
+\contentsline {subsection}{\numberline {L.2.3}Kode MATLAB Untuk Plot \textit {Power Coefficient}}{L-11}{subsection.Alph0.2.3}%
